@@ -1,0 +1,25 @@
+entry: ch9
+decisions:
+  - pdf_page: 444
+    pdf_pages: [444, 457]
+    where: "the word \"Alcyonaria\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints Alcyonaria, the zoological name. The text layer's 'Aleyonaria' is the OCR damage, not the transcription."
+  - pdf_page: 457
+    pdf_pages: [457, 479]
+    where: "the word \"Alcyonium\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints Alcyonium. The text layer's 'Aleyonium' is the OCR damage (c read as e), so the transcription is right."
+  - pdf_page: 482
+    where: "p. 462, Acanthometridae myonemes, '(·006–·012 mm.)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "The full-size photograph (zoom ch9-p482-decimal-close4) shows both points in '(·006–·012 mm.)' clearly at mid-height of the figures, unlike the baseline full stop after 'mm' in the same line and those in the footnotes' 'p. 190, 1912.' and '1902.' (zoom ch9-p482-fullstop-fn). So the page prints raised decimal points, and the transcription's literal '·' matches it. What is printed is now settled; the open question is not a reading but a book-wide rule: conventions.md leaves open whether to keep the raised point or normalise it to '.', and asks for every occurrence to be flagged. A person must make that decision. This is the only occurrence in the entry."
+summary: "Both checks findings (Alcyonaria, Alcyonium) are rejected: the page prints those spellings, and 'Aley-' is OCR damage in the text layer. The full-size photograph of PDF 482 confirms raised decimal points there, as transcribed; the question stays open only for the book-wide decision that conventions.md defers. The transcription is unchanged."
