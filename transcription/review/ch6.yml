@@ -1,0 +1,17 @@
+entry: ch6
+decisions:
+  - pdf_page: 301
+    where: "footnote * (FitzGerald / d'Arsonval), line 4: 'cf. A Imbert'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed at 300 dpi, the page has no point after the initial A. The full stop the transcription supplied is removed, and a comment marks the misprint as kept."
+  - pdf_page: 301
+    where: "footnote * (FitzGerald / d'Arsonval), lines 4-5: 'musculaire.' and '(5), ix.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Both marks are clear full stops on the page. The transcription had changed them to commas; they are now set as printed, with comments saying a comma was probably meant."
+summary: "The single reviewer made two findings, both about punctuation in the d'Arsonval/Imbert footnote on PDF 301. Both were right: the transcription had silently corrected the printed punctuation. It now follows the page, with comments marking the probable misprints."
