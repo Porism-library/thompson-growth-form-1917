@@ -1,0 +1,17 @@
+entry: index
+decisions:
+  - pdf_page: 800
+    where: "left column, entry 'Alexeieff, A. 157, 165'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At the largest zoom the i carries a single, slightly smudged dot (a similar speck sits on the y of 'Alcyonaria' just above it), not a diaeresis; the book's text (ch4, ch5) also spells it Alexeieff"
+  - pdf_page: 802
+    where: "left column, entry 'Carlier, E. W. 211'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page clearly prints 'Carlier, E. W. 211', in alphabetical order between Cariacus and Carnoy; it is a surname, not OCR damage of 'earlier'"
+summary: "Neither finding was an error: the page prints 'Alexeieff' with an ordinary dot on the i, and 'Carlier, E. W.' is a real index name. No changes made to the transcription."
