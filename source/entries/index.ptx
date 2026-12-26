@@ -1,7 +1,1587 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="book-index" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Index</title>
+    <!-- The original's index, transcribed as printed: two columns, one group of
+         entries for each initial letter (the groups are separated by a blank line,
+         with no letter heading). Each line of the original that begins at the left
+         margin is one list item; a turnover line (indented) is part of the item before it.
+         The numbers are the printed page numbers of the original (PDF page = printed
+         page + 20); they are not linked. -->
+    <!-- page 780 (PDF 800) -->
     <p>
-        Not yet transcribed (printed pages 780-793).
+        <ul cols="2" marker="">
+            <li>Abbe's diffraction plates 323</li>
+            <li>Abel, O. 706</li>
+            <li>Abonyi, A. 127</li>
+            <li>Acantharia, spicules of 458</li>
+            <li>Acanthometridae 462</li>
+            <li>Acceleration 64</li>
+            <li>Aceratherium 761</li>
+            <li>Achlya 244</li>
+            <li>Acromegaly 135</li>
+            <li>Actinomma 469</li>
+            <li>Actinomyxidia 452</li>
+            <li>Actinophrys 165, 197, 264, 298</li>
+            <li>Actinosphaerium 197, 266, 298, 468</li>
+            <li>Adams, J. C. 663</li>
+            <li>Adaptation 670</li>
+            <li>Addison, Joseph, 671</li>
+            <li>Adiantum 408</li>
+            <li>Adsorption 192, 208, 241, 277, 357; orientirte 440, 590; pseudo 282</li>
+            <li>Agglutination 201</li>
+            <li>Aglaophenia 748</li>
+            <li>Airy, H. 636</li>
+            <li>Albumin molecule 41</li>
+            <li>Alcyonaria 387, 413, 424, 459</li>
+            <li>Alexeieff, A. 157, 165</li>
+            <li>Allmann, W. 643</li>
+            <li>Alpheus, claws of 150</li>
+            <li>Alpine plants 124</li>
+            <li>Altmann's granules 285</li>
+            <li>Alveolar meshwork 170</li>
+            <li>Ammonites 526, 530, 537, 539, 550, 552, 576, 583, 584, 728</li>
+            <li>Amoeba 12, 165, 209, 212, 245, 255, 288, 463, 605</li>
+            <li>Amphidiscs 440</li>
+            <li>Amphioxus 311</li>
+            <li>Ampullaria 560</li>
+            <li>Anabaena 300</li>
+            <li>Anaxagoras 8</li>
+            <li>Ancyloceras 550</li>
+            <li>Andrews, G. F. 164; C. W. 716</li>
+            <li>Anhydrite 433</li>
+            <li>Anikin, W. P. 130</li>
+            <li>Anisonema 126</li>
+            <li>Anisotropy 241, 357</li>
+            <li>Anomia 565, 567</li>
+            <li>Antelopes, horns of 614, 671</li>
+            <li>Antheridia 303, 403, 405, 409</li>
+            <li>Anthoceros, spore of 397</li>
+            <li>Anthogorgia, spicules of 413</li>
+            <li>Anthropometry 51</li>
+            <li>Anticline 360</li>
+            <li>Antigonia 750, 775</li>
+            <li>Antlers 628</li>
+            <li>Apatornis 757</li>
+            <li>Apocynum, pollen of 396</li>
+            <li>Aptychus 576</li>
+            <li>Arachnoidiscus 387</li>
+            <li>Arachnophyllum 325</li>
+            <li>Arcella 323</li>
+            <li>Arcestes 539, 540</li>
+            <li>Archaeopteryx 757</li>
+            <li>Archimedes 580; spiral of 503, 524, 552</li>
+            <li>Argali, horns of 617</li>
+            <li>Argiope 561</li>
+            <li>Argonauta 546, 561</li>
+            <li>Argus pheasant 431, 631</li>
+            <li>Argyropelecus 748</li>
+            <li>Aristotle 3, 4, 5, 8, 15, 138, 149, 158, 509, 653, 714, 725, 726</li>
+            <li>Arizona trees 121</li>
+            <li>Arrhenius, Sv. 28, 48, 171</li>
+            <li>Artemia 127</li>
+            <li>Artemis 561</li>
+            <li>Ascaris megalocephala 180, 195</li>
+            <li>Aschemonella 255</li>
+            <li>Assheton, R. 344</li>
+            <li>Asterina 342</li>
+            <li>Asteroides 423</li>
+            <li>Asterolampra 386</li>
+            <li>Asters 167, 174</li>
+            <li>Asthenosoma 664</li>
+            <li>Astrorhiza 255, 463, 587, 607</li>
+            <li>Astrosclera 436</li>
+            <li>Asymmetric substances 416</li>
+            <li>Asymmetry 241</li>
+            <li>Atrypa 569</li>
+            <li>Auerbach, F. 9</li>
+            <li>Aulacantha 460</li>
+            <li>Aulastrum 471</li>
+            <li>Aulonia 468</li>
+            <li>Auricular height 93</li>
+            <li>Autocatalysis 131</li>
+            <li>Auximones 135</li>
+            <li>Awerinzew, S. 589</li>
+        </ul>
+    </p>
+    <!-- page 781 (PDF 801) -->
+    <p>
+        <ul cols="2" marker="">
+            <li>Babak, E. 32</li>
+            <li>Babirussa, teeth of 634</li>
+            <li>Baboon, skull of 771</li>
+            <li>Bacillus 39; B. ramosus 133</li>
+            <li>Bacon, Lord 4, 5, 51, 53, 131, 656, 716</li>
+            <li>Bacteria 245, 250</li>
+            <li>Baer, K. E. von 3, 55, 57, 155</li>
+            <li>Balancement 714, 776</li>
+            <li>Balfour, F. M. 57, 348</li>
+            <li>Baltzer, Fr. 327</li>
+            <li>Bamboo, growth of 77</li>
+            <li>Barclay, J. 334</li>
+            <li>Barfurth, D. 85</li>
+            <li>Barlow, W. 202</li>
+            <li>Barratt, J. O. W. 285</li>
+            <li>Bartholinus, E. 329</li>
+            <li>Bashforth, Fr. 663</li>
+            <li>Bast-fibres, strength of 679</li>
+            <li>Baster, Job 138</li>
+            <li>Bateson, W. 104, 431</li>
+            <li>Bather, F. A. 578</li>
+            <li>Batsch, A. J. G. K. 606<!-- the page shows a speck over the comma after "Batsch", so that it looks like a semicolon --></li>
+            <li>Baudrimont, A., and St Ange 124</li>
+            <li>Baumann and Roos 136</li>
+            <li>Bayliss, W. M. 135, 277</li>
+            <li>Beads or globules 234</li>
+            <li>Beak, shape of 632</li>
+            <li>Beal, W. J. 643</li>
+            <li>Beam, loaded 674</li>
+            <li>Bee's cell 327, 779</li>
+            <li>Begonia 412, 733</li>
+            <li>Beisa antelope, horns of 616, 621</li>
+            <li>Bellerophon 550</li>
+            <li>Bénard, H. 259, 319, 448, 590</li>
+            <li>Bending moments 19, 677, 696</li>
+            <li>Beneden, Ed. van 153, 170, 198</li>
+            <li>Bergson, H. 7, 103, 251, 611, 721</li>
+            <li>Bernard, Claude 2, 13, 127</li>
+            <li>Bernoulli, James 580; John 30, 54</li>
+            <li>Berthold, G. 8, 234, 298, 306, 322, 346, 351, 357, 358, 372, 399</li>
+            <li>Bethe, A. 276</li>
+            <li>Bialaszewicz, K. 114, 125</li>
+            <li>Biedermann, W. 431</li>
+            <li>Bilharzia, egg of 656</li>
+            <li>Binuclearity 286</li>
+            <li>Biocrystallisation 454</li>
+            <li>Biogenetisches Grundgesetz 608</li>
+            <li>Biometrics 78</li>
+            <li>Bird, flight of 24; form of 673</li>
+            <li>Bisection of solids 352, etc.</li>
+            <li>Bishop, John 31</li>
+            <li>Bivalve shells 561</li>
+            <li>Bjerknes, V. 186</li>
+            <li>Blackman, F. F. 108, 110, 114, 124, 131, 132</li>
+            <li>Blackwall, J. 234</li>
+            <li>Blake, J. F. 536, 547, 553, 578, 583, 728</li>
+            <li>Blastosphere 56, 344</li>
+            <li>Blood-corpuscles, form of 270; size of 36</li>
+            <li>Blood-vessels 665</li>
+            <li>Boas, Fr. 79</li>
+            <li>Bodo 230, 269</li>
+            <li>Boerhaave, Hermann 380</li>
+            <li>Bonanni, F. 318</li>
+            <li>Bone, 425, 435; repair of 687; structure of 673, 680</li>
+            <li>Bonnet, Ch. 108, 138, 334, 635</li>
+            <li>Borelli, J. A. 8, 27, 29, 318, 677, 690</li>
+            <li>Bosanquet, B. 5</li>
+            <li>Boscovich, Father R. J., S.J. 8</li>
+            <li>Bose, J. C. 87</li>
+            <li>Bostryx 502</li>
+            <li>Bottazzi, F. 127</li>
+            <li>Bottomley, J. T. 135</li>
+            <li>Boubée, N. 529</li>
+            <li>Bourgery, J. M. 683</li>
+            <li>Bourne, G. C. 199</li>
+            <li>Bourrelet, Plateau's 297, 339, 446, 470, 477</li>
+            <li>Boveri, Th. 38, 147, 170, 198</li>
+            <li>Bowditch, H. P. 61, 79</li>
+            <li>Bower, F. O. 406</li>
+            <li>Bowman, J. H. 428</li>
+            <li>Boyd, R. 61</li>
+            <li>Boys, C. V. 233</li>
+            <li>Brachiopods 561, 568, 577</li>
+            <li>Bradford, S. C. 428</li>
+            <li>Brady, H. B. 255, 606</li>
+            <li>Brain, growth of 89; weight of 90</li>
+            <li>Branchipus 128, 342</li>
+            <li>Brandt, K. 459, 482</li>
+            <li>Brauer, A. 180</li>
+            <li>Braun, A. 636</li>
+            <li>Bravais, L. and A. 202, 502, 636</li>
+            <li>Bredig, G. 178</li>
+            <li>Brewster, Sir D. 209, 337, 350, 431</li>
+            <li>Bridge, T. W. 671</li>
+            <li>Bridge construction 18, 691</li>
+            <li>Brine shrimps 127</li>
+            <li>Brooke, Sir V. 614, 624, 628, 631</li>
+            <li>Browne, Sir T. 324, 329, 480, 650, 652, 733</li>
+            <li>Brownian movement 45, 279, 421</li>
+            <li>Brücke, C. 160, 199</li>
+            <li>Buccinum 520, 527</li>
+            <li>Buch, Leopold von 528, 583</li>
+            <li>Buchner, Hans 133</li>
+            <li>Budding 213, 399</li>
+            <li>Buffon, on the bee's cell 333</li>
+            <li>Bühle, C. A. 653</li>
+            <li>Bulimus 549, 556</li>
+            <li>Burnet, J. 509</li>
+            <li>Bütschli, O. 165, 170, 171, 204, 432, 434, 458, 492</li>
+            <li>Büttel-Reepen, H. von 332</li>
+            <li>Byk, A. 419</li>
+        </ul>
+    </p>
+    <!-- page 782 (PDF 802) -->
+    <p>
+        <ul cols="2" marker="">
+            <li>Cactus, sphaerocrystals in 434</li>
+            <li>Cadets, growth of German 119</li>
+            <li>Calandrini, G. L. 636</li>
+            <li>Calcospherites 421, 434</li>
+            <li>Callimitra 472</li>
+            <li>Callithamnion, spore of 396</li>
+            <li>Calman, T. W. 149</li>
+            <li>Calyptraea 556</li>
+            <li>Camel 703, 704</li>
+            <li>Campanularia 237, 262, 747</li>
+            <li>Campbell, D. H. 302, 397, 402</li>
+            <li>Camper, P. 742</li>
+            <li>Camptosaurus 754</li>
+            <li>Cannon bone 730</li>
+            <li>Cantilever 678, 694</li>
+            <li>Cantor, Moritz 503</li>
+            <li>Caprella 743</li>
+            <li>Caprinella 567, 577</li>
+            <li>Carapace of crabs 744</li>
+            <li>Cardium 561</li>
+            <li>Cariacus 629</li>
+            <li>Carlier, E. W. 211</li>
+            <li>Carnoy, J. B. 468</li>
+            <li>Carpenter, W. B. 45, 422, 465</li>
+            <li>Caryokinesis 14, 157, etc.</li>
+            <li>Cassini, D. 329</li>
+            <li>Cassis 559</li>
+            <li>Catabolic products 435</li>
+            <li>Catalytic action 130</li>
+            <li>Catenoid 218, 223, 227, 252</li>
+            <li>Causation 6</li>
+            <li>Cavolinia 573</li>
+            <li>Cayley, A. 385</li>
+            <li>Celestite 459</li>
+            <li>Cell-theory 197, 199</li>
+            <li>Cells, forms of 201; sizes of 35</li>
+            <li>Cellular pathology 200; tissue, artificial 320</li>
+            <li>Cenosphaera 470</li>
+            <li>Centres of force 156, 196</li>
+            <li>Centrosome 167, 168, 173</li>
+            <li>Cephalopods 548, etc.; eggs of 378</li>
+            <li>Ceratophyllum, growth of 97</li>
+            <li>Ceratorhinus 612</li>
+            <li>Cerebratulus, egg of 189</li>
+            <li>Cerianthus 125</li>
+            <li>Cerithium 530, 557, 559</li>
+            <li>Chabrier, J. 25</li>
+            <li>Chabry, L. 30, 306, 415</li>
+            <li>Chaetodont fishes 671, 749</li>
+            <li>Chaetopterus, egg of 195</li>
+            <li>Chamois, horns of 615</li>
+            <li>Chapman, Abel 672</li>
+            <li>Chara 303</li>
+            <li>Characters, biological 196, 727</li>
+            <li>Chevron bones 709</li>
+            <li>Chick, hatching of 108</li>
+            <li>Chilomonas 114</li>
+            <li>Chladni figures 386, 475</li>
+            <li>Chlorophyll 291</li>
+            <li>Choanoflagellates 253</li>
+            <li>Chodat, R. 78, 132</li>
+            <li>Cholesterin 272</li>
+            <li>Chondriosomes 285</li>
+            <li>Chorinus 744</li>
+            <li>Chree, C. 19</li>
+            <li>Chromatin 153</li>
+            <li>Chromidia 286</li>
+            <li>Chromosomes 157, 173, 179, 181, 190, 195</li>
+            <li>Church, A. H. 639</li>
+            <li>Cicero 62</li>
+            <li>Cicinnus 502</li>
+            <li>Cidaris 664</li>
+            <li>Circogonia 479</li>
+            <li>Cladocarpus 748</li>
+            <li>Claparède, E. R. 423</li>
+            <li>Clathrulina 470</li>
+            <li>Clausilia 520, 549</li>
+            <li>Claws 149, 632</li>
+            <li>Cleland, John 4</li>
+            <li>Cleodora 570<ndash/>575</li>
+            <li>Climate and growth 121</li>
+            <li>Clio 570</li>
+            <li>Close packing 453</li>
+            <li>Clytia 747</li>
+            <li>Coan, C. A. 514</li>
+            <li>Coassus 629</li>
+            <li>Cod, otoliths of 432; skeleton of 710</li>
+            <li>Codonella 248</li>
+            <li>Codosiga 253</li>
+            <li>Coe, W. R. 189</li>
+            <li>Coefficient of growth 153; of temperature 109</li>
+            <li>Coelopleurus 664</li>
+            <li>Cogan, Dr T. 742</li>
+            <li>Cohen, A. 110</li>
+            <li>Cohesion figures 259</li>
+            <li>Collar-cells 253</li>
+            <li>Colloids 162, 178, 201, 279, 412, 421, etc.</li>
+            <li>Collosclerophora 436</li>
+            <li>Collosphaera 459</li>
+            <li>Colman, S. 514</li>
+            <li>Comoseris 327</li>
+            <li>Compensation, law of 714, 776</li>
+            <li>Conchospiral 531, 539, 594</li>
+            <li>Conchyliometer 529</li>
+            <li>Concretions 410, etc.</li>
+            <li>Conjugate curves 561, 613</li>
+            <li>Conklin, E. G. 36, 191, 310, 340, 377</li>
+            <li>Conostats 427</li>
+            <li>Continuous girder 700</li>
+            <li>Contractile vacuole 165, 264</li>
+            <li>Conus 557, 559, 560</li>
+            <li>Cook, Sir T. A. 493, 635, 639, 650<!-- the page shows a speck over the comma after "Cook", so that it looks like a semicolon --></li>
+            <li>Co-ordinates 723</li>
+            <li>Corals 325, 388, 423</li>
+            <li>Cornevin, Ch. 102</li>
+            <li>Cornuspira 594</li>
+            <!-- page 783 (PDF 803) -->
+            <li>Correlation 78, 727</li>
+            <li>Corystes 744</li>
+            <li>Cotton, A. 418</li>
+            <li>Cox, J. 46</li>
+            <li>Crane-head, 682</li>
+            <li>Crayfish, sperm-cells of, 273</li>
+            <li>Creodonta 716</li>
+            <li>Crepidula 36, 310, 340</li>
+            <li>Creseis 570</li>
+            <li>Cristellaria 515, 600</li>
+            <li>Crocodile 704, 752</li>
+            <li>Crocus, growth of 88</li>
+            <li>Crookes, Sir W. 32</li>
+            <li>Cryptocleidus 755</li>
+            <li>Crystals 202, 250, 429, 444, 480, 601</li>
+            <li>Ctenophora 391</li>
+            <li>Cube, partition of 346</li>
+            <li>Cucumis, growth of 109</li>
+            <li>Culmann, Professor C. 682, 697</li>
+            <li>Cultellus 564</li>
+            <li>Curlew, eggs of 652</li>
+            <li>Cushman, J. A. 323</li>
+            <li>Cuvier 727</li>
+            <li>Cuvierina 258, 570</li>
+            <li>Cyamus 743</li>
+            <li>Cyathophyllum 325, 391<!-- the u of "-phyllum" is damaged on the page --></li>
+            <li>Cyclammina 595, 596, 602</li>
+            <li>Cyclas 561</li>
+            <li>Cyclostoma 554</li>
+            <li>Cylinder 218, 227, 377</li>
+            <li>Cymba 559</li>
+            <li>Cyme 502</li>
+            <li>Cypraea 547, 554, 560, 561</li>
+            <li>Cyrtina 569</li>
+            <li>Cyrtocerata 583</li>
+            <li>Cystoliths 412</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Daday de Dees, E. v. 130</li>
+            <li>Daffner, Fr. 61, 118</li>
+            <li>Dalyell, Sir John G. 146</li>
+            <li>Danilewsky, B. 135</li>
+            <li>Darling, C. R. 219, 257, 664</li>
+            <li>D'Arsonval, A. 192, 281</li>
+            <li>Darwin, C. 4, 44, 57, 332, 431, 465, 549, 624, 671, 714</li>
+            <li>Dastre, A. 136</li>
+            <li>Davenport, C. B. 107, 123, 125, 126, 211</li>
+            <li>De Candolle, A. 108, 643; A. P. 20; C. 636</li>
+            <li>Decapod Crustacea, sperm-cells of 273</li>
+            <li>Deer, antlers of 628</li>
+            <li>Deformation 638, 728, etc.</li>
+            <li>Degree, differences of, 586, 725</li>
+            <li>Delage, Yves 153</li>
+            <li>Delaunay, C. E. 218</li>
+            <li>Delisle 31</li>
+            <li>Dellinger, O. P. 212</li>
+            <li>Delphinula 557</li>
+            <li>Delpino, F. 636</li>
+            <li>Democritus 44</li>
+            <li>Dendy, A. 137, 436, 440, 671</li>
+            <li>Dentalium 535, 537, 546, 555, 556, 561</li>
+            <li>Dentine 425</li>
+            <li>Descartes, R. 185, 723</li>
+            <li>Des Murs, O. 653</li>
+            <li>Devaux, H. 43</li>
+            <li>De Vries, H. 108</li>
+            <li>Diatoms 214, 386, 426</li>
+            <li>Diceras 567</li>
+            <li>Dickson, Alex. 647</li>
+            <li>Dictyota 303, 356, 474</li>
+            <li>Diet and growth 134</li>
+            <li>Difflugia 463, 466</li>
+            <li>Diffusion figures 259, 430</li>
+            <li>Dimorphism of earwigs 105</li>
+            <li>Dimorphodon 756</li>
+            <li>Dinenympha 252</li>
+            <li>Dinobryon 248</li>
+            <li>Dinosaurs 702, 704, 754</li>
+            <li>Diodon 751, 777</li>
+            <li>Dionaea 734</li>
+            <li>Diplodocus 702, 706, 710</li>
+            <li>Disc, segmentation of a 367</li>
+            <li>Discorbina 602</li>
+            <li>Distigma 246</li>
+            <li>Distribution, geographical 457, 606</li>
+            <li>Ditrupa 586</li>
+            <li>Dixon, A. F. 684</li>
+            <li>Dobell, C. C. 286</li>
+            <li>Dodecahedron 336, 478, etc.</li>
+            <li>Doflein, F. J. 46, 267, 606</li>
+            <li>Dog's skull 773</li>
+            <li>Dolium 526, 528, 530, 557, 559, 560</li>
+            <li>Dolphin, skeleton of 709</li>
+            <li>Donaldson, H. H. 82, 93</li>
+            <li>Dorataspis 481</li>
+            <li>D'Orbigny, Alc. 529, 555, 591, 728</li>
+            <li>Douglass, A. E. 121</li>
+            <li>Draper, J. W. 165, 264</li>
+            <li>Dreyer, F. R. 435, 447, 455, 468, 606, 608</li>
+            <li>Driesch, H. 4, 35, 157, 306, 310, 312, 377, 378, 714</li>
+            <li>Dromia, 275</li>
+            <li>Drops 44, 257, 587</li>
+            <li>Du Bois-Reymond, Emil 1, 92</li>
+            <li>Duerden, J. E. 423</li>
+            <li>Dufour, Louis 219</li>
+            <li>Dujardin, F. 257, 591</li>
+            <li>Dunan 7</li>
+            <li>Duncan, P. Martin 388</li>
+            <li>Dupré, Athanase 279</li>
+            <li>Durbin, Marion L. 138</li>
+            <li>Dürer, A. 55, 740, 742</li>
+            <li>Dutrochet, R. J. H. 212, 624</li>
+            <li>Dwight, T. 769</li>
+            <li>Dynamical similarity 17</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Earthworm, calcospheres in 423</li>
+            <li>Earwigs, dimorphism in 104</li>
+            <!-- page 784 (PDF 804) -->
+            <li>Ebner, V. von 444, 683</li>
+            <li>Echinoderms, larval 392; spicules of 449</li>
+            <li>Echinus 377, 378, 664</li>
+            <li>Eclipse, skeleton of 739</li>
+            <li>Ectosarc 281</li>
+            <li>Eel, growth of, 85</li>
+            <li>Efficiency, mechanical 670</li>
+            <li>Efficient cause 6, 158, 248</li>
+            <li>Eggs of birds 652</li>
+            <li>Eiffel tower 20</li>
+            <li>Eight cells, grouping of 381, etc.</li>
+            <li>Eimer, Th. 606</li>
+            <li>Einstein formula 47</li>
+            <li>Elastic curve 219, 265, 271</li>
+            <li>Elaters 489</li>
+            <li>Electrical convection 187; stimulation of growth 153</li>
+            <li>Elephant 21, 633, 703, 704</li>
+            <li>Elk, antlers of 629, 632</li>
+            <li>Ellipsolithes 728</li>
+            <li>Ellis, R. Leslie 4, 329, 647; M. M. 147, 656</li>
+            <li>Elodea 322</li>
+            <li>Emarginula 556</li>
+            <li>Emmel, V. E. 149</li>
+            <li>Empedocles 8</li>
+            <li>Emperor Moth 431</li>
+            <li>Encystment 213, 283</li>
+            <li>Engelmann, T. W. 210, 285</li>
+            <li>Enriques, P. 4, 36, 64, 133, 134, 677</li>
+            <li>Entelechy 4, 714</li>
+            <li>Entosolenia 449</li>
+            <li>Enzymes 135</li>
+            <li>Epeira 233</li>
+            <li>Epicurus 47</li>
+            <li>Epidermis 314, 370</li>
+            <li>Epilobium, pollen of 396</li>
+            <li>Epipolic force 212</li>
+            <li>Equatorial plate 174</li>
+            <li>Equiangular spiral 50, 505</li>
+            <li>Equilibrium, figures of 227</li>
+            <li>Equipotential lines 640</li>
+            <li>Equisetum, spores of 290, 489</li>
+            <li>Errera, Leo 8, 40, 110, 111, 213, 306, 346, 348, 426<!-- a speck on the baseline after "Leo" --></li>
+            <li>Erythrotrichia 358, 372, 390</li>
+            <li>Ethmosphaera 470</li>
+            <li>Euastrum 214</li>
+            <li>Eucharis 391</li>
+            <li>Euclid 509</li>
+            <li>Euglena 376</li>
+            <li>Euglypha 189</li>
+            <li>Euler, L. 3, 208, 385, 484, 690</li>
+            <li>Eulima 559</li>
+            <li>Eunicea, spicules of 424</li>
+            <li>Euomphalus 557, 559</li>
+            <li>Evelyn, John 652</li>
+            <li>Evolution 549, 610, etc.</li>
+            <li>Ewart, A. J. 20</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Fabre, J. H. 64, 779</li>
+            <li>Facial angle 742, 770, 772</li>
+            <li>Faraday, M. 163, 167, 428, 475</li>
+            <li>Farmer, J. B. and Digby 190</li>
+            <li>Fatigue, molecular 689</li>
+            <li>Faucon, A. 88</li>
+            <li>Favosites 325</li>
+            <li>Fechner, G. T. 654, 777</li>
+            <li>Fedorow, E. S. von 338</li>
+            <li>Fehling, H. 76, 126</li>
+            <li>Ferns, spores of 396</li>
+            <li>Fertilisation 193</li>
+            <li>Fezzan-worms 127</li>
+            <li>Fibonacci 643</li>
+            <li>Fibrillenkonus 285</li>
+            <li>Fick, R. 57, 683</li>
+            <li>Fickert, C. 606</li>
+            <li>Fidler, Prof. T. Claxton 691, 674, 696</li>
+            <li>Films, liquid 215, 217, 426</li>
+            <li>Filter-passers 39</li>
+            <li>Final cause 3, 248, 714</li>
+            <li>Fir-cone 635, 647</li>
+            <li>Fischel, Alfred 88</li>
+            <li>Fischer, Alfred 40, 172; Emil 417, 418; Otto 30, 699</li>
+            <li>Fishes, forms of 748</li>
+            <li>Fission, multiplication by 151</li>
+            <li>Fissurella 556</li>
+            <li>FitzGerald, G. F. 158, 281, 323, 440, 477</li>
+            <li>Flagellum 246, 267, 291</li>
+            <li>Flemming, W. 170, 172, 180</li>
+            <li>Flight 24</li>
+            <li>Flint, Professor 673</li>
+            <li>Fluid crystals 204, 272, 485</li>
+            <li>Fluted pattern 260</li>
+            <li>Fly's cornea 324</li>
+            <li>Fol, Hermann 168, 194</li>
+            <li>Folliculina 249</li>
+            <li>Foraminifera 214, 255, 415, 495, 515</li>
+            <li>Forth Bridge 694, 699, 700</li>
+            <li>Fossula 390</li>
+            <li>Foster, M. 185</li>
+            <li>Fraas, E. 716</li>
+            <li>Frankenheim, M. L. 202</li>
+            <li>Frazee, O. E. 153</li>
+            <li>Frédéricq, L. 127, 130</li>
+            <li>Free cell formation 396</li>
+            <li>Friedenthal, H. 64</li>
+            <li>Frisch, K. von 671</li>
+            <li>Frog, egg of 310, 363, 378, 382; growth of 93, 126</li>
+            <li>Froth or foam 171, 205, 305, 314, 322, 343</li>
+            <li>Froude, W. 22</li>
+            <li>Fucus 355</li>
+            <li>Fundulus 125</li>
+            <li>Fusulina 593, 594</li>
+            <li>Fusus 527, 557</li>
+        </ul>
+    </p>
+    <!-- page 785 (PDF 805) -->
+    <p>
+        <ul cols="2" marker="">
+            <li>Gadow, H. F. 628</li>
+            <li>Galathea 273</li>
+            <li>Galen 3, 465, 656</li>
+            <li>Galileo 8, 19, 28, 562, 677, 720</li>
+            <li>Gallardo, A. 163</li>
+            <li>Galloway, Principal 672</li>
+            <li>Gamble, F. A. 458</li>
+            <li>Ganglion-cells, size of 37</li>
+            <li>Gans, R. 46</li>
+            <li>Garden of Cyrus 324, 329</li>
+            <li>Gastrula 344</li>
+            <li>Gauss, K. F. 207, 278, 723</li>
+            <li>Gebhardt, W. 430, 683</li>
+            <li>Gelatination, water of 203</li>
+            <li>Generating curves and spirals 526, 561, 615, 637, 641</li>
+            <li>Geodetics 440, 488</li>
+            <li>Geoffroy St Hilaire, Et. de 714</li>
+            <li>Geotropism 211</li>
+            <li>Gerassimow, J. J. 35</li>
+            <li>Gerdy, P. N. 491</li>
+            <li>Geryon 744</li>
+            <li>Gestaltungskraft 485</li>
+            <li>Giard, A. 156</li>
+            <li>Gilmore, C. W. 707</li>
+            <li>Giraffe 705, 730, 738</li>
+            <li>Girardia 321, 408</li>
+            <li>Glaisher, J. 250</li>
+            <li>Glassblowing 238, 737</li>
+            <li>Gley, E. 135, 136</li>
+            <li>Globigerina 214, 234, 440, 495, 589, 602, 604, 606</li>
+            <li>Gnomon 509, 515, 591</li>
+            <li>Goat, horns of 613</li>
+            <li>Goat moth, wings of 430</li>
+            <li>Goebel, K. 321, 397, 408</li>
+            <li>Goethe 20, 38, 199, 714, 719</li>
+            <li>Golden Mean 511, 643, 649</li>
+            <li>Goldschmidt, R. 286</li>
+            <li>Goniatites 550, 728</li>
+            <li>Gonothyraea 747</li>
+            <li>Goodsir, John 156, 196, 580</li>
+            <li>Gottlieb, H. 699</li>
+            <li>Gourd, form of 737</li>
+            <li>Grabau, A. H. 531, 539, 550</li>
+            <li>Graham, Thomas 162, 201, 203</li>
+            <li>Grant, Kerr 259</li>
+            <li>Grantia 445</li>
+            <li>Graphic statics 682</li>
+            <li>Gravitation 12, 32</li>
+            <li>Gray, J. 188</li>
+            <li>Greenhill, Sir A. G. 19</li>
+            <li>Gregory, D. F. 330, 675</li>
+            <li>Greville, R. K. 386</li>
+            <li>Gromia 234, 257</li>
+            <li>Gruber, A. 165</li>
+            <li>Gryphaea 546, 576, 577</li>
+            <li>Guard-cells 394</li>
+            <li>Gudernatsch, J. F. 136</li>
+            <li>Guillemot, egg of 652</li>
+            <li>Gulliver, G. 36</li>
+            <li>Günther, F. C. 653, 654</li>
+            <li>Gurwitsch, A. 285</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Häcker, V. 458</li>
+            <li>Haddock 774</li>
+            <li>Haeckel, E. 199, 445, 454, 455, 457, 467, 480, 481</li>
+            <li>Hair, pigmentation of 430</li>
+            <li>Hales, Stephen 36, 59, 95, 669</li>
+            <li>Haliotis 514, 527, 546, 547, 554, 555, 557, 561</li>
+            <li>Hall, C. E. 119</li>
+            <li>Haller, A. von 2, 54, 56, 59, 64, 68</li>
+            <li>Hardesty, Irving 37</li>
+            <li>Hardy, W. B. 160, 162, 172, 187, 287</li>
+            <li>Harlé, N. 28</li>
+            <li>Harmozones 135</li>
+            <li>Harpa 526, 528, 559</li>
+            <li>Harper, R. A. 283</li>
+            <li>Harpinia 746</li>
+            <li>Harting, P. 282, 420, 426, 434</li>
+            <li>Hartog, M. 163, 327</li>
+            <li>Harvey, E. N. and H. W. 187</li>
+            <li>Hatai, S. 132, 135</li>
+            <li>Hatchett, C. 420</li>
+            <li>Hatschek, B. 180</li>
+            <li>Haughton, Rev. S. 334, 666</li>
+            <li>Haüy, R. J. 720</li>
+            <li>Hay, O. P. 707</li>
+            <li>Haycraft, J. B. 211, 690</li>
+            <li>Head, length of 93</li>
+            <li>Heart, growth of 89; muscles of 490</li>
+            <li>Heath, Sir T. 511</li>
+            <li>Hegel, G. W. F. 4</li>
+            <li>Hegler 680, 688</li>
+            <li>Heidenhain, M. 170, 212</li>
+            <li>Heilmann, Gerhard 757, 768, 772</li>
+            <li>Helicoid 230; cyme 502, 605</li>
+            <li>Helicometer 529</li>
+            <li>Helicostyla 557</li>
+            <li>Heliolites 326</li>
+            <li>Heliozoa 264, 460</li>
+            <li>Helix 528, 557</li>
+            <li>Helmholtz, H. von 2, 9, 25</li>
+            <li>Henderson, W. P. 323</li>
+            <li>Henslow, G. 636</li>
+            <li>Heredity 158, 286, 715</li>
+            <li>Hermann, F. 170</li>
+            <li>Hero of Alexandria 509</li>
+            <li>Heron-Allen, E. 257, 415, 465</li>
+            <li>Herpetomonas 268</li>
+            <li>Hertwig, O. 56, 114, 153, 199, 310; R. 170, 285</li>
+            <li>Hertzog, R. O. 109</li>
+            <li>Hess, W. 666, 668</li>
+            <li>Heteronymous horns 619</li>
+            <li>Heterophyllia 388</li>
+            <li>Hexactinellids 429, 452, 453</li>
+            <li>Hexagonal symmetry 319, 323, 471, 513</li>
+            <!-- page 786 (PDF 806) -->
+            <li>Hickson, S. J. 424</li>
+            <li>Hippopus 561</li>
+            <li>His, W. 55, 56, 74, 75</li>
+            <li>Hobbes, Thomas 159</li>
+            <li>Höber, R. 1, 126, 130, 172</li>
+            <li>Hodograph 516</li>
+            <li>Hoffmann, C. 628</li>
+            <li>Hofmeister, F. 41; W. 87, 210, 234, 304, 306, 636, 639</li>
+            <li>Holland, W. J. 707</li>
+            <li>Holmes, O. W. 62, 737</li>
+            <li>Holothuroid spicules 440, 451</li>
+            <li>Homonymous horns 619</li>
+            <li>Homoplasy 251</li>
+            <li>Hooke, Robert 205</li>
+            <li>Hop, growth of 118; stem of, 627</li>
+            <li>Horace 44</li>
+            <li>Hormones 135</li>
+            <li>Horns 612</li>
+            <li>Horse 694, 701, 703, 764</li>
+            <li>Houssay, F. 21</li>
+            <li>Huber, P. 332</li>
+            <li>Huia bird 633</li>
+            <li>Humboldt, A. von 127</li>
+            <li>Hume, David 6</li>
+            <li>Hunter, John 667, 669, 713, 715</li>
+            <li>Huxley, T. H. 423, 722, 752</li>
+            <li>Hyacinth 322, 394</li>
+            <li>Hyalaea 571<ndash/>577</li>
+            <li>Hyalonema 442</li>
+            <li>Hyatt, A. 548</li>
+            <li>Hyde, Ida H. 125, 163, 184, 188</li>
+            <li>Hydra 252; egg of 164</li>
+            <li>Hydractinia 342</li>
+            <li>Hydraulics 669</li>
+            <li>Hydrocharis 234</li>
+            <li>Hyperia 746</li>
+            <li>Hyrachyus 760, 765</li>
+            <li>Hyracotherium 766, 768</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Ibex 617</li>
+            <li>Ice, structure of 428</li>
+            <li>Ichthyosaurus 755</li>
+            <li>Icosahedron 478</li>
+            <li>Iguanodon 706, 708</li>
+            <li>Inachus, sperm-cells of 273</li>
+            <li>Infusoria 246, 489</li>
+            <li>Intussusception 202</li>
+            <li>Inulin 432</li>
+            <li>Invagination 56, 344</li>
+            <li>Iodine 136</li>
+            <li>Irvine, Robert 414, 434</li>
+            <li>Isocardia 561, 577</li>
+            <li>Isoperimetrical problems 208, 346</li>
+            <li>Isotonic solutions 130, 274</li>
+            <li>Iterson, G. van 595</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Jackson, C. M. 75, 88, 106</li>
+            <li>Jamin, J. C. 418</li>
+            <li>Janet, Paul 5, 18, 673</li>
+            <li>Japp, F. R. 417</li>
+            <li>Jellett, J. H. 1</li>
+            <li>Jenkin, C. F. 444</li>
+            <li>Jenkinson, J. W. 94, 114, 170</li>
+            <li>Jennings, H. S. 212, 492; Vaughan 424</li>
+            <li>Jensen, P. 211</li>
+            <li>Johnson, Dr S. 62</li>
+            <li>Joly, John 9, 63</li>
+            <li>Jost, L. 110, 111</li>
+            <li>Juncus, pith of 335</li>
+            <li>Jungermannia 404</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Kangaroo 705, 706, 709</li>
+            <li>Kanitz, Al. 109</li>
+            <li>Kant, Immanuel 1, 3, 714</li>
+            <li>Kappers, C. U. A. 566</li>
+            <li>Kellicott, W. E. 91</li>
+            <li>Kelvin, Lord 9, 49, 188, 202, 336, 453</li>
+            <li>Kepler 328, 480, 486, 643, 650</li>
+            <li>Kienitz-Gerloff, F. 404, 408</li>
+            <li>Kirby and Spence 28, 30, 127</li>
+            <li>Kirchner, A. 683</li>
+            <li>Kirkpatrick, R. 437</li>
+            <li>Klebs, G. 306</li>
+            <li>Kny, L. 680</li>
+            <li>Koch, G. von 423</li>
+            <li>Koenig, Samuel 330</li>
+            <li>Kofoid, C. A. 268</li>
+            <li>Kölliker, A. von 413</li>
+            <li>Kollmann, M. 170</li>
+            <li>Koltzoff, N. K. 273, 462</li>
+            <li>Koninckina 570</li>
+            <li>Koodoo, horns of 624</li>
+            <li>Köppen, Wladimir 111</li>
+            <li>Korotneff, A. 377</li>
+            <li>Kraus, G. 77</li>
+            <li>Krogh, A. 109</li>
+            <li>Krohl 666</li>
+            <li>Kühne, W. 235</li>
+            <li>Küster, E. 430</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Lafresnaye, F. de 653</li>
+            <li>Lagena 251, 256, 260, 587</li>
+            <li>Lagrange, J. L. 649</li>
+            <li>Lalanne, L. 334</li>
+            <li>Lamarck, J. B. de 549, 716</li>
+            <li>Lamb, A. B. 186</li>
+            <li>Lamellaria 554</li>
+            <li>Lamellibranchs 561</li>
+            <li>Lami, B. 296, 643</li>
+            <li>Laminaria 315</li>
+            <li>Lammel, R. 100</li>
+            <li>Lanchester, F. W. 26</li>
+            <li>Lang, Arnold 561</li>
+            <li>Lankester, Sir E. Ray 4, 251, 348, 465</li>
+            <li>Laplace, P. S. de 1, 207, 217</li>
+            <li>Larmor, Sir J. 9, 259</li>
+            <li>Lavater, J. C. 740</li>
+            <!-- page 787 (PDF 807) -->
+            <li>Law, Borelli's 29; Brandt's 482; of Constant Angle 599; Errera's 213, 306; Froude's 22; Lamarle's 309; of Mass 130; Maupertuis's 208; Müller's 481; of Optimum 110; van't Hoff's 109; Willard-Gibbs' 280; Wolff's 3, 51, 155</li>
+            <li>Leaping 29</li>
+            <li>Leaves, arrangement of 635; form of 731</li>
+            <li>Ledingham, J. C. G. 211</li>
+            <li>Leduc, Stéphane 162, 167, 185, 219, 259, 415, 428, 431, 590</li>
+            <li>Leeuwenhoek, A. van 36, 209</li>
+            <li>Leger, L. 452</li>
+            <li>Le Hello, P. 30</li>
+            <li>Lehmann, O. 203, 272, 440, 485, 590</li>
+            <li>Leibniz, G. W. von 3, 5, 159, 385</li>
+            <li>Leidenfrost, J. G. 279</li>
+            <li>Leidy, J. 252, 468</li>
+            <li>Leiper, R. T. 660</li>
+            <li>Leitch, I. 112</li>
+            <li>Leitgeb, H. 305</li>
+            <li>Length-weight coefficient 98<ndash/>103, 775</li>
+            <li>Leonardo da Vinci 27, 635; of Pisa 643</li>
+            <li>Lepeschkin 625</li>
+            <li>Leptocephalus 87</li>
+            <li>Leray, Ad. 18</li>
+            <li>Lesage, G. L. 18</li>
+            <li>Leslie, Sir John 163, 503</li>
+            <li>Lestiboudois, T. 636</li>
+            <li>Leucocytes 211</li>
+            <li>Levers, Orders of 690</li>
+            <li>Levi, G. 35, 37</li>
+            <li>Lewis, C. M. 280</li>
+            <li>Lhuilier, S. A. J. 330</li>
+            <li>Liesegang's rings 427, 475</li>
+            <li>Light, pressure of 48</li>
+            <li>Lillie, F. R. 4, 147, 341; R. S. 180, 187, 192</li>
+            <li>Lima 565</li>
+            <li>Limacina 571</li>
+            <li>Lines of force 163; of growth 562</li>
+            <li>Lingula 251, 567</li>
+            <li>Linnaeus 28, 250, 547, 720</li>
+            <li>Lion, brain of 91</li>
+            <li>Liquid veins 265</li>
+            <li>Lister, Martin 318; J. J. 436</li>
+            <li>Listing, J. B. 385</li>
+            <li>Lithostrotion 325</li>
+            <li>Littorina 524</li>
+            <li>Lituites 546, 550</li>
+            <li>Llama 703</li>
+            <li>Lobsters' claws 149</li>
+            <li>Locke, John 6</li>
+            <li>Loeb, J. 125, 132, 135, 136, 147, 157, 191, 193</li>
+            <li>Loewy, A. 281</li>
+            <li>Logarithmic spiral, 493, etc.</li>
+            <li>Loisel, G. 88</li>
+            <li>Loligo, shell of 575</li>
+            <li>Lo Monaco 83</li>
+            <li>Lönnberg, E. 614, 632</li>
+            <li>Looss, A. 660</li>
+            <li>Lotze, R. H. 55</li>
+            <li>Love, A. E. H. 674</li>
+            <li>Lucas, F. A. 138</li>
+            <li>Luciani, L. 83</li>
+            <li>Lucretius 47, 71, 137, 160</li>
+            <li>Ludwig, Carl 2; F. 643; H. J. 342</li>
+            <li>Lupa 744</li>
+            <li>Lupinus, growth of 109, 112</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Macalister, A. 557</li>
+            <li>MacAlister, Sir D. 673, 683</li>
+            <li>Macallum, A. B. 277, 287, 357, 395; J. B. 492</li>
+            <li>McCoy, F. 388</li>
+            <li>Mach, Ernst 209, 330</li>
+            <li>Machaerodus, teeth of 633</li>
+            <li>McKendrick, J. G. 42</li>
+            <li>McKenzie, A. 418</li>
+            <li>Mackinnon, D. L. 268</li>
+            <li>Maclaurin, Colin 330, 779</li>
+            <li>Macroscaphites 550</li>
+            <li>Mactra 562</li>
+            <li>Magnitude 16</li>
+            <li>Maillard, L. 163</li>
+            <li>Maize, growth of 109, 111, 298</li>
+            <li>Mall, F. P. 492</li>
+            <li>Maltaux, Mlle 114</li>
+            <li>Mammoth 634, 705</li>
+            <li>Man, growth of 61; skull of 770</li>
+            <li>Maraldi, J. P. 329, 473</li>
+            <li>Marbled papers 736</li>
+            <li>Marcus Aurelius 609</li>
+            <li>Markhor, horns of 619</li>
+            <li>Marsh, O. C. 706, 754</li>
+            <li>Marsigli, Comte L. F. de 652</li>
+            <li>Massart, J. 114</li>
+            <li>Mastodon 634</li>
+            <li>Mathematics 719, 778 etc.</li>
+            <li>Mathews, A. 285</li>
+            <li>Matrix 656</li>
+            <li>Matter and energy 11</li>
+            <li>Matthew, W. D. 707</li>
+            <li>Matuta 744</li>
+            <li>Maupas, M. 133</li>
+            <li>Maupertuis 3, 5, 208</li>
+            <li>Maxwell, J. Clerk 9, 18, 40, 44, 160, 207, 385, 691</li>
+            <li>Mechanical efficiency 670</li>
+            <li>Mechanism 5, 161, 185, etc<!-- As printed: no full stop after "etc" --></li>
+            <li>Meek, C. F. U. 190</li>
+            <li>Melanchthon 4</li>
+            <li>Melanopsis 557</li>
+            <li>Meldola, R. 670</li>
+            <li>Melipona 332</li>
+            <li>Mellor, J. W. 134</li>
+            <!-- page 788 (PDF 808) -->
+            <li>Melo 525</li>
+            <li>Melobesia 412</li>
+            <li>Melsens, L. H. F. 282</li>
+            <li>Membrane-formation 281</li>
+            <li>Mensbrugghe, G. van der 212, 298, 470</li>
+            <li>Meserer, O. 683</li>
+            <li>Mesocarpus 289</li>
+            <li>Mesohippus 766</li>
+            <li>Metamorphosis 82</li>
+            <li>Meves, F. 163, 285</li>
+            <li>Meyer, Arthur 432; G. H. 8, 682, 683</li>
+            <li>Micellae 157</li>
+            <li>Michaelis, L. 277</li>
+            <li>Microchemistry 288</li>
+            <li>Micrococci 39, 245, 250</li>
+            <li>Micromonas 38</li>
+            <li>Miliolidae 595, 604</li>
+            <li>Milner, R. S. 280</li>
+            <li>Milton, John 779</li>
+            <li>Mimicry 671</li>
+            <li>Minchin, E. A. 267, 444, 449, 455</li>
+            <li>Minimal areas 208, 215, 225, 293, 306, 336, 349</li>
+            <li>Minot, C. S. 37, 72, 722</li>
+            <li>Miohippus 767</li>
+            <li>Mitchell, P. Chalmers 703</li>
+            <li>Mitosis 170</li>
+            <li>Mitra 557, 559</li>
+            <li>Möbius, K. 449</li>
+            <li>Modiola 562</li>
+            <li>Mohl, H. von 624</li>
+            <li>Molar and molecular forces 53</li>
+            <li>Mole-cricket, chromosomes of 181</li>
+            <li>Molecular asymmetry 416</li>
+            <li>Molecules 41</li>
+            <li>Möller, V. von 593</li>
+            <li>Monnier, A. 78, 132</li>
+            <li>Monticulipora 326</li>
+            <li>Moore, B. 272</li>
+            <li>Morey, S. 264</li>
+            <li>Morgan, T. H. 126, 134, 138, 147</li>
+            <li>Morita 699</li>
+            <li>Morphodynamique 156</li>
+            <li>Morphologie synthétique 420</li>
+            <li>Morphology 719, etc.</li>
+            <li>Morse, Max 136</li>
+            <li>Moseley, H. 8, 518, 521, 538, 553, 555, 592</li>
+            <li>Moss, embryo of 374; gemma of 403; rhizoids of 356</li>
+            <li>Mouillard, L. P. 27</li>
+            <li>Mouse, growth of 82</li>
+            <li>Mucor, sporangium of 303</li>
+            <li>Müllenhof, K. von 25, 332</li>
+            <li>Müller, Fritz 3; Johannes 459, 481</li>
+            <li>Mummery, J. H. 425</li>
+            <li>Munro, H. 323</li>
+            <li>Musk-ox, horns of 615</li>
+            <li>Mya 422, 561</li>
+            <li>Myonemes 562</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Naber, H. A. 511, 650</li>
+            <li>Nägeli, C. 124, 159, 210</li>
+            <li>Nassellaria 472</li>
+            <li>Natica 554, 557, 559</li>
+            <li>Natural selection 4, 58, 137, 456, 586, 609, 651, 653</li>
+            <li>Naumann, C. F. 529, 531, 539, 550, 577, 594, 636; J. F. 653</li>
+            <li>Nautilus 355, 494, 501, 515, 518, 532, 535, 546, 552, 557, 575, 577, 580, 592, 633; hood of 554; kidney of 425; N. umbilicatus 542, 547, 554</li>
+            <li>Nebenkern 285</li>
+            <li>Neottia, pollen of 396</li>
+            <li>Nereis, egg of 342, 378, 453</li>
+            <li>Nerita 522, 555</li>
+            <li>Neumayr, M. 608</li>
+            <li>Neutral zone 674, 676, 686</li>
+            <li>Newton 1, 6, 158, 643, 721</li>
+            <li>Nicholson, H. A. 325, 327</li>
+            <li>Noctiluca 246</li>
+            <li>Nodoid 218, 223</li>
+            <li>Nodosaria 262, 535, 604</li>
+            <li>Norman, A. M. 465</li>
+            <li>Norris, Richard 272</li>
+            <li>Nostoc 300, 313</li>
+            <li>Notosuchus 753</li>
+            <li>Nuclear spindle 170; structure 166</li>
+            <li>Nummulites 504, 552, 591</li>
+            <li>Nussbaum, M. 198</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Oekotraustes 550</li>
+            <li>Ogilvie-Gordon, M. M. 423</li>
+            <li>Oil-globules, Plateau's 219</li>
+            <li>Oithona 742</li>
+            <li>Oken, L. 4, 635</li>
+            <li>Oliva 554</li>
+            <li>Ootype 660</li>
+            <li>Operculina 594</li>
+            <li>Operculum of gastropods 521</li>
+            <li>Oppel, A. 88</li>
+            <li>Optimum temperature 110</li>
+            <li>Orbitolites 605</li>
+            <li>Orbulina 59, 225, 257, 587, 598, 604, 607</li>
+            <li>Organs, growth of 88</li>
+            <li>Orthagoriscus 751, 775, 777</li>
+            <li>Orthis 561, 567</li>
+            <li>Orthoceras 515, 548, 551, 556, 579, 735</li>
+            <li>Orthogenesis 549</li>
+            <li>Orthogonal trajectories 305, 377, 400, 640, 678</li>
+            <li>Orthostichies 649</li>
+            <li>Orthotoluidene 219</li>
+            <li>Oryx, horns of 616</li>
+            <li>Osborn, H. F. 714, 727, 760</li>
+            <li>Oscillatoria 300</li>
+            <li>Osmosis 124, 287, etc.</li>
+            <!-- page 789 (PDF 809) -->
+            <li>Osmunda 396, 406</li>
+            <li>Ostrea 562</li>
+            <li>Ostrich 25, 707, 708</li>
+            <li>Ostwald, Wilhelm 44, 131, 426; Wolfgang 32, 77, 82, 132, 277, 281</li>
+            <li>Otoliths 425, 432</li>
+            <li>Ovis Ammon 614</li>
+            <li>Owen, Sir R. 20, 575, 654, 669, 715</li>
+            <li>Ox, cannon-bone of 730, 738; growth of 102</li>
+            <li>Oxalate, calcium 412, 434</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Palaeechinus 663</li>
+            <li>Palm 624</li>
+            <li>Pander, C. H. 55</li>
+            <li>Pangenesis 44, 157</li>
+            <li>Papillon, Fernand 10</li>
+            <li>Pappus of Alexandria 328</li>
+            <li>Parabolic girder 693, 696</li>
+            <li>Parahippus 767</li>
+            <li>Paralomis 744</li>
+            <li>Paraphyses of mosses 351</li>
+            <li>Parastichies 640, 641</li>
+            <li>Passiflora, pollen of 396</li>
+            <li>Pasteur, L. 416</li>
+            <li>Patella 561</li>
+            <li>Pauli, W. 211, 434</li>
+            <li>Pearl, Raymond 90, 97, 654</li>
+            <li>Pearls 425, 431</li>
+            <li>Pearson, Karl 36, 78</li>
+            <li>Peas, growth of 112</li>
+            <li>Pecten 562</li>
+            <li>Peddie, W. 182, 272, 344, 448</li>
+            <li>Pellia, spore of 302</li>
+            <li>Pelseneer, P. 570</li>
+            <li>Pendulum 30</li>
+            <li>Peneroplis 606</li>
+            <li>Percentage-curves, Minot's 72</li>
+            <li>Pericline 360</li>
+            <li>Periploca, pollen of 396</li>
+            <li>Peristome 239</li>
+            <li>Permeability, magnetic 177, 182</li>
+            <li>Perrin, J. 43, 46</li>
+            <li>Peter, Karl 117</li>
+            <li>Pettigrew, J. B. 490</li>
+            <li>Pfeffer, W. 111, 273, 688</li>
+            <li>Pflüger, E. 680</li>
+            <li>Phagocytosis 211</li>
+            <li>Phascum 408</li>
+            <li>Phase of curve 68, 81, etc.</li>
+            <li>Phasianella 557, 559</li>
+            <li>Phatnaspis 482</li>
+            <li>Phillipsastraea 327</li>
+            <li>Philolaus 779</li>
+            <li>Pholas 561</li>
+            <li>Phormosoma 664</li>
+            <li>Phractaspis 484</li>
+            <li>Phyllotaxis 635</li>
+            <li>Phylogeny 196, 251, 548, 716</li>
+            <li>Pike, F. H. 110</li>
+            <li>Pileopsis 555</li>
+            <li>Pinacoceras 584</li>
+            <li>Pithecanthropus 772</li>
+            <li>Pith of rush 335</li>
+            <li>Plaice 98, 105, 117, 432, 710, 774</li>
+            <li>Planorbis 539, 547, 554, 557, 559</li>
+            <li>Plateau, F. 30, 232; J. A. F. 192, 212, 218, 239, 275, 297, 374, 477</li>
+            <li>Plato 2, 478, 720; Platonic bodies 478</li>
+            <li>Plesiosaurs 755</li>
+            <li>Pleurocarpus 289</li>
+            <li>Pleuropus 573</li>
+            <li>Pleurotomaria 557</li>
+            <li>Plumulariidae 747</li>
+            <li>Pluteus larva 392, 415</li>
+            <li>Podocoryne 342</li>
+            <li>Poincaré, H. 134</li>
+            <li>Poiseuille, J. L. M. 669</li>
+            <li>Polar bodies 179; furrow 310, 340</li>
+            <li>Polarised light 418</li>
+            <li>Polarity, morphological 166, 168, 246, 265, 284</li>
+            <li>Pollen 396, 399</li>
+            <li>Polyhalite 433</li>
+            <li>Polyprion 749, 776</li>
+            <li>Polyspermy 193</li>
+            <li>Polytrichum 355</li>
+            <li>Pomacanthus 749</li>
+            <li>Popoff, M. 286</li>
+            <li>Potamides 554</li>
+            <li>Potassium, in living cells 288</li>
+            <li>Potential energy 208, 294, 601, etc.</li>
+            <li>Potter's wheel 238</li>
+            <li>Potts, R. 126</li>
+            <li>Pouchet, G. 415</li>
+            <li>Poulton, E. B. 670</li>
+            <li>Poynting, J. H. 235</li>
+            <li>Precocious segregation 348</li>
+            <li>Preformation 54, 159</li>
+            <li>Prenant, A. 163, 164, 189, 286, 289</li>
+            <li>Prévost, Pierre 18</li>
+            <li>Pringsheim, N. 377</li>
+            <li>Probabilities, theory of 61</li>
+            <li>Productus 567</li>
+            <li>Protective colouration 671</li>
+            <li>Protococcus 59, 300, 410</li>
+            <li>Protoconch 531</li>
+            <li>Protohippus 767</li>
+            <li>Protoplasm, structure of 172</li>
+            <li>Przibram, Hans 16, 82, 107, 149, 204, 211, 418, 595; Karl 46</li>
+            <li>Psammobia 564</li>
+            <li>Pseuopriacanthus 749<!-- As printed (for "Pseudopriacanthus") --></li>
+            <li>Pteranodon 756</li>
+            <li>Pteris, antheridia of 409</li>
+            <li>Pteropods of 258, 570<!-- As printed: "of" with nothing after it --></li>
+            <li>Pulvinulina 514, 595, 600, 602</li>
+            <li>Pupa 530, 549, 556</li>
+            <li>Pütter, A. 110, 211, 492</li>
+            <li>Pyrosoma, egg of 377</li>
+            <!-- page 790 (PDF 810) -->
+            <li>Pythagoras 2, 509, 651, 720, 779</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Quadrant, bisection of 359</li>
+            <li>Quekett, J. T. 423</li>
+            <li>Quetelet, A. 61, 78, 93</li>
+            <li>Quincke, G. H. 187, 191, 279, 421</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Rabbit, skull of 764</li>
+            <li>Rabl, K. 36, 310</li>
+            <li>Radial co-ordinates 730</li>
+            <li>Radiolaria 252, 264, 457, 467, 588, 607</li>
+            <li>Rainey, George 7, 420, 431, 434</li>
+            <li>Rainfall and growth 121</li>
+            <li>Ram, horns of 613<ndash/>624</li>
+            <li>Ramsden, W. 282</li>
+            <li>Ramulina 255</li>
+            <li>Rankine, W. J. Macquorn 697, 712</li>
+            <li>Ransom's waves 164</li>
+            <li>Raphides 412, 429, 434</li>
+            <li>Raphidiophrys 460, 463</li>
+            <li>Rasumowsky 683</li>
+            <li>Rat, growth of 106</li>
+            <li>Rath, O. vom 181</li>
+            <li>Rauber, A. 200, 305, 310, 380, 382, 398, 677, 683</li>
+            <li>Ray, John 3</li>
+            <li>Rayleigh, Lord 43, 44</li>
+            <li>Réaumur, R. A. de 8, 108, 329</li>
+            <li>Reciprocal diagrams 697</li>
+            <li>Rees, R. van 374</li>
+            <li>Regeneration 138</li>
+            <li>Reid, E. Waymouth 272</li>
+            <li>Reinecke, J. C. M. 528</li>
+            <li>Reinke, J. 303, 305, 355, 356</li>
+            <li>Reniform shape 735</li>
+            <li>Reticularia 569</li>
+            <li>Reticulated patterns 258</li>
+            <li>Réticulum plasmatique 468</li>
+            <li>Rhabdammina 589</li>
+            <li>Rheophax 263</li>
+            <li>Rhinoceros 612, 760</li>
+            <li>Rhumbler, L. 162, 165, 260, 322, 344, 465, 466, 589, 590, 595, 599, 608, 628</li>
+            <li>Rhynchonella 561</li>
+            <li>Riccia 372, 403, 405<!-- a speck on the baseline after "Riccia" --></li>
+            <li>Rice, J. 242, 273</li>
+            <li>Richardson, G. M. 416</li>
+            <li>Riefstahl, E. 578</li>
+            <li>Riemann, B. 385</li>
+            <li>Ripples 33, 261, 323</li>
+            <li>Rivularia 300</li>
+            <li>Roaf, H. C. 272</li>
+            <li>Robert, A. 306, 339, 348, 377</li>
+            <li>Roberts, C. 61</li>
+            <li>Robertson, T. B. 82, 132, 191, 192</li>
+            <li>Robinson, A. 681</li>
+            <li>Rörig, A. 628</li>
+            <li>Rose, Gustav 421</li>
+            <li>Rossbach, M. J. 165</li>
+            <li>Rotalia 214, 535, 602</li>
+            <li>Rotifera, cells of 38</li>
+            <li>Roulettes 218</li>
+            <li>Roux, W. 8, 55, 57, 157, 194, 378, 383, 666, 683</li>
+            <li>Ruled surfaces 230, 270, 582</li>
+            <li>Ruskin, John 20</li>
+            <li>Russow, <mdash/> 73, 75</li>
+            <li>Ryder, J. A. 376</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Sachs, J. 35, 38, 95, 108, 110, 111, 200, 360, 398, 399, 624, 635, 640, 651, 680</li>
+            <li>Sachs's rule 297, 300, 305, 347, 376</li>
+            <li>Saddles, of ammonites 583</li>
+            <li>Sagrina 263</li>
+            <li>St Venant, Barré de 621, 627</li>
+            <li>Salamander, sperm-cells of 179</li>
+            <li>Salpingoeca 248</li>
+            <li>Salt, crystals of 429</li>
+            <li>Salvinia 377</li>
+            <li>Samec, M. 434</li>
+            <li>Samter, M. and Heymons 130</li>
+            <li>Sandberger, G. 539</li>
+            <li>Sapphirina 742</li>
+            <li>Saville Kent, W. 246, 247, 248</li>
+            <li>Scalaria 526, 547, 554, 557, 559</li>
+            <li>Scale, effect of 17, 438</li>
+            <li>Scaphites 550</li>
+            <li>Scapula, human 769</li>
+            <li>Scarus 749</li>
+            <li>Schacko, G. 604</li>
+            <li>Schaper, A. A. 83</li>
+            <li>Schaudinn, F. 46, 286</li>
+            <li>Scheerenumkehr 149</li>
+            <li>Schewiakoff, W. 189, 462</li>
+            <li>Schimper, C. F. 502, 636</li>
+            <li>Schmaltz, A. 675</li>
+            <li>Schmankewitsch, W. 130</li>
+            <li>Schmidt, Johann 85, 87, 118</li>
+            <li>Schönflies, A. 202</li>
+            <li>Schultze, F. E. 452, 454</li>
+            <li>Schwalbe, G. 666</li>
+            <li>Schwann, Theodor 199, 380, 591</li>
+            <li>Schwartz, Fr. 172</li>
+            <li>Schwendener, S. 210, 305, 636, 678</li>
+            <li>Scorpaena 749</li>
+            <li>Scorpioid cyme 502</li>
+            <li>Scott, E. L. 110; W. B. 768</li>
+            <li>Scyromathia 744</li>
+            <li>Searle, H. 491</li>
+            <li>Sea urchins 661; egg of 173; growth of 117, 147</li>
+            <li>Sebastes 749</li>
+            <li>Sectio aurea 511, 643, 649</li>
+            <li>Sedgwick, A. 197, 199</li>
+            <li>Sédillot, Charles E. 688</li>
+            <li>Segmentation of egg 57, 310, 344, 382, etc.; spiral do., 371, 453</li>
+            <li>Segner, J. A. von 205</li>
+            <!-- page 791 (PDF 811) -->
+            <li>Selaginella 404</li>
+            <li>Semi-permeable membranes 272</li>
+            <li>Sepia 575, 577</li>
+            <li>Septa 577, 592</li>
+            <li>Serpula 603</li>
+            <li>Sexual characters 135</li>
+            <li>Sharpe, D. 728</li>
+            <li>Shearing stress 684, 730, etc.</li>
+            <li>Sheep 613, 730, 738</li>
+            <li>Shell, formation of 422</li>
+            <li>Sigaretus 554</li>
+            <li>Silkworm, growth of 83</li>
+            <li>Similitude, principle of 17</li>
+            <li>Sims Woodhead, G. 414, 434</li>
+            <li>Siphonogorgia 413</li>
+            <li>Skeleton 19, 438, 675, 691, etc.</li>
+            <li>Snow crystals 250, 480, 611</li>
+            <li>Soap-bubbles 43, 219, 299, 307, etc.</li>
+            <li>Socrates 8</li>
+            <li>Sohncke, L. A. 202</li>
+            <li>Solanum 625</li>
+            <li>Solarium 547, 554, 557, 559</li>
+            <li>Solecurtus 564</li>
+            <li>Solen 565</li>
+            <li>Sollas, W. J. 440, 450, 455</li>
+            <li>Solubility of salts 434</li>
+            <li>Sorby, H. C. 412, 414, 728</li>
+            <li>Spallanzani, L. 138</li>
+            <li>Span of arms 63, 93</li>
+            <li>Spangenberg, Fr. 342</li>
+            <li>Specific characters 246, 380; inductive capacity 177; surface 32, 215</li>
+            <li>Spencer, Herbert 18, 22</li>
+            <li>Spermatozoon, path of 193</li>
+            <li>Sperm-cells of Crustacea 273</li>
+            <li>Sphacelaria 351</li>
+            <li>Sphaerechinus 117, 147</li>
+            <li>Sphagnum 402, 407</li>
+            <li>Sphere 218, 225</li>
+            <li>Spherocrystals 434</li>
+            <li>Spherulites 422</li>
+            <li>Spicules 282, 411, etc.</li>
+            <li>Spider's web 231</li>
+            <li>Spindle, nuclear 169, 174</li>
+            <li>Spinning of protoplasm 164</li>
+            <li>Spiral, geodetic 488; logarithmic 493, etc.; segmentation 371, 453</li>
+            <li>Spireme 173, 180</li>
+            <li>Spirifer 561, 568</li>
+            <li>Spirillum 46, 253</li>
+            <li>Spirochaetes 46, 230, 266</li>
+            <li>Spirographis 586</li>
+            <li>Spirogyra 12, 221, 227, 242, 244, 275, 287, 289</li>
+            <li>Spirorbis 586, 603</li>
+            <li>Spirula 528, 547, 554, 575, 577</li>
+            <li>Spitzka, E. A. 92</li>
+            <li>Splashes 235, 236, 254, 260</li>
+            <li>Sponge-spicules 436, 440</li>
+            <li>Spontaneous generation 420</li>
+            <li>Sporangium 406</li>
+            <li>Spottiswoode, W. 779</li>
+            <li>Spray 236</li>
+            <li>Stallo, J. B. 1</li>
+            <li>Standard deviation 78</li>
+            <li>Starch 432</li>
+            <li>Starling, E. H. 135</li>
+            <li>Stassfurt salt 433</li>
+            <li>Stegocephalus 746</li>
+            <li>Stegosaurus 706, 707, 710, 754</li>
+            <li>Steiner, Jacob 654</li>
+            <li>Steinmann, G. 431</li>
+            <li>Stellate cells 335</li>
+            <li>Stentor 147</li>
+            <li>Stereometry 417</li>
+            <li>Sternoptyx 748</li>
+            <li>Stillmann, J. D. B. 695</li>
+            <li>St Loup, R. 82</li>
+            <li>Stokes, Sir G. G. 44</li>
+            <li>Stolc, Ant. 452</li>
+            <li>Stomach, muscles of 490</li>
+            <li>Stomata 393</li>
+            <li>Stomatella 554</li>
+            <li>Strasbürger, E. 35, 283, 409</li>
+            <li>Straus-Dürckheim, H. E. 30</li>
+            <li>Stream-lines 250, 673, 736</li>
+            <li>Strength of materials 676, 679</li>
+            <li>Streptoplasma 391</li>
+            <li>Strophomena 567</li>
+            <li>Studer, T. 413</li>
+            <li>Stylonichia 133</li>
+            <li>Succinea 556</li>
+            <li>Sunflower 494, 635, 639, 688</li>
+            <li>Surface energy 32, 34, 191, 207, 278, 293, 460, 599</li>
+            <li>Survival of species 251</li>
+            <li>Sutures of cephalopods 583</li>
+            <li>Swammerdam, J. 8, 87, 380, 528, 585</li>
+            <li>Swezy, Olive 268</li>
+            <li>Sylvester, J. J. 723</li>
+            <li>Symmetry, meaning of 209</li>
+            <li>Synapta, egg of 453</li>
+            <li>Syncytium 200</li>
+            <li>Synhelia 327</li>
+            <li>Szielasko, A. 654</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Tadpole, growth of 83, 114, 138, 153</li>
+            <li>Tait, P. G. 35, 43, 207, 644</li>
+            <li>Taonia 355, 356</li>
+            <li>Tapetum 407</li>
+            <li>Tapir 741, 763</li>
+            <li>Taylor, W. W. 277, 282, 426, 428</li>
+            <li>Teeth 424, 612, 632</li>
+            <li>Telescopium 557</li>
+            <li>Telesius, Bernardinus 656</li>
+            <li>Tellina 562</li>
+            <li>Temperature coefficient 109</li>
+            <li>Terebra 529, 557, 559</li>
+            <li>Terebratula 568, 574, 576</li>
+            <!-- page 792 (PDF 812) -->
+            <li>Teredo 414</li>
+            <li>Terni, T. 35</li>
+            <li>Terquem, O. 329</li>
+            <li>Tesch, J. J. 573</li>
+            <li>Tetractinellida 443, 450</li>
+            <li>Tetrahedral symmetry 315, 396, 476</li>
+            <li>Tetrakaidecahedron 337</li>
+            <li>Tetraspores 396</li>
+            <li>Textularia 604</li>
+            <li>Thamnastraea 327</li>
+            <li>Thayer, J. E. 672</li>
+            <li>Thecidium 570</li>
+            <li>Thecosmilia 325</li>
+            <li>Théel, H. 451</li>
+            <li>Thienemann, F. A. L. 653</li>
+            <li>Thistle, capitulum of 639</li>
+            <li>Thoma, R. 666</li>
+            <li>Thomson, James 18, 259; J. A. 465; J. J. 235, 280; Wyville 466</li>
+            <li>Thurammina 256</li>
+            <li>Thyroid gland 136</li>
+            <li>Time-element 51, 496, etc.; time-energy diagram 63</li>
+            <li>Tintinnus 248</li>
+            <li>Tissues, forms of 293</li>
+            <li>Titanotherium 704, 762</li>
+            <li>Tomistoma 753</li>
+            <li>Tomlinson, C. 259, 428</li>
+            <li>Tornier, G. 707</li>
+            <li>Torsion 621, 624</li>
+            <li>Trachelophyllum 249</li>
+            <li>Transformations, theory of 562, 719</li>
+            <li>Traube, M. 287</li>
+            <li>Trees, growth of 119; height of 19</li>
+            <li>Trembley, Abraham 138, 146</li>
+            <li>Treutlein, P. 510</li>
+            <li>Trianea, hairs of 234</li>
+            <li>Triangle, properties of 508; of forces 295</li>
+            <li>Triasters 327</li>
+            <li>Trichodina 252</li>
+            <li>Trichomastix 267</li>
+            <li>Triepel, H. 683, 684</li>
+            <li>Triloculina 595</li>
+            <li>Triton 554</li>
+            <li>Trochus 377, 557, 560; embryology of 340</li>
+            <li>Tröndle, A. 625</li>
+            <li>Trophon 526</li>
+            <li>Trout, growth of 94</li>
+            <li>Trypanosomes 245, 266, 269</li>
+            <li>Tubularia 125, 126, 146</li>
+            <li>Turbinate shells 534</li>
+            <li>Turbo 518, 555</li>
+            <li>Turgor 125</li>
+            <li>Turner, Sir W. 769</li>
+            <li>Turritella 489, 524, 527, 555, 557, 559</li>
+            <li>Tusks 515, 612</li>
+            <li>Tutton, A. E. H. 202</li>
+            <li>Twining plants 624</li>
+            <li>Tyndall, John 428</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Umbilicus of shell 547</li>
+            <li>Underfeeding, effect of 106</li>
+            <li>Undulatory membrane 266</li>
+            <li>Unduloid 218, 222, 229, 246, 256</li>
+            <li>Unio 341</li>
+            <li>Univalve shells 553</li>
+            <li>Urechinus 664</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Vaginicola 248</li>
+            <li>Vallisneri, Ant. 138</li>
+            <li>Van Iterson, G. 595</li>
+            <li>Van Rees, R. 374</li>
+            <li>Van't Hoff, J. H. 1, 110, 433</li>
+            <li>Variability 78, 103</li>
+            <li>Venation of wings 385</li>
+            <li>Verhaeren, Emile 778</li>
+            <li>Verworn, M. 198, 211, 467, 605</li>
+            <li>Vesque, J. 412</li>
+            <li>Vierordt, K. 73</li>
+            <li>Villi 32</li>
+            <li>Vincent, J. H. 323</li>
+            <li>Vines, S. H. 502</li>
+            <li>Virchow, R. 200, 286</li>
+            <li>Vital phenomena 14, 417, etc.</li>
+            <li>Vitruvius 740</li>
+            <li>Volkmann, A. W. 669</li>
+            <li>Voltaire 4, 146</li>
+            <li>Vorticella 237, 246, 291</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Wager, H. W. T. 259</li>
+            <li>Walking 30</li>
+            <li>Wallace, A. R. 5, 432, 549</li>
+            <li>Wallich-Martius 77</li>
+            <li>Warburg, O. 161</li>
+            <li>Warburton, C. 233</li>
+            <li>Ward, H. Marshall 133</li>
+            <li>Warnecke, P. 93</li>
+            <li>Watase, S. 378</li>
+            <li>Water, in growth 125</li>
+            <li>Watson, F. R. 323</li>
+            <li>Weber, E. H. 210, 259, 669; E. H. and W. E. 30; Max 91</li>
+            <li>Weight, curve of 64, etc.</li>
+            <li>Weismann, A. 158</li>
+            <li>Werner, A. G. 19</li>
+            <li>Wettstein, R. von 728</li>
+            <li>Whale, affinities 716; size 21; structure 708</li>
+            <li>Whipple, I. L. 123</li>
+            <li>Whitman, C. O. 157, 164, 193, 194, 199, 200</li>
+            <li>Whitworth, W. A. 506, 512</li>
+            <li>Wiener, A. F. 45</li>
+            <li>Wildeman, E. de 307, 355</li>
+            <li>Willey, A. 425, 548, 555, 578</li>
+            <li>Williamson, W. C. 423, 609</li>
+            <li>Willughby, Fr. 318</li>
+            <!-- page 793 (PDF 813) -->
+            <li>Wilson, E. B. 150, 163, 173, 195, 199, 311, 341, 342, 398, 453</li>
+            <li>Winge, O. 433</li>
+            <li>Winter eggs 283</li>
+            <li>Wissler, Clark 79</li>
+            <li>Wissner, J. 636</li>
+            <li>Wöhler, Fr. 416, 420</li>
+            <li>Wolff, J. 683; J. C. F. 3, 51, 155</li>
+            <li>Wood, R. W. 590</li>
+            <li>Woods, R. H. 666</li>
+            <li>Woodward, H. 578; S. P. 554, 567</li>
+            <li>Worthington, A. M. 235, 254<!-- the page shows a speck over the comma after "235", so that it looks like a semicolon --></li>
+            <li>Wreszneowski, A. 249</li>
+            <li>Wright, Chauncey 335</li>
+            <li>Wright, T. Strethill 210</li>
+            <li>Wyman, Jeffrey 335</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Yeast cell 213, 242</li>
+            <li>Yield-point 679</li>
+            <li>Yolk of egg 165, 660</li>
+            <li>Young, Thomas 9, 36, 669, 691</li>
+        </ul>
+    </p>
+    <p>
+        <ul cols="2" marker="">
+            <li>Zangger, H. 282</li>
+            <li>Zeising, A. 636, 650</li>
+            <li>Zeleny, C. 149</li>
+            <li>Zeuglodon 716</li>
+            <li>Zeuthen, H. G. 511</li>
+            <li>Ziehen, Ch. 92</li>
+            <li>Zittel, K. A. von 325, 327, 548, 584</li>
+            <li>Zoogloea 282</li>
+            <li>Zschokke, F. 683</li>
+            <li>Zsigmondy 39</li>
+            <li>Zuelzer, M. 165</li>
+        </ul>
+    </p>
+    <!-- The printer's imprint at the foot of p. 793, set in capitals across the page. -->
+    <p>
+        Cambridge: Printed by J. B. Peace, M.A., at the University Press
     </p>
 </appendix>
