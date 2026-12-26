@@ -1,0 +1,17 @@
+entry: ch1
+decisions:
+  - pdf_page: 23
+    where: "p. 3, \"and ears to hear withal\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints \"hear\" (\"eyes to see and ears to hear withal\"); not OCR damage"
+  - pdf_page: 30
+    where: "p. 10, footnote: Papillon, Histoire de la philosophie moderne"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints the French title \"Histoire de la philosophie moderne\"; \"philosophie\" is correct"
+summary: "The Claude reviewer found nothing; both automatic checks (\"hear\", \"philosophie\") were checked on the scan and are correct as transcribed. No changes to the entry."
