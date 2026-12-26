@@ -1,0 +1,3 @@
+entry: epilogue
+decisions: []
+summary: "The single reviewer (claude) reported no findings for PDF pages 798–799, and there are no worker checks. A spot check on the page image confirmed 'règle' (grave accent, where the OCR read 'régle'), so I made no changes and found nothing new."
