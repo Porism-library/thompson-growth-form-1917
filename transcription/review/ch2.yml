@@ -1,0 +1,24 @@
+entry: ch2
+decisions:
+  - pdf_page: 45
+    pdf_pages: [45]
+    where: "all through the entry: raised decimal points (pp. 25, 26, 31, 38-45, 48) and baseline product stops"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "The transcription already follows the 'Write:' form in conventions.md (1{\\cdot}75 in mathematics, a bare · in running text, k\\,.\\,L^2 for products), and every occurrence matches the page. conventions.md still marks the raised decimal point as not settled. A person must decide, for the whole book, whether to keep the raised point (\\cdot / ·) or change it to '.'. Nothing was changed. The full-size photograph of PDF 45 (zooms p45-ratio-line-photo, p45-period-examples-photo) shows the decimal points in '8 : 11·3' and '1 : 1·4' standing clearly at mid-height of the figures, while the full stop straight after '1·4.' and after 'bird increases.' sits on the baseline: the two signs are plainly different, and the transcription (11{\\cdot}3, 1{\\cdot}4) matches what is printed. So the photograph settles the reading but not the question, which is a book-wide rule for conventions.md and still needs a person."
+  - pdf_page: 60
+    where: "p. 40, 'Clerk Maxwell dealt with this matter in his article “Atom”'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed at 300 dpi, the page clearly prints 'articie': a short dotted i, not the tall l. The transcription had silently corrected it to 'article'. It now keeps 'articie' with a comment marking the misprint."
+  - pdf_page: 69
+    where: "p. 49, 'to this bold conception'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page plainly prints 'bold conception', and that reading makes sense. It is not OCR damage."
+summary: "Three findings. The misprint 'articie' (PDF 60) had been silently corrected, so it is restored with a comment. 'bold' on PDF 69 is right. The raised decimal points match the page and the conventions, but they are left as a question because conventions.md has not settled that rule for the book."
