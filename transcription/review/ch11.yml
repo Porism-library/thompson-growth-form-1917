@@ -1,0 +1,87 @@
+entry: ch11
+decisions:
+  - pdf_page: 525
+    where: "small type at top of p. 505: 'when α tends to 90°', 'cot α' (each occurrence), 'a(1 + θ cot α)', 'a′', 'aθ cot α'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The sense settles these: the angle is the one that 'tends to 90°' and that always follows 'cot', so α. The initial chamber a′ and the coefficient a of θ cot α are constants, so a. The transcriber (800 dpi) and the reviewer (273 dpi) both saw the stem of a in these places. Bash was denied in this session, so I could not run ./scan zoom myself; I checked the 150-dpi page only."
+  - pdf_page: 525
+    where: "small type at top of p. 505: the base of 'r = a^{θ cot α}'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The archive's full-size photograph settles it (zooms q525-base, q525-base-max). The base is an italic a: a round bowl closed on the right by a straight vertical stem, with a short tail at the foot. It has the same shape as the factor a before '(1 +' on the next line (q525-line2-max) and the body-size a in 'log r/log a' and 'since a is' (q525-bodya). It has no crossbar or open c-shape, so it cannot be e or ϵ. The body-size α in 'cos α' on PDF 526 (q526-cosalpha) is round and open, with no stem. This rests on what is printed, not on the mathematics. The entry's a is right, and nothing changes."
+  - pdf_page: 531
+    where: "footnote † (ch11-fn-9), Zeuthen's title"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints 'Theorème', with no acute accent on the first e. Written as printed, with a comment."
+  - pdf_page: 531
+    where: "raised decimal point and baseline product stop, throughout (PDF 531, 539–542, 554, 556, 559–560, 563, 565, 571–572, 577–579, 583–584)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The transcription copies what the page prints: a raised point (· in text and tables, {\\cdot} in mathematics) and a spaced baseline stop for products. That is the form conventions.md says to write. Keeping · or normalising it to '.' is a book-wide choice for conventions.md, not a fault in this entry, so nothing changes here."
+  - pdf_page: 539
+    where: "Turbo duplicatus table (widths and geometrical progression), heading row"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "No rule is printed under the headings; took out bottom=\"minor\"."
+  - pdf_page: 556
+    where: "small type: 'the angle α', 'as α tends to 0', 'k (i.e. cot α)', 'r = aε^{θ cot α}', 'aε^{kθ}', 'log (r/a)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The sense settles every occurrence: the angle that tends to 0 and follows 'cot' is α. The coefficient of ε, which r is divided by in log(r/a), is a. The transcriber's 900-dpi zoom agrees."
+  - pdf_page: 558
+    where: "small type: 'cot α = (x_2^2 − x_1^2)/2μs'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The formula gives the spiral angle (compare cot α = (ρ1 − ρ2)/s just above), so the letter after 'cot' is α."
+  - pdf_page: 565
+    where: "display R_1R_2 = ae^{2(θ+π)cot α} = r^2, with footnote ch11-fn-26"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The printed * was kept as a literal star in the display as well as the fn, so the note had two marks. Took out the \\text{*}. The fn after the display gives the one mark."
+  - pdf_page: 577
+    where: "Ratio of breadth of consecutive whorls, heading row"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "No rule is printed under the headings; took out bottom=\"minor\"."
+  - pdf_page: 578
+    where: "sideways table of spiral angles, heading row"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "No rule is printed under the headings; took out bottom=\"minor\"."
+  - pdf_page: 583
+    where: "Of Bivalve Shells, the displays x^2/a^2 − 2x/a + y^2/b^2 = 0 and (x−a)^2/a^2 + y^2/b^2 = 1"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Broken type, not a printed minus. The transcriber's 1000-dpi zoom and the reviewer's zoom both show a speck where the upright of the plus should be. The plus in the third display is broken the same way, only less. The ellipse needs a plus, and the inline x^2/a^2 + y^2/b^2 = 1 just above prints one. The existing comment records what the page shows."
+  - pdf_page: 584
+    where: "Chords of an ellipse table, heading row"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "No rule is printed under the headings; took out bottom=\"minor\"."
+summary: "Fixed six things: the accent wrongly added to Zeuthen's title, the doubled footnote mark in the PDF 565 display, and four heading rules that the page does not print. Rejected the footnote-type a/α readings that the sense settles, the raised-point finding and the broken plus on PDF 583. The full-size photograph of PDF 525 settled the last question: the base of r = a^{θ cot α} is printed as an italic a, as transcribed. No questions remain."
