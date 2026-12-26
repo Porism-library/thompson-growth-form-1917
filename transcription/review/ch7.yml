@@ -1,0 +1,45 @@
+entry: ch7
+decisions:
+  - pdf_page: 321
+    pdf_pages: [321, 344]
+    where: "p. 301, '2 sin 60° = 1·732' and 'or ·866 times the diameter'; p. 324, '0·907n²'"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "Raised decimal points, which conventions.md leaves open ('flag each occurrence'). Kept as printed: 1{\\cdot}732 and 0{\\cdot}907 in mathematics, and the character · in the prose '·866'. A person must decide the book-wide rule (keep · or normalise to '.') and apply it here. The 400-dpi photograph (zooms p321-1732, p321-866, p344-907) shows all three points sitting at mid-height, level with the middle of the figures. They are clearly raised and look nothing like the baseline full stops on p. 324 (zooms p344-dots1, p344-910n2b), so the transcription matches the page. The photograph settles what is printed, but not the open book-wide rule, so this stays a question."
+  - pdf_page: 326
+    where: "footnote, 'Bull. Soc. Belge de Microscopie'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "French journal title, Bulletin de la Société Belge de Microscopie; not OCR damage."
+  - pdf_page: 344
+    pdf_pages: [344, 351]
+    where: "p. 324, 'd² . π/4', '(n . δ)² × π/4', '9/10 . n²'; p. 331, 'a/2 . cot θ'"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "Products written with a full stop on the baseline, which conventions.md leaves open ('flag each occurrence'). Kept in the convention's Write form (\\,.\\,). A person must decide the book-wide rule and apply it here. The 400-dpi photograph of p. 324 (zooms p344-dots1, p344-910n2b) shows the dots in 'd² . π/4', '(n . δ)²' and '9/10 . n²' sitting on the baseline with space on both sides. They are the same size and height as the sentence full stops ('π/4.', 'nearly.'), and unlike the raised point in '0·907' (zoom p344-907). So the \\,.\\, form matches the page. The p. 331 instance is on a page without a photograph and was not re-examined. The photograph settles what is printed, but not the open book-wide rule, so this stays a question."
+  - pdf_page: 349
+    where: "French quotation, 'ont les deux angles'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "French verb 'ont' inside a French quotation; correct as printed."
+  - pdf_page: 351
+    where: "p. 331, 'when cos θ = 1/√3'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed: the glyph is a θ with its cross-bar broken off, so it looks like a 6; the θ two words later is whole. cos 6 makes no sense in the proof (dArea/dθ = 0 gives cos θ = 1/√3), so θ is the reading, and the existing comment records what the page shows."
+  - pdf_page: 354
+    where: "French quotation, 'elles deviennent donc', 'il est donc nécessaire'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "French conjunction 'donc' inside a French quotation; correct as printed."
+summary: "No changes to the transcription. The three OCR-check words are real French (a journal title and a French quotation), and the broken θ on p. 331 is correctly kept as θ with a comment. The raised decimal points and baseline product dots stay open as minor questions, because conventions.md has not yet settled that rule. The 400-dpi photographs of PDF 321 and 344 confirm that the transcription matches what is printed in both."
