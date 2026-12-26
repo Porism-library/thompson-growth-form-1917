@@ -1,0 +1,17 @@
+entry: ch13
+decisions:
+  - pdf_page: 635
+    where: "p. 615, 'it seems merely to be bent into a hook'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page clearly prints 'bent into a hook' (of the chamois horn); 'book' would make no sense here."
+  - pdf_page: 637
+    where: "p. 617, line 8, 'the moufflon. Ovis Ammon, etc.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints a full stop after 'moufflon' (round dot, no tail, unlike the comma after 'Ammon'); the transcription had silently made it a comma. Restored the full stop, with a comment marking the misprint."
+summary: "Two findings. 'hook' on p. 615 is what the page prints, so that one is rejected. The printed full stop after 'moufflon' on p. 617 had been quietly changed to a comma; it is now kept as printed, with a comment marking the misprint."

@@ -2,7 +2,1040 @@
 <!-- Original: XIII. The shapes of horns, and of teeth or tusks: with a note on torsion -->
 <chapter xml:id="ch13" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The shapes of horns, and of teeth or tusks: with a note on torsion</title>
+
+    <introduction>
+    <!-- page 612 (PDF 632) -->
     <p>
-        Not yet transcribed (printed pages 612-634).
+        We have had so much to say on the subject of shell-spirals
+        that we must deal briefly with the analogous problems which are
+        presented by the horns of sheep, goats, antelopes and other
+        horned quadrupeds; and all the more, because these horn-spirals
+        are on the whole less symmetrical, less easy of measurement than
+        those of the shell, and in other ways also are less easy of investigation.
+        Let us dispense altogether in this case with mathematics;
+        and be content with a very simple account of the configuration
+        of a horn.
     </p>
+
+    <p>
+        There are three types of horn which deserve separate consideration:
+        firstly, the horn of the rhinoceros; secondly the
+        horns of the sheep, the goat, the ox or the antelope, that is to say,
+        of the so-called hollow-horned ruminants; and thirdly, the solid
+        bony horns, or <q>antlers,</q> which are characteristic of the deer.
+    </p>
+
+    <p>
+        The horn of the rhinoceros presents no difficulty. It is
+        physiologically equivalent to a mass of consolidated hairs, and,
+        like ordinary hair, it consists of non-living or <q>formed</q> material,
+        continually added to by the living tissues at its base. In section,
+        that is to say in the form of its <q>generating curve,</q> the horn is
+        approximately elliptical, with the long axis fore-and-aft, or, in
+        some species, nearly circular. Its longitudinal growth proceeds
+        with a maximum velocity anteriorly, and a minimum posteriorly;
+        and the ratio of these velocities being constant, the horn curves
+        into the form of a logarithmic spiral in the manner that we have
+        already studied. The spiral is of small angle, but in the longer-horned
+        species, such as the great white rhinoceros (Ceratorhinus),
+        the spiral form is distinctly to be recognised. As the horn
+        <!-- page 613 (PDF 633) -->
+        occupies a median position on the head,<mdash/>a position, that is to say,
+        of symmetry in respect to the field of force on either side,<mdash/>there
+        is no tendency towards a lateral twist, and the horn accordingly
+        develops as a <em>plane</em> logarithmic spiral. When two horns coexist,
+        the hinder one is much the smaller of the two: which is as much
+        as to say that the force, or rate, of growth diminishes as we pass
+        backwards, just as it does within the limits of the single horn.
+        And accordingly, while both horns have <em>essentially</em> the same
+        shape, the spiral curvature is less manifest in the second one,
+        simply by reason of its comparative shortness.
+    </p>
+
+    <p>
+        The paired horns of the ordinary hollow-horned ruminants,
+        such as the sheep or the goat, grow under conditions which are
+        in some respects similar, but which differ in other and important
+        respects from the conditions under which the horn grows in the
+        rhinoceros. As regards its structure, the entire horn now consists
+        of a bony core with a covering of skin; the inner, or dermal,
+        layer of the latter is richly supplied with nutrient blood-vessels,
+        while the outer layer, or epidermis, develops the fibrous or
+        chitinous material, chemically and morphologically akin to a
+        mass of cemented or consolidated hairs, which constitutes the
+        <q>sheath</q> of the horn. A zone of active growth at the base of
+        the horn keeps adding to this sheath, ring by ring, and the specific
+        form of this annular zone is, accordingly, that of the <q>generating
+        curve</q> of the horn. Each horn no longer lies, as it does in the
+        rhinoceros, in the plane of symmetry of the animal of which it
+        forms a part; and the limited field of force concerned in the
+        genesis and growth of the horn is bound, accordingly, to be more
+        or less laterally asymmetrical. But the two horns are in symmetry
+        one with another; they form <q>conjugate</q> spirals, one
+        being the <q>mirror-image</q> of the other. Just as in the hairy coat
+        of the animal each hair, on either side of the median <q>parting,</q>
+        tends to have a certain definite direction of its own axis, inclined
+        away from the median axial plane of the whole system, so is it
+        both with the bony core of the horn and with the consolidated
+        mass of hairs or hair-like substance which constitutes its sheath;
+        the primary axis of the horn is more or less inclined to, and may
+        even be nearly perpendicular to, the axial plane of the animal.
+    </p>
+
+    <p>
+        The growth of the horny sheath is not continuous, but more or
+        <!-- page 614 (PDF 634) -->
+        less definitely periodic: sometimes, as in the sheep, this periodicity
+        is particularly well-marked, and causes the horny sheath to be
+        composed of a series of all but separate rings, which are supposed
+        to be formed year by year, and so to record the age of the animal<!-- Original: footnote * --><fn xml:id="ch13-fn-rings">In the case of the ram's horn, the assumption that the rings are annual is
+        probably justified. In cattle they are much less conspicuous, but are sometimes
+        well-marked in the cow; and in Sweden they are then called <q>calf-rings,</q> from
+        a belief that they record the number of offspring. That is to say, the growth of
+        the horn is supposed to be retarded during gestation, and to be accelerated after
+        parturition, when superfluous nourishment seeks a new outlet. (Cf. Lönnberg,
+        <pubtitle>P.Z.S.</pubtitle>, p. 689, 1900.)</fn>.
+    </p>
+
+    <p>
+        Just as we sought for the true generating curve in the orifice,
+        or <q>lip,</q> of the molluscan shell, so we might be apt to assume
+        that in the spiral horn the generating curve corresponded to the
+        lip or margin of one of the horny rings or annuli. This annular
+        margin, or boundary of the ring, is usually a sinuous curve, not
+        lying in a plane, but such as would form the boundary of an
+        anticlastic surface of great complexity: to the meaning and origin
+        of which phenomenon we shall return presently. But, as we have
+        already seen in the case of the molluscan shell, the complexities
+        of the lip itself, or of the corresponding lines of growth upon the
+        shell, need not concern us in our study of the development of the
+        spiral: inasmuch as we may substitute for these actual boundary
+        lines, their <q>trace,</q> or projection on a plane perpendicular to the
+        axis<mdash/>in other words the simple outline of a transverse section
+        of the whorl. In the horn, this transverse section is often circular
+        or nearly so, as in the oxen and many antelopes: it now and then
+        becomes of somewhat complicated polygonal outline, as in a
+        highland ram: but in many antelopes, and in most of the sheep,
+        the outline is that of an isosceles, or sometimes nearly equilateral
+        triangle, a form which is typically displayed, for instance, in
+        <em>Ovis Ammon</em>. The horn in this latter case is a trihedral prism,
+        whose three faces are, (1) an upper, or frontal face, in continuation
+        of the plane of the frontal bone; (2) an outer, or orbital, starting
+        from the upper margin of the orbit; and (3) an inner, or <q>nuchal,</q>
+        abutting on the parietal bone<!-- Original: footnote † --><fn xml:id="ch13-fn-brooke-sheep">Cf. Sir V. Brooke, On the Large Sheep of the Thian Shan, <pubtitle>P.Z.S.</pubtitle>, p. 511. 1875.<!-- "p. 511. 1875.": a full stop after 511, confirmed at 600 dpi (PDF 634). --></fn>. Along these three faces, and
+        their corresponding angles or edges, we can trace in the fibrous
+        substance of the horn a series of homologous spirals, such as we
+        <!-- page 615 (PDF 635) -->
+        have called in a preceding chapter the <q><em>ensemble</em> of generating
+        spirals</q> which constitute the surface.
+    </p>
+
+    <p>
+        In some few cases, of which the male musk ox is one of the
+        most notable, the horn is not developed in a continuous spiral
+        curve. It changes its shape as growth proceeds; and this, as
+        we have seen, is enough to show that it does not constitute a
+        logarithmic spiral. The reason is that the bony exostoses, or
+        horn-cores, about which the horny sheath is shaped and moulded,
+        neither grow continuously nor even remain of constant size after
+        attaining their full growth. But as the horns grow heavy the
+        bony core is bent downwards by their weight, and so guides the
+        growth of the horn in a new direction. Moreover as age advances,
+        the horn-core is further weakened and to a great extent absorbed:
+        and the horny sheath or horn proper, deprived of its support,
+        continues to grow, but in a flattened curve very different from
+        its original spiral<!-- Original: footnote * --><fn xml:id="ch13-fn-musk-ox">Cf. Lönnberg, E., On the Structure of the Musk Ox, <pubtitle>P.Z.S.</pubtitle>, pp. 686<ndash/>718,
+        1900.</fn>. The chamois is a somewhat analogous case.
+        Here the terminal, or oldest, part of the horn is curved; it tends
+        to assume a spiral form, though from its comparative shortness
+        it seems merely to be bent into a hook. But later on, the bony
+        core within, as it grows and strengthens, stiffens the horn, and
+        guides it into a straighter course or form. The same phenomenon
+        <!-- page 616 (PDF 636) -->
+        of change of curvature, manifesting itself at the time when, or
+        the place where, the horn is freed from the support of the internal
+        core, is seen in a good many other antelopes (such as the hartebeest)
+        and in many buffaloes; and the cases where it is most manifest
+        appear to be those where the bony core is relatively short, or
+        relatively weak.
+    </p>
+
+    <!-- Original: Fig. 318, page 615 (PDF 635) -->
+    <figure xml:id="ch13-figure-rams-horns">
+        <caption>Diagram of Ram's horns. (After Sir Vincent Brooke, from
+        <pubtitle>P.Z.S.</pubtitle>) <em>a</em>, frontal; <em>b</em>, orbital; <em>c</em>, nuchal surface.</caption>
+        <image source="ch13-figure-1" width="87%">
+            <description>
+                <p>
+                    A line drawing of a ram's skull seen from the front, with its two horns. The
+                    narrow skull hangs downward in the middle, with the eye sockets at either side
+                    and the muzzle at the bottom. From the top of the skull each horn rises, arches
+                    outward and down in a broad curve, and ends in a point sweeping out sideways
+                    and slightly upward, the two horns mirror images of each other. On the right
+                    horn three surfaces are lettered: <em>a</em> on the upper face near the top of
+                    the arch, <em>b</em> on the outer face just beyond it, and <em>c</em> on the
+                    lower sweep of the horn near its tip. Shading marks the edges where the faces
+                    meet. The edge of a library stamp shows at the right.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Fig. 319, page 616 (PDF 636) -->
+    <figure xml:id="ch13-figure-arabian-goat">
+        <caption>Head of Arabian Wild Goat, <em>Capra sinaitica</em>. (After
+        Sclater, from <pubtitle>P.Z.S.</pubtitle>)</caption>
+        <image source="ch13-figure-2" width="65%">
+            <description>
+                <p>
+                    A shaded drawing of the head of a wild goat in profile, facing left, with a
+                    beard under the chin. Two long horns rise from the top of the head and sweep
+                    backward in great arcs, the nearer one curving up, back and down again almost
+                    to a semicircle, the farther one curving back to the right with its tip
+                    turning down. The front edges of the horns carry a row of close transverse
+                    ridges along their length.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        But in the great majority of horns, we have no difficulty in
+        recognising a continuous logarithmic spiral, nor in referring it, as
+        before, to an unequal rate of growth (parallel to the axis) on two
+        opposite sides of the horn, the inequality maintaining a constant
+        ratio as long as growth proceeds. In certain antelopes, such as
+        the gemsbok, the spiral angle is very small, or in other words
+        the horn is very nearly straight; in other species of the same
+        genus Oryx, such as the Beisa antelope and the Leucoryx, a gentle
+        <!-- page 617 (PDF 637) -->
+        curve (not unlike though generally less than that of a Dentalium
+        shell) is evident; and the spiral angle, according to the few
+        measurements I have made, is found to measure from about
+        20<degree/> to nearly 40<degree/>. In some of the large wild goats, such as the
+        Scinde wild goat, we have a beautiful logarithmic spiral, with a
+        constant angle of rather less than 70<degree/>; and we may easily arrange
+        a series of forms, such for example as the Siberian ibex, the
+        moufflon.<!-- Misprint kept as printed: the page prints a full stop after "moufflon" (a round dot with no tail, unlike the comma after "Ammon"), where the list wants a comma (PDF 637). --> <em>Ovis Ammon</em>, etc., and ending with the long-horned
+        Highland ram: in which, as we pass from one to another, we
+        recognise precisely homologous spirals, with an increasing angular
+        constant, the spiral angle being, for instance, about 75<degree/> or rather
+        less in <em>Ovis Ammon</em>, and in the Highland ram a very little more.
+        We have already seen that in the neighbourhood of 70<degree/> or 80<degree/>
+        a small change of angle makes a marked difference in the appearance
+        of the spire: and we know also that the actual length of the
+        horn makes a very striking difference, for the spiral becomes
+        especially conspicuous to the eye when a horn or shell is long
+        enough to shew several whorls, or at least a considerable part of
+        one entire whorl.
+    </p>
+
+    <p>
+        Even in the simplest cases, such as the wild goats, the spiral
+        is never (strictly speaking) a plane or discoid spiral: but in
+        greater or less degree there is always superposed upon the plane
+        logarithmic spiral a helical spiral in space. Sometimes the latter
+        is scarcely apparent, for the helical curvature is comparatively
+        small, and the horn (though long, as in the said wild goats) is not
+        nearly long enough to shew a complete convolution: at other
+        times, as in the ram, and still better in many antelopes, such as
+        the koodoo, the helicoid or corkscrew curve of the horn is its
+        most characteristic feature.
+    </p>
+
+    <p>
+        Accordingly we may study, as in the molluscan shell, the
+        helicoid component of the spire<mdash/>in other words the variation in
+        what we have called (on p. 555<!-- XREF: ch11, page 555 (PDF 575), the angle θ of the helicoid spire of a shell -->) the angle <m>\theta</m>. This factor it is
+        which, more than the constant angle of the logarithmic spiral,
+        imparts a characteristic appearance to the various species of
+        sheep, for instance to the various closely allied species of Asiatic
+        wild sheep, or Argali. In all of these the constant angle of the
+        logarithmic spiral is very much the same, but the shearing component
+        differs greatly. And thus the long drawn out horns of
+        <!-- page 618 (PDF 638) -->
+        <em>Ovis Poli</em>, four feet or more from tip to tip, differ conspicuously
+        from those of <em>Ovis Ammon</em> or <em>O. hodgsoni</em>, in which a very similar
+        logarithmic spiral is wound (as it were) round a much blunter cone.
+    </p>
+
+    <!-- A wider space separates the paragraphs here in the original (PDF 638), with no heading. -->
+    <p>
+        The ram's horn then, like the snail's shell, is a curve of double
+        curvature, in which one component has imposed upon the structure
+        a plane logarithmic spiral, and the other has produced a continuous
+        displacement, or <q>shear,</q> proportionate in magnitude to, and
+        perpendicular or otherwise inclined in direction to, the axis of
+        the former spiral curvature. The result is precisely analogous to
+        that which we have studied in the snail and other spiral univalves;
+        but while the form, and therefore the resultant forces, are similar,
+        the original distribution of force is not the same: for we have not
+        here, as we had in the snail-shell, a <q>columellar</q> muscle, to
+        introduce the component acting in the direction of the axis. We
+        have, it is true, the central bony core, which in part performs an
+        analogous function; but the main phenomenon here is apparently
+        a complex distribution of rates of growth, perpendicular to the
+        plane of the generating curve.
+    </p>
+
+    <p xml:id="ch13-p-cardboard">
+        Let us continue to dispense with mathematics, for the mathematical
+        treatment of a curve of double curvature is never very
+        simple, and let us deal with the matter by experiment. We have
+        seen that the generating curve, or transverse section, of a typical
+        ram's horn is triangular in form. Measuring (along the curve of
+        the horn) the length of the three edges of the trihedral structure
+        in a specimen of <em>Ovis Ammon</em>, and calling them respectively the
+        outer, inner, and hinder edges (from their position at the base of
+        the horn, relatively to the skull), I find the outer edge to measure
+        80 cm., the inner 74 cm., and the posterior 45 cm.; let us say
+        that, roughly, they are in the ratio of <m>9 : 8 : 5</m>. Then, if we make
+        a number of little cardboard triangles, equip each with three little
+        legs (I make them of cork), whose relative lengths are as <m>9 : 8 : 5</m>,
+        and pile them up and stick them all together, we straightway
+        build up a curve of double curvature precisely analogous to the
+        ram's horn: except only that, in this first approximation, we have
+        not allowed for the gradual increment (or decrement) of the
+        triangular surfaces, that is to say, for the <em>tapering</em> of the horn
+        due to the growth in its own plane of the generating curve.
+    </p>
+
+    <!-- page 619 (PDF 639) -->
+    <p>
+        In this case then, and in most other trihedral or three-sided
+        horns, one of the three components, or three unequal velocities of
+        growth, is of relatively small magnitude, but the other two are
+        nearly equal one to the other. It would involve but little change
+        for these latter to become precisely equal; and again but little to
+        turn the balance of inequality the other way. But the immediate
+        consequence of this altered ratio of growth would be that the
+        horn would appear to wind the other way, as it does in the
+        antelopes, and also in certain goats, e.g. the markhor, <em>Capra
+        falconeri</em>.
+    </p>
+
+    <!-- Set in small type in the original (PDF 639). -->
+    <p>
+        For these two opposite directions of twist Dr Wherry has introduced a
+        convenient nomenclature. When the horn winds so that we follow it from
+        base to apex in the direction of the hands of a watch, it is customary to call
+        it a <q>left-handed</q> spiral. Such a spiral we have in the horn on the left-hand
+        side of a ram's head. Accordingly, Dr Wherry calls the condition <em>homonymous</em>,
+        where, as in the sheep, a right-handed spiral is on the right side of the head,
+        and a left-handed spiral on the left side; while he calls the opposite condition
+        <em>heteronymous</em>, as we have it in the antelopes, where the right-handed twist
+        is on the left side of the head, and the left-handed twist on the right-hand side.
+        Among the goats, we may have either condition. Thus the domestic and
+        most of the wild goats agree with the sheep; but in the markhor the twisted
+        horns are heteronymous, as in the antelopes. The difference, as we have
+        seen, is easily explained; and (very much as in the case of our opposite spirals
+        in the apple-snail, referred to on p. 560<!-- XREF: ch11, page 560 (PDF 580), the opposite (right- and left-handed) spirals of the apple-snail -->), it has no very deep importance.
+    </p>
+
+    <p>
+        Summarised then, in a very few words, the argument by which
+        we account for the spiral conformation of the horn is as follows:
+        The horn elongates by dint of continual growth within a narrow
+        zone, or annulus, at its base. If the rate of growth be identical
+        on all sides of this zone, the horn will grow straight; if it be
+        greater on one side than on the other, the horn will become curved:
+        and it probably <em>will</em> be greater on one side than on the other,
+        because each single horn occupies an unsymmetrical field with
+        reference to the plane of symmetry of the animal. If the maximal
+        and minimal velocities of growth be precisely at opposite sides
+        of the zone of growth, the resultant spiral will be a plane spiral:
+        but if they be not precisely or diametrically opposite, then the
+        spiral will be a spiral in space, with a winding or helical component;
+        and it is by no means likely that the maximum and
+        minimum <em>will</em> occur at precisely opposite ends of a diameter, for
+        <!-- page 620 (PDF 640) -->
+        no such plane of symmetry is manifested in the field of force to
+        which the growing annulus corresponds or appertains.
+    </p>
+
+    <p>
+        Now we must carefully remember that the rates of growth of
+        which we are here speaking are the net rates of longitudinal
+        increment, in which increment the activity of the living cells in
+        the zone of growth at the base of the horn is only one (though it
+        is the fundamental) factor. In other words, if the horny sheath
+        were continually being added to with equal rapidity all round its
+        zone of active growth, but at the same time had its elongation
+        more retarded on one side than the other (prior to its complete
+        solidification) by varying degrees of adhesion or membranous
+        attachment to the bone core within, then the net result would be
+        a spiral curve precisely such as would have arisen from initial
+        inequalities in the rate of growth itself. It seems highly probable
+        that this is a very important factor, and sometimes even the
+        chief factor in the case. The same phenomenon of attachment to
+        the bony core, and the consequent friction or retardation with
+        which the sheath slides over its surface, will lead to various
+        subsidiary phenomena: among others to the presence of transverse
+        folds or corrugations upon the horn, and to their unequal distribution
+        upon its several faces or edges. And while it is perfectly true
+        that nearly all the characters of the horn can be accounted
+        for by unequal velocities of longitudinal growth upon its different
+        sides, it is also plain that the actual field of force is a very complicated
+        one indeed. For example, we can easily see that (at least
+        in the great majority of cases) the direction of growth of the
+        horny fibres of the sheath is by no means parallel to the axis of
+        the core within; accordingly these fibres will tend to wind in a
+        system of helicoid curves around the core, and not only this
+        helicoid twist but any other tendency to spiral curvature on the
+        part of the sheath will tend to be opposed or modified by the
+        resistance of the core within. But on the other hand living bone
+        is a very plastic structure, and yields easily though slowly to any
+        forces tending to its deformation; and so, to a considerable
+        extent, the bony core itself will tend to be modelled by the curvature
+        which the growing sheath assumes, and the final result will
+        be determined by an equilibrium between these two systems of
+        forces.
+    </p>
+
+    <!-- page 621 (PDF 641) -->
+    <p>
+        While it is not very safe, perhaps, to lay down any general
+        rule as to what horns are more, and what are less spirally curved,
+        I think it may be said that, on the whole, the thicker the horn,
+        the greater is its spiral curvature. It is the slender horns, of such
+        forms as the Beisa antelope, which are gently curved, and it is
+        the robust horns of goats or of sheep in which the curvature is
+        more pronounced. Other things being the same, this is what we
+        should expect to find; for it is where the transverse section of
+        the horn is large that we may expect to find the more marked
+        differences in the intensity of the field of force, whether of active
+        growth or of retardation, on opposite sides or in different sectors
+        thereof.
+    </p>
+
+    <!-- Original: Fig. 320, page 621 (PDF 641) -->
+    <figure xml:id="ch13-figure-ovis-ammon">
+        <caption>Head of <em>Ovis Ammon</em>, shewing St Venant's curves.</caption>
+        <image source="ch13-figure-3" width="62%">
+            <description>
+                <p>
+                    An outline drawing of the skull of a wild sheep in profile, facing left, with
+                    the jaw and teeth at the lower left and a dark eye socket in the middle. A
+                    massive horn rises from the top of the skull and coils backward, down and
+                    forward again in nearly a full turn, its tip passing below the eye. Across the
+                    horn are drawn the boundaries of its successive rings, each one not a straight
+                    band but a wavy, sinuous line. Two of these lines are lettered near the back of
+                    the coil, A on the inner one and B on the outer.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        But there is yet another and a very remarkable phenomenon
+        which we may discern in the growth of a horn, when it takes the
+        form of a curve of double curvature, namely, an effect of torsional
+        strain; and this it is which gives rise to the sinuous <q>lines of
+        growth,</q> or sinuous boundaries of the separate horny rings, of
+        which we have already spoken. It is not at first sight obvious
+        that a mechanical strain of torsion is necessarily involved in the
+        growth of the horn. In our experimental illustration (<xref ref="ch13-p-cardboard" text="custom">p. 618</xref>), we
+        built up a twisted coil of separate elements, and no torsional
+        strain attended the development of the system. So would it
+        be if the horny sheath grew by successive annular increments,
+        free save for their relation to one another, and having no attachment
+        to the solid core within. But as a matter of fact there is
+        <!-- page 622 (PDF 642) -->
+        such an attachment, by subcutaneous connective tissue, to the
+        bony core; and accordingly a torsional strain will be set up in
+        the growing horny sheath, again provided that the forces of growth
+        therein be directed more or less obliquely to the axis of the core;
+        for a <q>couple</q> is thus introduced, giving rise to a strain which
+        the sheath would not experience were it free (so to speak) to slip
+        along, impelled only by the pressure of its own growth from below.
+        And furthermore, the successive small increments of the growing
+        horn (that is to say, of the horny sheath) are not instantaneously
+        converted from living to solid and rigid substance; but there is
+        an intermediate stage, probably long-continued, during which
+        the new-formed horny substance in the neighbourhood of the zone
+        of active growth is still plastic and capable of deformation.
+    </p>
+
+    <p>
+        Now we know, from the celebrated experiments of St Venant<!-- Original: footnote * --><fn xml:id="ch13-fn-st-venant">St Venant, De la torsion des prismes, avec des considérations sur leur flexion,
+        etc., <pubtitle>Mém. des Savants Étrangers</pubtitle>, Paris, xiv, pp. 233<ndash/>560, 1856.</fn>,
+        that in the torsion of an elastic body, other than a cylinder of
+        circular section, a very remarkable state of strain is introduced.
+        If the body be thus cylindrical (whether solid or hollow), then a
+        twist leaves each circular section unchanged, in dimensions and
+        in figure. But in all other cases, such as an elliptic rod or a
+        prism of any particular sectional form, forces are introduced which
+        act parallel to the axis of the structure, and which warp each
+        section into a complex anticlastic surface. Thus in the case of a
+        triangular and equilateral prism, such as is shewn in section in
+        <xref ref="ch13-figure-st-venant-prism" text="custom">Fig. 321</xref>, if the part of the rod represented in the section be twisted
+        by a force acting in the direction of the arrow, then the originally
+        plane section will be warped as indicated in the diagram:<mdash/>where
+        the full contour-lines represent elevation above, and the dotted
+        lines represent depression below, the original level. On the
+        external surface of the prism, then, contour-lines which were
+        originally parallel and horizontal, will be found warped into sinuous
+        curves, such that, on each of the three faces, the curve will be
+        convex upwards on one half, and concave upwards on the other
+        half of the face. The ram's horn, and still better that of <em>Ovis
+        Ammon</em>, is comparable to such a prism, save that in section it
+        is not quite equilateral, and that its three faces are not plane.
+        The warping is therefore not precisely identical on the three faces
+        <!-- page 623 (PDF 643) -->
+        of the horn; but, in the general distribution of the curves, it is
+        in complete accordance with theory. Similar anticlastic curves
+        are well seen in many antelopes; but they are conspicuous by
+        their absence in the <em>cylindrical</em> horns of oxen.
+    </p>
+
+    <p>
+        The better to illustrate this phenomenon, the nature of which
+        is indeed obvious enough from a superficial examination of the
+        horn, I made a plaster cast of one of the horny rings in a horn of
+        <em>Ovis Ammon</em>, so as to get an accurate pattern of its sinuous edge:
+        and then, filling the mould up with wet clay, I modelled an anticlastic
+        surface, such as to correspond as nearly as possible with
+        the sinuous outline<!-- Original: footnote * --><fn xml:id="ch13-fn-clay">This is not difficult to do, with considerable accuracy, if the clay be kept
+        well wetted, or semi-fluid, and the smoothing be done with a large wet brush.</fn>. Finally, after making a plaster cast of this
+        sectional surface, I drew its contour-lines (as shewn in <xref ref="ch13-figure-horn-section" text="custom">Fig. 322</xref>),
+        with the help of a simple form of spherometer. It will be seen
+        that in great part this diagram is precisely similar to St Venant's
+        diagram of the cross-section of a twisted triangular prism; and
+        this is especially the case in the neighbourhood of the sharp angle
+        of our prismatic section. That in parts the diagram is somewhat
+        asymmetrical is not to be wondered at: and (apart from inaccuracies
+        due to the somewhat rough means by which it was made)
+        this asymmetry can be sufficiently accounted for by anisotropy
+        of the material, by inequalities in thickness of different parts of
+        the horny sheath, and especially (I think) by unequal distributions
+        of rigidity due to the presence of the smaller corrugations of the
+        <!-- page 624 (PDF 644) -->
+        horn. It is apparently on account of these minor corrugations
+        that, in such horns as the Highland ram's, where they are strongly
+        marked, the main St Venant effect is not nearly so well shewn as
+        in the smoother horns such as those of <em>O. Ammon</em> and its immediate
+        congeners<!-- Original: footnote * --><fn xml:id="ch13-fn-argali">The curves are well shewn in most of Sir V. Brooke's figures of the various
+        species of Argali, in the paper quoted on <xref ref="ch13-fn-brooke-sheep" text="custom">p. 614</xref>.</fn>.
+    </p>
+
+    <!-- Original: Figs. 321 and 322, side by side, page 623 (PDF 643); each is printed with its number only. -->
+    <sidebyside widths="45% 38%" margins="auto" valign="bottom">
+        <!-- Original: Fig. 321 -->
+        <figure xml:id="ch13-figure-st-venant-prism">
+            <caption/>
+            <image source="ch13-figure-4">
+                <description>
+                    <p>
+                        St Venant's diagram of the cross-section of a twisted equilateral
+                        triangular prism. The triangle has a vertical side on the left and its
+                        opposite vertex, X, on the right. A horizontal axis runs from the left side
+                        through the centre O to X, and a dotted vertical axis, Y, rises through O.
+                        On the horizontal axis the distance from the left side to O is marked
+                        <m>\frac{1}{3}a</m> and from O towards X <m>\frac{2}{3}a</m>; on the left side
+                        a height is marked <m>\frac{a}{\sqrt{3}}</m>. Near X a point P on the axis
+                        lies at distance <m>x</m> from O, with a short vertical <m>y</m> from P up to
+                        a point M near the upper side. Lines from O to the three vertices and to the
+                        midpoints of the sides divide the triangle into six parts. In each part a
+                        family of nested curves is drawn, solid in three parts and dotted in the
+                        other three, alternating round the centre. A curved arrow above the upper
+                        side shows the direction of twist.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <!-- Original: Fig. 322 -->
+        <figure xml:id="ch13-figure-horn-section">
+            <caption/>
+            <image source="ch13-figure-5">
+                <description>
+                    <p>
+                        The author's contour diagram of the sectional surface of a horny ring of a
+                        ram's horn: a rounded triangle with curved sides, its sharpest angle at the
+                        bottom left. Lines from a point inside to the three corners and to the sides
+                        divide it into six parts. In each part a family of nested contour-lines is
+                        drawn, solid in some parts and dotted in others, alternating round the
+                        centre as in Fig. 321 but less regular. A small arrow at the top shows the
+                        direction of twist.
+                    </p>
+                </description>
+            </image>
+        </figure>
+    </sidebyside>
+    </introduction>
+
+    <!-- Original: unnumbered heading, A further Note upon Torsion, page 624 (PDF 644) -->
+    <section xml:id="ch13-section-torsion">
+        <title>A further Note upon Torsion</title>
+
+    <p>
+        The phenomenon of torsion, to which we have been thus
+        introduced, opens up many wide questions in connection with
+        form. Some of the associated phenomena are admirably illustrated
+        in the case of climbing plants; but we can only deal with these
+        still more briefly and parenthetically.
+    </p>
+
+    <p>
+        The subject of climbing plants has been elaborately dealt
+        with not only in Darwin's books<!-- Original: footnote † --><fn xml:id="ch13-fn-darwin"><pubtitle>Climbing Plants</pubtitle>, 1865 (2nd edit. 1875); <pubtitle>Power of Movement in Plants</pubtitle>, 1880.</fn>, but also by a very large number
+        of earlier and later writers. In <q>twining</q> plants, which constitute
+        the greater number of <q>climbers,</q> the essential phenomenon is a
+        tendency of the growing shoot to revolve about a vertical axis<mdash/>a
+        tendency long ago discussed and investigated by such writers
+        as Palm, H. von Mohl and Dutrochet<!-- Original: footnote ‡ --><fn xml:id="ch13-fn-palm">Palm, <pubtitle>Ueber das Winden der Pflanzen</pubtitle>, 1827; von Mohl, <pubtitle>Bau und Winden
+        der Ranken</pubtitle>, etc., 1827; Dutrochet, Mouvements révolutifs spontanés, <pubtitle>C.R.</pubtitle> 1843,
+        etc.</fn>. This tendency to revolution<mdash/><q>circumvolution,</q> as Darwin calls it, <q>revolving nutation,</q>
+        as Sachs puts it<mdash/>is very closely comparable to the process by which
+        an antelope's horn (such as the koodoo's) grows into its spiral
+        or rather helicoid form; and it is simply due, in like manner, to
+        inequalities in the rate of growth on different sides of the growing
+        stem. There is only this difference between the two cases, that
+        in the antelope's horn the zone of active growth is confined to
+        the base of the horn, while in the climbing stem the same
+        phenomenon is at work throughout the whole length of the growing
+        structure. This growth is in the main due to <q>turgescence,</q>
+        that is to the extension, or elongation, of ready-formed cells
+        through the imbibition of water; it is a phenomenon due to
+        osmotic pressure. The particular stimuli to which these movements
+        (that is to say, these inequalities of growth) have been
+        <!-- page 625 (PDF 645) -->
+        ascribed, such as contact (thigmotaxis), exposure to light
+        (heliotropism), and so forth, need not be discussed here<!-- Original: footnote * --><fn xml:id="ch13-fn-lepeschkin">Cf. (e.g.) Lepeschkin, Zur Kenntnis des Mechanismus der Variationsbewegungen,
+        <pubtitle>Ber. d. d. Bot. Gesellsch.</pubtitle> xxvi A, pp. 724<ndash/>735, 1908; also A. Tröndle, Der
+        Einfluss des Lichtes auf die Permeabilität des Plasmahaut, <pubtitle>Jahrb. wiss. Bot.</pubtitle>
+        xlviii, pp. 171<ndash/>282, 1910.</fn>.
+    </p>
+
+    <p>
+        A simple stem growing upright in the dark, or in uniformly
+        diffused light, would be in a position of equilibrium to a field of
+        force radially symmetrical about its vertical axis. But this
+        complete radial symmetry will not often occur; and the radial
+        anomalies may be such as arise intrinsically from structural
+        peculiarities in the stem itself, or externally to it by reason of
+        unequal illumination or through various other localised forces.
+        The essential fact, so far as we are concerned, is that in twining
+        plants we have a very marked tendency to inequalities in longitudinal
+        growth on different aspects of the stem<mdash/>a tendency which
+        is but an exaggerated manifestation of one which is more or less
+        present, under certain conditions, in all plants whatsoever. Just
+        as in the case of the ruminants' horns so we find here, that this
+        inequality may be, so to speak, positive or negative, the maximum
+        lying to the one side or the other of the twining stem: and so it
+        comes to pass that some climbers twine to the one side and some
+        to the other: the hop and the honeysuckle following the sun,
+        and the field-convolvulus twining in the reverse direction: there
+        are also some, like the woody nightshade (<em>Solanum Dulcamara</em>)
+        which twine indifferently either way.
+    </p>
+
+    <p>
+        Together with this circumnutatory movement, there is very
+        generally to be seen an actual <em>torsion</em> of the twining stem<mdash/>a
+        twist, that is to say, about its own axis; and Mohl made the
+        curious observation, confirmed by Darwin, that when a stem
+        twines around a smooth cylindrical stick the torsion does not take
+        place, save <q>only in that degree which follows as a mechanical
+        necessity from the spiral winding</q>: but that stems which had
+        climbed around a rough stick were all more or less, and generally
+        much, twisted. Here Darwin did not refrain from introducing
+        that teleological argument which pervades his whole train of
+        reasoning: <q>The stem,</q> he says, <q>probably gains rigidity by
+        being twisted (on the same principle that a much twisted rope
+        <!-- page 626 (PDF 646) -->
+        is stiffer than a slackly twisted one), and is thus indirectly
+        benefited so as to be able to pass over inequalities in its spiral
+        ascent, and to carry its own weight when allowed to revolve
+        freely.</q> The mechanical explanation would appear to be very
+        simple, and such as to render the teleological hypothesis unnecessary.
+        In the case of the roughened support, there is a
+        temporary adhesion or <q>clinging</q> between it and the growing
+        stem which twines around it; and a system of forces is thus set
+        up, producing a <q>couple,</q> just as it was in the case of the ram's
+        or antelope's horn through direct adhesion of the bony core to
+        the surrounding sheath. The twist is the direct result of this
+        couple, and it disappears when the support is so smooth that no
+        such force comes to be exerted.
+    </p>
+
+    <p>
+        Another important class of climbers includes the so-called
+        <q>leaf-climbers.</q> In these, some portion of the leaf, generally the
+        petiole, sometimes (as in the fumitory) the elongated midrib,
+        curls round a support; and a phenomenon of like nature occurs
+        in many, though not all, of the so-called <q>tendril-bearers.</q>
+        Except that a different part of the plant, leaf or tendril instead of
+        stem, is concerned in the twining process, the phenomenon here
+        is strictly analogous to our former case; but in the resulting
+        helix there is, as a rule, this obvious difference, that, while the
+        twining stem, for instance of the hop, makes a slow revolution
+        about its support, the typical leaf-climber makes a close, firm
+        coil: the axis of the latter is nearly perpendicular and parallel
+        to the axis of its support, while in the twining stem the angle
+        between the two axes is comparatively small. Mathematically
+        speaking, the difference merely amounts to this, that the component
+        in the direction of the vertical axis is large in the one
+        case, and the corresponding component is small, if not absent,
+        in the other; in other words, we have in the climbing stem a
+        considerable vertical component, due to its own tendency to grow
+        in height, while this longitudinal or vertical extension of the
+        whole system is not apparent, or little apparent, in the other
+        cases. But from the fact that the twining stem tends to run
+        obliquely to its support, and the coiling petiole of the leaf-climber
+        tends to run transversely to the axis of its support, there
+        immediately follows this marked difference, that the phenomenon
+        <!-- page 627 (PDF 647) -->
+        of <em>torsion</em>, so manifest in the former case, will be absent in the
+        latter.
+    </p>
+
+    <!-- A wider space separates the paragraphs here in the original (PDF 647), with no heading. -->
+    <p>
+        There is one other phenomenon which meets us in the twining
+        and twisted stem, and which is doubtless illustrated also, though
+        not so well, in the antelope's horn; it is a phenomenon which
+        forms the subject of a second chapter of St Venant's researches on
+        the effects of torsional strain in elastic bodies. We have already
+        seen how<!-- A speck after "how", above the baseline; not a full stop (PDF 647). --> one effect of torsion, in for instance a prism, is to
+        produce strains parallel to the axis, elevating parts and depressing
+        other parts of each transverse section. But in addition to this,
+        the same torsion has the effect of materially altering the form of
+        the section itself, as we may easily see by twisting a square or
+        oblong piece of india-rubber. If we start with a cylinder, such as
+        a round piece of catapult india-rubber, and twist it on its own
+        long axis, we have already seen that it suffers no other distortion;
+        it still remains a cylinder, that is to say, it is still in section everywhere
+        circular. But if it be of any other shape than cylindrical
+        the case is quite different, for now the sectional shape tends to
+        alter under the strain of torsion. Thus, if our rod be elliptical
+        in section to begin with, it will, under torsion, become a more
+        elongated ellipse; if it be square, its angles will become more
+        prominent, and its sides will curve inwards, till at length the
+        square assumes the appearance of a four-pointed star, with
+        rounded angles. Furthermore, looking at the results of this
+        process of modification, we find experimentally that the resultant
+        figures are more easily twisted, less resistant to torsion, than
+        were those from which we evolved them; and this is a very
+        curious physical or mathematical fact. So a cylinder, which is
+        especially resistant to torsion, is very easily bent or flexed; while
+        projecting ribs or angles, such as an engineer makes in a bar or
+        pillar of iron for the purpose of greatly increasing its strength in
+        the way of resistance to <em>bending</em>, actually make it much weaker
+        than before (for the same amount of metal per unit length) in the
+        way of resistance to <em>torsion</em>.
+    </p>
+
+    <p>
+        In the hop itself, and in a very considerable number of other
+        twining and twisting stems, the ribbed or channelled form of the
+        stem is a conspicuous feature. We may safely take it, (1) that
+        <!-- page 628 (PDF 648) -->
+        such stems are especially susceptible of torsion; and (2) that the
+        effect of torsion will be to intensify any such peculiarities of
+        sectional outline which they may possess, though not to initiate
+        them in an originally cylindrical structure. In the leaf-climbers
+        the case does not present itself, for there, as we have seen, torsion
+        itself is not, or is very slightly, manifested. There are very
+        distinct traces of the phenomenon in the horns of certain antelopes,
+        but the reason why it is not a more conspicuous feature of the
+        antelope's horn or of the ram's is apparently a very simple one:
+        namely, that the presence of the bony core within tends to check
+        that deformation which is perpendicular, while it permits that
+        which is parallel, to the axis of the horn.
+    </p>
+    </section>
+
+    <!-- Original: unnumbered heading, Of Deer's Antlers, page 628 (PDF 648) -->
+    <section xml:id="ch13-section-antlers">
+        <title>Of Deer's Antlers</title>
+
+    <p>
+        But let us return to our subject of the shapes of horns, and
+        consider briefly our last class of these structures, namely the bony
+        antlers of the various species of elk and deer<!-- Original: footnote * --><fn xml:id="ch13-fn-antlers">For an elaborate study of antlers, see Rörig, A., <pubtitle>Arch. f. Entw. Mech.</pubtitle> x,
+        pp. 525<ndash/>644, 1900, xi, pp. 65<ndash/>148, 225<ndash/>309, 1901; Hoffmann, C., <pubtitle>Zur Morphologie
+        der rezenten Hirschen</pubtitle>, 75 pp., 23 pls., 1901: also Sir Victor Brooke, On the
+        Classification of the Cervidae, <pubtitle>P.Z.S.</pubtitle>, pp. 883<ndash/>928, 1878. For a discussion of the
+        development of horns and antlers, see Gadow, H., <pubtitle>P.Z.S.</pubtitle>, pp. 206<ndash/>222, 1902, and
+        works quoted therein.</fn>. The problems
+        which these present to us are very different from those which we
+        have had to do with in the antelope or the sheep.
+    </p>
+
+    <p>
+        With regard to its structure, it is plain that the bony antler
+        corresponds, upon the whole, to the bony core of the antelope's
+        horn: while in place of the hard horny sheath of the latter, we
+        have the soft <q>velvet,</q> which every season covers the new growing
+        antler, and protects the large nutrient blood-vessels by help of
+        which the antler grows<!-- Original: footnote † --><fn xml:id="ch13-fn-rhumbler">Cf. Rhumbler, L., Ueber die Abhängigkeit des Geweihwachstums der Hirsche,
+        speziell des Edelhirsches, vom Verlauf der Blutgefässe im Kolbengeweih, <pubtitle>Zeitschr.
+        f. Forst. und Jagdwesen</pubtitle>, 1911, pp. 295<ndash/>314.</fn>. The main difference lies in the fact
+        that, in the one case, the bony core, imprisoned within its sheath,
+        is rendered incapable of branching and incapable also of lateral
+        expansion, and the whole horn is only permitted to grow in length,
+        while retaining a sectional contour that is identical with (or but
+        little altered from) that which it possesses at its growing base:
+        <!-- page 629 (PDF 649) -->
+        but in the antler, on the other hand, no such restraint is imposed,
+        and the living, growing fabric of bone may expand into a broad
+        flattened plate over which the blood-vessels run. In the immediate
+        neighbourhood of the main blood-vessels growth will be most
+        active: in the interspaces between, it may wholly fail: with the
+        result that we may have great notches cut out of the flattened
+        plate, or may at length find it reduced to the form of a simple
+        branching structure. The main point, as it seems to me, is that
+        the <q>horn</q> is essentially an <em>axial rod</em>, while the <q>antler</q> is
+        essentially an outspread <em>surface</em><!-- Original: footnote * --><fn xml:id="ch13-fn-coassus">The fact that in one very small deer, the little South American Coassus, the
+        antler is reduced to a simple short spike, does not preclude the general distinction
+        which I have drawn. In Coassus we have the beginnings of an antler, which has
+        not yet manifested its tendency to expand: and in the many allied species of the
+        American genus Cariacus, we find the expansion manifested in various simple
+        modes of ramification or bifurcation. (Cf. Sir V. Brooke, Classification of the
+        Cervidae, p. 897.)</fn>. In other words, I believe that
+        the whole configuration of an antler is more easily understood by
+        conceiving it as a plate or a surface, more and more notched and
+        scolloped till but a slender skeleton may remain, than to look
+        upon it the other way, namely as an axial stem (or beam) giving
+        <!-- page 630 (PDF 650) -->
+        off branches (or tines), the interspaces between which latter may
+        sometimes be filled up to form a continuous plate.
+    </p>
+
+    <!-- Original: Fig. 323, page 629 (PDF 649) -->
+    <figure xml:id="ch13-figure-elk-antlers">
+        <caption>Antlers of Swedish Elk. (After Lönnberg, from <pubtitle>P.Z.S.</pubtitle>)</caption>
+        <image source="ch13-figure-6" width="95%">
+            <description>
+                <p>
+                    A photograph of a pair of elk antlers on the upper part of a skull, seen from
+                    the front. From each side of the small skull in the middle a short beam runs
+                    outward and spreads into a broad, flat, palmate plate. The outer and upper edges
+                    of each plate are cut into a row of points or tines, longest at the top, so that
+                    each antler looks like a wide notched blade. The two antlers are nearly mirror
+                    images of each other.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        In a sense it matters very little whether we regard the broad
+        plate-like antlers of the elk or the slender branching antlers of the
+        stag as the more primitive type; for we are not concerned here
+        with the question of hypothetical phylogeny. And even from the
+        mathematical point of view it makes little or no difference whether
+        we describe the plate as constituted by the interconnection of
+        the branches, or the branches derived by a process of notching
+        or incision from the plate. The important point for us is to
+        recognise that (save for occasional slight irregularities) the
+        branching system in the one <em>conforms</em> essentially to the curved
+        plate or surface which we see plainly in the other. In short the
+        arrangement of the branches is more or less comparable to that
+        of the veins in a leaf, or to that of the blood-vessels as they course
+        over the curved surface of an organ. It is a process of ramification,
+        not, like that of a tree, in various planes, but strictly limited
+        <!-- page 631 (PDF 651) -->
+        to a single surface. And just as the veins within a leaf are not
+        necessarily confined (as they happen to be in most ordinary
+        leaves) to a <em>plane</em> surface, but, as in the petal of a tulip or the
+        capsule of a poppy, may have to run their course within a curved
+        surface, so does the analogy of the leaf lead us directly to the
+        mode of branching which is characteristic of the antler. The
+        surface to which the branches of the antler tend to be confined
+        is a more or less spheroidal, or occasionally an ellipsoidal one;
+        and furthermore, when we inspect any well-developed pair of
+        antlers, such as those of a red deer, a sambur or a wapiti, we have
+        no difficulty in seeing that the two antlers make up between them
+        <em>a single surface</em>, and constitute a symmetrical figure, each half
+        being the mirror-image of the other.
+    </p>
+
+    <!-- Original: Fig. 324, page 630 (PDF 650) -->
+    <figure xml:id="ch13-figure-stag">
+        <caption>Head and antlers of a Stag (<em>Cervus Duvauceli</em>). (After
+        Lydekker, from <pubtitle>P.Z.S.</pubtitle>)</caption>
+        <image source="ch13-figure-7" width="63%">
+            <description>
+                <p>
+                    A shaded drawing of the head and neck of a stag in profile, facing left, with
+                    its ears pricked. Two slender antlers rise from the top of the head and curve
+                    upward and backward. Each is a rounded beam that branches into several pointed
+                    tines, the tines of each antler lying roughly along one curved surface, so that
+                    the two antlers together outline a wide, cup-like shape above the head.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        To put the case in another way, a pair of antlers (apart from
+        occasional slight irregularities) tends to constitute a figure such
+        that we could conceive an elastic sheet stretched over or round
+        the entire system, so as to form one continuous and even surface;
+        and not only would the surface curvature be on the whole smooth
+        and even, but the boundary of the surface would also tend to be
+        an even curve: that is to say the tips of all the tines would
+        approximately have their locus in a continuous curve.
+    </p>
+
+    <p>
+        It follows from this that if we want to make a simple model of
+        a set of antlers, we shall be very greatly helped by taking some
+        appropriate spheroidal surface as our groundwork or scaffolding.
+        The best form of surface is a matter for trial and investigation in
+        each particular case; but even in a sphere, by selecting appropriate
+        areas thereof, we can obtain sufficient varieties of surface to meet
+        all ordinary cases. With merely a bit of sculptor's clay or plasticine,
+        we should be put hard to it to model the horns of a wapiti
+        or a reindeer: but if we start with an orange (or a round florence
+        flask) and lay our little tapered rolls of plasticine upon it, in simple
+        natural curves, it is surprising to see how quickly and successfully
+        we can imitate one type of antler after another. In doing so,
+        we shall be struck by the fact that our model may vary in its
+        mode of branching within very considerable limits, and yet look
+        perfectly natural. For the same wide range of variation is characteristic
+        of the natural antlers themselves. As Sir V. Brooke says
+        (<em>op. cit.</em> p. 892), <q>No two antlers are ever exactly alike; and the
+        <!-- page 632 (PDF 652) -->
+        variation to which the antlers are subject is so great that in the
+        absence of a large series they would be held to be indicative of
+        several distinct species.</q><!-- The mark * is printed before the full stop, inside the closing quotation mark (PDF 652). --><!-- Original: footnote * --><fn xml:id="ch13-fn-elk">Cf. also the immense range of variation in elks' horns, as described by
+        Lönnberg, <pubtitle>P.Z.S.</pubtitle> ii, pp. 352<ndash/>360, 1902.</fn> But all these many variations lie
+        within a limited range, for they are all subject to our general
+        rule that the entire structure is essentially confined to a single
+        curved surface.
+    </p>
+
+    <p>
+        It is plain that in the curvatures both of the beam and of its
+        tines, in the angles by which these latter meet the beam, and in
+        the contours of the entire system, there are involved many elegant
+        mathematical problems with which we cannot at present attempt
+        to deal. Nor must we attempt meanwhile to enquire into the
+        physical meaning or origin of these phenomena, for as yet the clue
+        seems to be lacking and we should only heap one hypothesis upon
+        another. That there is a complete contrast of mathematical
+        properties between the horn and the antler is the main lesson with
+        which, in the meantime, we must rest content.
+    </p>
+    </section>
+
+    <!-- Original: unnumbered heading, Of Teeth, and of Beak and Claw, page 632 (PDF 652) -->
+    <section xml:id="ch13-section-teeth">
+        <title>Of Teeth, and of Beak and Claw</title>
+
+    <p>
+        In a fashion similar to that manifested in the shell or the
+        horn, we find the logarithmic spiral to be implicit in a great many
+        other organic structures where the phenomena of growth proceed
+        in a similar way: that is to say, where about an axis there is some
+        asymmetry leading to unequal rates of longitudinal growth, and
+        where the structure is of such a kind that each new increment is
+        added on as a permanent and unchanging part of the entire
+        conformation. Nail and claw, beak and tooth, all come under
+        this category. The logarithmic spiral <em>always</em> tends to manifest
+        itself in such structures as these, though it usually only attracts
+        our attention in elongated structures, where (that is to say) the
+        radius vector has described a considerable angle. When the
+        canary-bird's claws grow long from lack of use, or when the
+        incisor tooth of a rabbit or a rat grows long by reason of an injury
+        to the opponent tooth against which it was wont to bite, we know
+        that the tooth or claw tends to grow into a spiral curve, and we
+        speak of it as a malformation. But there has been no fundamental
+        change of form, save only an abnormal increase in length;
+        <!-- page 633 (PDF 653) -->
+        the elongated tooth or claw has the selfsame curvature that it had
+        when it was short, but the spiral curvature becomes more and more
+        manifest the longer it grows. A curious analogous case is that
+        of the New Zealand huia bird, in which the beak of the female
+        is described as being comparatively short and straight, while that
+        of the male is long and curved; it is easy to see that there is a
+        slight curvature also in the beak of the female, and that the beak
+        of the male shows nothing but the same curve produced. In the
+        case of the more curved beaks, such as those of an eagle or a parrot,
+        we may, if we please, determine the constant angle of the logarithmic
+        spiral, just as we have done in the case of the Nautilus
+        shell; and here again, as the bird grows older or the beak longer,
+        the spiral nature of the curve becomes more and more apparent,
+        as in the hooked beak of an old eagle, or as in the great beak of
+        some large parrot such as a hyacinthine macaw.
+    </p>
+
+    <p>
+        Let us glance at one or two instances to illustrate the spiral
+        curvature of teeth.
+    </p>
+
+    <p>
+        A dentist knows that every tooth has a curvature of its own,
+        and that in pulling the tooth he must follow the direction of the
+        curve; but in an ordinary tooth this curvature is scarcely visible,
+        and is least so when the diameter of the tooth is large compared
+        with its length.
+    </p>
+
+    <p>
+        In the simply formed, more or less conical teeth, such as are
+        those of the dolphin, and in the more or less similarly shaped canines
+        and incisors of mammals in general, the curvature of the tooth
+        is particularly well seen. We see it in the little teeth of a hedgehog,
+        and in the canines of a dog or a cat it is very obvious indeed.
+        When the great canine of the carnivore becomes still further
+        enlarged or elongated, as in Machairodus, it grows into the
+        strongly curved sabre-tooth of that great extinct tiger. In rodents,
+        it is the incisors which undergo a great elongation: their rate of
+        growth differs, though but slightly, on the two sides, anterior and
+        posterior, of the axis, and by summation of these slight differences
+        in the rapid growth of the tooth an unmistakeable logarithmic
+        spiral is gradually built up. We see it admirably in the beaver,
+        or in the great ground-rat, Geomys. The elephant is a similar
+        case, save that the tooth, or tusk, remains, owing to comparative
+        lack of wear, in a more perfect condition. In the rodent (save
+        only in those abnormal cases mentioned on the last page) the
+        <!-- page 634 (PDF 654) -->
+        anterior, first-formed, part of the tooth wears away as fast as it
+        is added to from behind; and in the grown animal, all those
+        portions of the tooth near to the pole of the logarithmic spiral
+        have long disappeared. In the elephant, on the other hand, we
+        see, practically speaking, the whole unworn tooth, from point to
+        root; and its actual tip nearly coincides with the pole of the
+        spiral. If we assume (as with no great inaccuracy we may do)
+        that the tip actually coincides with the pole, then we may very
+        easily construct the continuous spiral of which the existing tusk
+        constitutes a part; and by so doing, we see the short, gently
+        curved tusk of our ordinary elephant growing gradually into the
+        spiral tusk of the mammoth. No doubt, just as in the case of
+        our molluscan shells, we have a tendency to variation, both
+        individual and specific, in the constant angle of the spiral; some
+        elephants, and some species of elephant, undoubtedly have a
+        higher spiral angle than others. But in most cases, the angle
+        would seem to be such that a spiral configuration would become
+        very manifest indeed if only the tusk pursued its steady growth,
+        unchanged otherwise in form, till it attained the dimensions
+        which we meet with in the mammoth. In a species such as
+        <em>Mastodon angustidens</em>, or <em>M. arvernensis</em>, the specific angle is
+        low and the tusk comparatively straight; but the American
+        mastodons and the existing species of elephant have tusks which
+        do not differ appreciably, except in size, from the great spiral
+        tusks of the mammoth, though from their comparative shortness
+        the spiral is little developed and only appears to the eye as a
+        gentle curve. Wherever the tooth is very long indeed, as in the
+        mammoth or the beaver, the effect of some slight and all but
+        inevitable lateral asymmetry in the rate of growth begins to shew
+        itself: in other words, the spiral is seen to lie not absolutely in
+        a plane, but to be a curve of double curvature, like a twisted
+        horn. We see this condition very well in the huge canine tusks
+        of the Babirussa; it is a conspicuous feature in the mammoth,
+        and it is more or less perceptible in any large tusk of the ordinary
+        elephants.
+    </p>
+
+    <p>
+        The form of a molar tooth, which is essentially a branching or
+        budding system, and in which such longitudinal growth as gives
+        rise to a spiral curve is but little manifest, constitutes an entirely
+        different problem with which I shall not at present attempt to deal.
+    </p>
+    </section>
 </chapter>
