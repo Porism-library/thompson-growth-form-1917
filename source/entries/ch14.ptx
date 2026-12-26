@@ -2,7 +2,769 @@
 <!-- Original: XIV. On leaf-arrangement, or phyllotaxis -->
 <chapter xml:id="ch14" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On leaf-arrangement, or phyllotaxis</title>
+
+    <!-- The chapter has no subheadings; the original marks four breaks only by extra
+         vertical space (PDF 658, 659, 661, 667), noted where they fall. -->
+
+    <!-- page 635 (PDF 655) -->
     <p>
-        Not yet transcribed (printed pages 635-651).
+        The beautiful configurations produced by the orderly arrangement
+        of leaves or florets on a stem have long been an object of
+        admiration and curiosity. Leonardo da Vinci would seem, as Sir
+        Theodore Cook tells us, to have been the first to record his thoughts
+        upon this subject; but the old Greek and Egyptian geometers
+        are not likely to have left unstudied or unobserved the spiral
+        traces of the leaves upon a palm-stem, or the spiral curves of the
+        petals of a lotus or the florets in a sunflower.
+    </p>
+
+    <p>
+        The spiral leaf-order has been regarded by many learned
+        botanists as involving a fundamental law of growth, of the deepest
+        and most far-reaching importance; while others, such as Sachs,
+        have looked upon the whole doctrine of <q>phyllotaxis</q> as <q>a sort
+        of geometrical or arithmetical playing with ideas,</q> and <q>the
+        spiral theory as a mode of view gratuitously introduced into the
+        plant.</q> Sachs even goes so far as to declare this doctrine <q>in
+        direct opposition to scientific investigation, and based upon the
+        idealistic direction of the Naturphilosophie,</q><mdash/>the mystical biology
+        of Oken and his school.
+    </p>
+
+    <p>
+        The essential facts of the case are not difficult to understand;
+        but the theories built upon them are so varied, so conflicting, and
+        sometimes so obscure, that we must not attempt to submit them
+        to detailed analysis and criticism. There are two chief ways by
+        which we may approach the question, according to whether we
+        regard, as the more fundamental and typical, one or other of the
+        two chief modes in which the phenomenon presents itself. That
+        is to say, we may hold that the phenomenon is displayed in its
+        essential simplicity by the corkscrew spirals, or helices, which
+        mark the position of the leaves upon a cylindrical stem or on an
+        <!-- page 636 (PDF 656) -->
+        elongated fir-cone; or, on the other hand, we may be more
+        attracted by, and regard as of greater importance, the logarithmic
+        spirals which we trace in the curving rows of florets in the discoidal
+        inflorescence of a sunflower. Whether one way or the other be
+        the better, or even whether one be not positively correct and the
+        other radically wrong, has been vehemently debated. In my
+        judgment they are, both mathematically and biologically, to be
+        regarded as inseparable and correlative phenomena.
+    </p>
+
+    <p>
+        The helical arrangement (as in the fir-cone) was carefully
+        studied in the middle of the eighteenth century by the celebrated
+        Bonnet, with the help of Calandrini, the mathematician. Memoirs
+        published about 1835, by Schimper and Braun, greatly amplified
+        Bonnet's investigations, and introduced a nomenclature which
+        still holds its own in botanical textbooks. Naumann and the
+        brothers Bravais are among those who continued the investigation
+        in the years immediately following, and Hofmeister, in 1868, gave
+        an admirable account and summary of the work of these and
+        many other writers<!-- Original: footnote * --><fn xml:id="ch14-fn-1">Besides papers referred to below, and many others quoted in Sach's <pubtitle>Botany</pubtitle> <!-- "Sach's" so printed (zoom), for Sachs's. -->
+        and elsewhere, the following are important: Braun, Alex., Vergl. Untersuchung
+        über die Ordnung der Schuppen an den Tannenzapfen, etc., <pubtitle>Verh. Car. Leop.
+        Akad.</pubtitle> xv, pp. 199<ndash/>401, 1831; Dr C. Schimper's Vorträge über die Möglichkeit
+        eines wissenschaftlichen Verständnisses der Blattstellung, etc., <pubtitle>Flora</pubtitle>, xviii, pp. 145<ndash/>191,
+        737<ndash/>756, 1835; Schimper, C. F., Geometrische Anordnung der um eine Axe
+        peripherische Blattgebilde, <pubtitle>Verhandl. Schweiz. Ges.</pubtitle>, pp. 113<ndash/>117, 1836; Bravais,
+        L. and A., Essai sur la disposition des feuilles curvisériées, <pubtitle>Ann. Sci. Nat.</pubtitle> (2),
+        vii, pp. 42<ndash/>110, 1837; Sur la disposition symmétrique des inflorescences, <em>ibid.</em>,
+        pp. 193<ndash/>221, 291<ndash/>348, viii, pp. 11<ndash/>42, 1838; Sur la disposition générale des feuilles
+        rectisériées, <em>ibid.</em> xii, pp. 5<ndash/>41, 65<ndash/>77, 1839; Zeising, <pubtitle>Normalverhältniss der
+        chemischen und morphologischen Proportionen</pubtitle>, Leipzig, 1856; Naumann, C. F.,
+        Ueber den Quincunx als Gesetz der Blattstellung bei Sigillaria, etc., <pubtitle>Neues Jahrb.
+        f. Miner.</pubtitle> 1842, pp. 410<ndash/>417; Lestiboudois, T., <pubtitle>Phyllotaxie anatomique</pubtitle>, Paris, 1848;
+        Henslow, G., <pubtitle>Phyllotaxis</pubtitle>, London, 1871; Wiesner, Bemerkungen über rationale
+        und irrationale Divergenzen, <pubtitle>Flora</pubtitle>, lviii, pp. 113<ndash/>115, 139<ndash/>143, 1875; Airy, H.,
+        On Leaf Arrangement, <pubtitle>Proc. R. S.</pubtitle> xxi, p. 176, 1873; Schwendener, S., <pubtitle>Mechanische
+        Theorie der Blattstellungen</pubtitle>, Leipzig, 1878; Delpino, F., <pubtitle>Causa meccanica della
+        filotassi quincunciale</pubtitle>, Genova, 1880; de Candolle, C., <pubtitle>Étude de Phyllotaxie</pubtitle>, Genève,
+        1881.</fn>.
+    </p>
+
+    <p>
+        Starting from some given level and proceeding upwards, let
+        us mark the position of some one leaf (<m>A</m>) upon a cylindrical stem.
+        Another, and a younger leaf (<m>B</m>) will be found standing at a certain
+        distance <em>around</em> the stem, and a certain distance <em>along</em> the stem,
+        <!-- page 637 (PDF 657) -->
+        from the first. The former distance may be expressed as a
+        fractional <q>divergence</q> (such as two-fifths of the circumference
+        of the stem) as the botanists describe it, or by an <q>angle of
+        azimuth</q> (such as <m>\phi = 144^{\circ}</m>) as the mathematician would be more
+        likely to state it. The position of <m>B</m> relatively to <m>A</m> must be
+        determined, not only by this angle <m>\phi</m>, in the horizontal plane, but
+        also by an angle (<m>\theta</m>) in the vertical plane; for the height of <m>B</m> above
+        the level of <m>A</m>, in comparison with the diameter of the cylinder,
+        will obviously make a great difference in the appearance of the
+        whole system, in short the position of each leaf must be expressed
+        by <m>F(\phi\,.\,\sin\theta)</m>. But this matter botanical students have not
+        concerned themselves with; in other words, their studies have
+        been limited (or mainly limited) to the relation of the leaves to
+        one another in <em>azimuth</em>.
+    </p>
+
+    <p>
+        Whatever relation we have found between <m>A</m> and <m>B</m>, let
+        precisely the same relation subsist between <m>B</m> and <m>C</m>: and so on.
+        Let the growth of the system, that is to say, be continuous and
+        uniform; it is then evident that we have the elementary conditions
+        for the development of a simple cylindrical helix; and this
+        <q>primary helix</q> or <q>genetic spiral</q> we can now trace, winding
+        round and round the stem, through <m>A</m>, <m>B</m>, <m>C</m>, etc. But if we can
+        trace such a helix through <m>A</m>, <m>B</m>, <m>C</m>, it follows from the symmetry
+        of the system, that we have only to join <m>A</m> to some other leaf to
+        trace another spiral helix, such, for instance, as <m>A</m>, <m>C</m>, <m>E</m>, etc.;
+        parallel to which will run another and similar one, namely in this
+        case <m>B</m>, <m>D</m>, <m>F</m>, etc. And these spirals will run in the opposite
+        direction to the spiral <m>ABC</m>.
+    </p>
+
+    <p>
+        In short, the existence of one helical arrangement of points
+        implies and involves the existence of another and then another
+        helical pattern, just as, in the pattern of a wall-paper, our eye
+        travels from one linear series to another.
+    </p>
+
+    <p>
+        A modification of the helical system will be introduced when,
+        instead of the leaves appearing, or standing, in singular succession,
+        we get two or more appearing simultaneously upon the same level.
+        If there be two such, then we shall have two generating spirals
+        precisely equivalent to one another; and we may call them
+        <m>A</m>, <m>B</m>, <m>C</m>, etc., and <m>A'</m>, <m>B'</m>, <m>C'</m>, and so on. These are the cases
+        which we call <q>whorled</q> leaves, or in the simplest case, where
+        <!-- page 638 (PDF 658) -->
+        the whorl consists of two opposite leaves only, we call them
+        decussate.
+    </p>
+
+    <!-- A wider space between paragraphs here (PDF 658). -->
+    <p>
+        Among the phenomena of phyllotaxis, two points in particular
+        have been found difficult of explanation, and have aroused discussion.
+        These are (1), the presence of the logarithmic spirals
+        such as we have already spoken of in the sunflower; and (2) the
+        fact that, as regards the number of the helical or spiral rows,
+        certain numerical coincidences are apt to recur again and again,
+        to the exclusion of others, and so to become characteristic features
+        of the phenomenon.
+    </p>
+
+    <p>
+        The first of these appears to me to present no difficulty. It
+        is a mere matter of strictly mathematical <q>deformation.</q> The
+        stem which we have begun to speak of as a cylinder is not strictly
+        so, inasmuch as it tapers off towards its summit. The curve
+        which winds evenly around this stem is, accordingly, not a true
+        helix, for that term is confined to the curve which winds evenly
+        around the <em>cylinder</em>: it is a curve in space which (like the spiral
+        curve we have studied in our turbinate shells) partakes of the
+        characters of a helix and of a logarithmic spiral, and which is in
+        fact a logarithmic spiral with its pole drawn out of its original
+        plane by a force acting in the direction of the axis. If we imagine
+        a tapering cylinder, or cone, projected, by vertical projection, on
+        a plane, it becomes a circular disc; and a helix described about
+        the cone necessarily becomes in the disc a logarithmic spiral
+        described about a focus which corresponds to the apex of our cone.
+        In like manner we may project an identical spiral in space upon
+        such surfaces as (for instance) a portion of a sphere or of an ellipsoid;
+        and in all these cases we preserve the spiral configuration, which
+        is the more clearly brought into view the more we reduce the
+        vertical component by which it was accompanied. The converse
+        is, of course, equally true, and equally obvious, namely that any
+        logarithmic spiral traced upon a circular disc or spheroidal surface
+        will be transformed into a corresponding spiral helix when the
+        plane or spheroidal disc is extended into an elongated cone
+        approximating to a cylinder. This mathematical conception is
+        translated, in botany, into actual fact. The fir-cone may be
+        looked upon as a cylindrical axis contracted at both ends, until
+        <!-- page 639 (PDF 659) -->
+        it becomes approximately an ellipsoidal solid of revolution,
+        generated about the long axis of the ellipse; and the semi-ellipsoidal
+        capitulum of the teasel, the more or less hemispherical one
+        of the thistle, and the flattened but still convex one of the sunflower,
+        are all beautiful and successive deformations of what is
+        typically a long, conical, and all but cylindrical stem. On the
+        other hand, every stem as it grows out into its long cylindrical
+        shape is but a deformation of the little spheroidal or ellipsoidal
+        surface, or cone, which was its forerunner in the bud.
+    </p>
+
+    <p>
+        This identity of the helical spirals around the stem with spirals
+        projected on a plane was clearly recognised by Hofmeister, who
+        was accustomed to represent his diagrams of leaf-arrangement
+        either in one way or the other, though not in a strictly geometrical
+        projection<!-- Original: footnote * --><fn xml:id="ch14-fn-2"><pubtitle>Allgemeine Morphologie der Gewächse</pubtitle>, p. 442, etc. 1868.</fn>.
+    </p>
+
+    <!-- A wider space between paragraphs here (PDF 659). -->
+    <p>
+        According to Mr A. H. Church<!-- Original: footnote † --><fn xml:id="ch14-fn-3"><pubtitle>Relation of Phyllotaxis to Mechanical Laws</pubtitle>, Oxford, 1901<ndash/>1903; cf. <pubtitle>Ann.
+        of Botany</pubtitle>, xv, p. 481, 1901.</fn>, who has dealt very carefully
+        and elaborately with the whole question of phyllotaxis, the
+        logarithmic spirals such as we see in the disc of the sunflower have
+        a far greater importance and a far deeper meaning than this brief
+        treatment of mine would accord to them: and Sir Theodore Cook,
+        in his book on the <pubtitle>Curves of Life</pubtitle>, has adopted and has helped to
+        expound and popularise Mr Church's investigations.
+    </p>
+
+    <p>
+        Mr Church, regarding the problem as one of <q>uniform growth,</q>
+        easily arrives at the conclusion that, <em>if</em> this growth can be conceived
+        as taking place symmetrically about a central point or <q>pole,</q>
+        the uniform growth would then manifest itself in logarithmic
+        spirals, including of course the limiting cases of the circle and
+        straight line. With this statement I have little fault to find; it
+        is in essence identical with much that I have said in a previous
+        chapter. But other statements of Mr Church's, and many theories
+        woven about them by Sir T. Cook and himself, I am less able to
+        follow. Mr Church tells us that the essential phenomenon in the
+        sunflower disc is a series of orthogonally intersecting logarithmic
+        spirals. Unless I wholly misapprehend Mr Church's meaning, I
+        should say that this is very far from essential. The spirals
+        <!-- page 640 (PDF 660) -->
+        intersect isogonally, but orthogonal intersection would be only
+        one particular case, and in all probability a very infrequent one,
+        in the intersection of logarithmic spirals developed about a
+        common pole. Again on the analogy of the hydrodynamic lines
+        of force in certain vortex movements, and of similar lines of
+        force in certain magnetic phenomena, Mr Church proceeds to
+        argue that the energies of life follow lines comparable to those of
+        electric energy, and that the logarithmic spirals of the sunflower
+        are, so to speak, lines of equipotential<!-- Original: footnote * --><fn xml:id="ch14-fn-4"><q>The proposition is that the genetic spiral is a logarithmic spiral, homologous
+        with the line of current-flow in a spiral vortex; and that in such a system the
+        action of orthogonal forces will be mapped out by other orthogonally intersecting
+        logarithmic spirals<mdash/>the <sq>parastichies</sq></q>; Church, <em>op. cit.</em> i, p. 42.</fn>. And Sir T. Cook
+        remarks that this <q>theory, if correct, would be fundamental for
+        all forms of growth, though it would be more easily observed in
+        plant construction than in animals.</q> The parallel I am not able
+        to follow.
+    </p>
+
+    <p>
+        Mr Church sees in phyllotaxis an organic mystery, a something
+        for which we are unable to suggest any precise cause: a phenomenon
+        which is to be referred, somehow, to waves of growth emanating
+        from a centre, but on the other hand not to be explained by the
+        division of an apical cell, or any other histological factor. As
+        Sir T. Cook puts it, <q>at the growing point of a plant where the
+        new members are being formed, there is simply <em>nothing to see</em>.</q>
+    </p>
+
+    <p>
+        But it is impossible to deal satisfactorily, in brief space, either
+        with Mr Church's theories, or my own objections to them<!-- Original: footnote † --><fn xml:id="ch14-fn-5">Mr Church's whole theory, if it be not based upon, is interwoven with, Sachs's
+        theory of the orthogonal intersection of cell-walls, and the elaborate theories of
+        the symmetry of a growing point or apical cell which are connected therewith.
+        According to Mr Church, <q>the law of the orthogonal intersection of cell-walls at
+        a growing apex may be taken as generally accepted</q> (p. 32): but I have taken a
+        very different view of Sachs's law, in <xref ref="ch8" text="custom">the eighth chapter</xref> of the present book.
+        With regard to his own and Sachs's hypotheses, Mr Church makes the following
+        curious remark (p. 42): <q>Nor are the hypotheses here put forward more imaginative
+        than that of the paraboloid apex of Sachs which remains incapable of proof, or his
+        construction for the apical cell of Pteris which does not satisfy the evidence of his
+        own drawings.</q></fn>. Let
+        it suffice to say that I, for my part, see no subtle mystery in the
+        matter, other than what lies in the steady production of similar
+        growing parts, similarly situated, at similar successive intervals
+        of time. If such be the case, then we are bound to have in
+        <!-- page 641 (PDF 661) -->
+        consequence a series of symmetrical patterns, whose nature will
+        depend upon the form of the entire surface. If the surface be
+        that of a cylinder we shall have a system, or systems, of spiral
+        helices: if it be a plane, with an infinitely distant focus, such as
+        we obtain by <q>unwrapping</q> our cylindrical surface, we shall
+        have straight lines; if it be a plane containing the focus within
+        itself, or if it be any other symmetrical surface containing the
+        focus, then we shall have a system of logarithmic spirals. The
+        appearance of these spirals is sometimes spoken of as a <q>subjective</q>
+        phenomenon, but the description is inaccurate: it is a purely
+        mathematical phenomenon, an inseparable secondary result of
+        other arrangements which we, for the time being, regard as primary.
+        When the bricklayer builds a factory chimney, he lays his bricks
+        in a certain steady, orderly way, with no thought of the spiral
+        patterns to which this orderly sequence inevitably leads, and which
+        spiral patterns are by no means <q>subjective</q> <!-- No full stop is printed after this closing quotation mark (zoom). -->The designer of
+        a wall-paper not only has no intention of producing a pattern
+        of criss-cross lines, but on the contrary he does his best to avoid
+        them; nevertheless, so long as his design is a symmetrical one,
+        the criss-cross intersections inevitably come.
+    </p>
+
+    <p>
+        Let us, however, leave this discussion, and return to the facts
+        of the case.
+    </p>
+
+    <!-- A wider space between paragraphs here (PDF 661). -->
+    <p>
+        Our second question, which relates to the numerical coincidences
+        so familiar to all students of phyllotaxis, is not to be set and
+        answered in a word.
+    </p>
+
+    <p>
+        Let us, for simplicity's sake, avoid consideration of simultaneous
+        or whorled leaf origins, and consider only the more frequent
+        cases where a single <q>genetic spiral</q> can be traced throughout
+        the entire system.
+    </p>
+
+    <p>
+        It is seldom that this primary, genetic spiral catches the eye,
+        for the leaves which immediately succeed one another in this
+        genetic order are usually far apart on the circumference of the
+        stem, and it is only in close-packed arrangements that the eye
+        readily apprehends the continuous series. Accordingly in such
+        a case as a fir-cone, for instance, it is certain of the secondary
+        spirals or <q>parastichies</q> which catch the eye; and among
+        fir-cones, we can easily count these, and we find them to be
+        <!-- page 642 (PDF 662) -->
+        on the whole very constant in number, according to the
+        species.
+    </p>
+
+    <p>
+        Thus in many cones, such as those of the Norway spruce, we
+        can trace five rows of scales winding steeply up the cone in one
+        direction, and three rows winding less steeply the other way; in
+        certain other species, such as the common larch, the normal
+        number is eight rows in the one direction and five in the other;
+        while in the American larch we have again three in the one direction
+        and five in the other. It not seldom happens that two arrangements
+        grade into one another on different parts of one and the
+        same cone. Among other cases in which such spiral series are
+        readily visible we have, for instance, the crowded leaves of the
+        stone-crops and mesembryanthemums, and (as we have said) the
+        crowded florets of the composites. Among these we may find
+        plenty of examples in which the numbers of the serial rows are
+        similar to those of the fir-cones; but in some cases, as in the daisy
+        and others of the smaller composites, we shall be able to trace
+        thirteen rows in one direction and twenty-one in the other, or
+        perhaps twenty-one and thirty-four; while in a great big sunflower
+        we may find (in one and the same species) thirty-four and fifty-five,
+        fifty-five and eighty-nine, or even as many as eighty-nine and
+        one hundred and forty-four. On the other hand, in an ordinary
+        <q>pentamerous</q> flower, such as a ranunculus, we may be able to
+        trace, in the arrangement of its sepals, petals and stamens, shorter
+        spiral series, three in one direction and two in the other. It will
+        be at once observed that these arrangements manifest themselves
+        in connection with very different things, in the orderly interspacing
+        of single leaves and of entire florets, and among all kinds of leaf-like
+        structures, foliage-leaves, bracts, cone-scales, and the various
+        parts or members of the flower. Again we must be careful to
+        note that, while the above numerical characters are by much the
+        most common, so much so as to be deemed <q>normal,</q> many
+        other combinations are known to occur.
+    </p>
+
+    <p>
+        The arrangement, as we have seen, is apt to vary when the
+        entire structure varies greatly in size, as in the disc of the sunflower.
+        It is also subject to less regular variation within one and
+        the same species, as can always be discovered when we examine
+        a sufficiently large sample of fir-cones. For instance, out of 505
+        <!-- page 643 (PDF 663) -->
+        cones of the Norway spruce, Beal<!-- Original: footnote * --><fn xml:id="ch14-fn-6"><pubtitle>Amer. Naturalist</pubtitle>, vii, p. 449, 1873.</fn> found 92 per cent. in which
+        the spirals were in five and eight rows; in 6 per cent. the rows
+        were four and seven, and in 4 per cent. they were four and six.
+        In each case they were nearly equally divided as regards direction;
+        for instance of the 467 cones shewing the five-eight arrangement,
+        the five-series ran in right-handed spirals in 224 cases, and in
+        left-handed spirals in 243.
+    </p>
+
+    <p>
+        Omitting the <q>abnormal</q> cases, such as we have seen to occur
+        in a small percentage of our cones of the spruce, the arrangements
+        which we have just mentioned may be set forth as follows, (the
+        fractional number used being simply an abbreviated symbol for
+        the number of associated helices or parastichies which we can
+        count running in the opposite directions): 2/3, 3/5, 5/8, 8/13,
+        13/21, 21/34, 34/55, 55/89, 89/144. Now these numbers form a
+        very interesting series, which happens to have a number of curious
+        mathematical properties<!-- Original: footnote † --><fn xml:id="ch14-fn-7">This celebrated series, which appears in the continued fraction <m>\cfrac{1}{1 + \cfrac{1}{1+}}</m> etc. <!-- The outer fraction bar is printed only as wide as the digit "1" (seen in the 400 dpi photograph). -->
+        and is closely connected with the <em>Sectio aurea</em> or Golden Mean, is commonly called
+        the Fibonacci series, after a very learned twelfth century arithmetician (known also
+        as Leonardo of Pisa), who has some claims to be considered the introducer of
+        Arabic numerals into christian Europe. It is called Lami's series by some, after
+        Father Bernard Lami, a contemporary of Newton's, and one of the co-discoverers
+        of the parallelogram of forces. It was well-known to Kepler, who, in his paper
+        <pubtitle>De nive sexangula</pubtitle> (cf. <em>supra</em>, p. 480<!-- XREF: ch9, page 480 (PDF 500), the footnote on Kepler's De nive sexangula and the dodecahedron and icosahedron -->), discussed it in connection with the form of
+        the dodecahedron and icosahedron, and with the ternary or quinary symmetry of
+        the flower. (Cf. Ludwig, F., Kepler über das Vorkommen der Fibonaccireihe im
+        Pflanzenreich, <pubtitle>Bot. Centralbl.</pubtitle> lxviii, p. 7, 1896). Professor William Allman,
+        Professor of Botany in Dublin (father of the historian of Greek geometry),
+        speculating on the same facts, put forward the curious suggestion that the cellular
+        tissue of the dicotyledons, or exogens, would be found to consist of dodecahedra,
+        and that of the monocotyledons or endogens of icosahedra (<pubtitle>On the mathematical
+        connexion between the parts of Vegetables</pubtitle>: abstract of a Memoir read before the
+        Royal Society in the year 1811 (privately printed, <em>n.d.</em>). Cf. De Candolle,
+        <pubtitle>Organogénie végétale</pubtitle>, i, p. 534).</fn>. We see, for instance, that the denominator
+        of each fraction is the numerator of the next; and further,
+        that each successive numerator, or denominator, is the sum of
+        the preceding two. Our immediate problem, then, is to determine,
+        if possible, how these numerical coincidences come about, and
+        why these particular numbers should be so commonly met with
+        <!-- page 644 (PDF 664) -->
+        as to be considered <q>normal</q> and characteristic features of the
+        general phenomenon of phyllotaxis. The following account is
+        based on a short paper by Professor P. G. Tait<!-- Original: footnote * --><fn xml:id="ch14-fn-8"><pubtitle>Proc. Roy. Soc. Edin.</pubtitle> vii, p. 391, 1872.</fn>.
+    </p>
+
+    <p>
+        Of the two following diagrams, <xref ref="ch14-figure-tait-general" text="custom">Fig. 325</xref> represents the general
+        case, and <xref ref="ch14-figure-tait-particular" text="custom">Fig. 326</xref> a particular one,
+        for the sake of possibly greater
+        simplicity. Both diagrams represent
+        a portion of a branch, or
+        fir-cone, regarded as cylindrical,
+        and unwrapped to form a plane
+        surface. <m>A</m>, <m>a</m>, at the two ends
+        of the base-line, represent the
+        same initial leaf or scale: <m>O</m> is a
+        leaf which can be reached from
+        <m>A</m> by <m>m</m> steps in a right-hand spiral (developed into the straight
+        line <m>AO</m>), and by <m>n</m> steps from <m>a</m> in a left-handed spiral <m>aO</m>. Now
+        it is obvious in our fir-cone, that we can include <em>all</em> the scales
+        upon the cone by taking so many spirals in the one direction,
+        and again include them all by so many in the other. Accordingly,
+        in our diagrammatic construction, the spirals <m>AO</m> and <m>aO</m> <em>must</em>,
+        and always <em>can</em>, be so taken that <m>m</m> spirals parallel to <m>aO</m>, and <m>n</m>
+        spirals parallel to <m>AO</m>, shall separately include all the leaves upon
+        the stem or cone.
+    </p>
+
+    <!-- Original: Fig. 325, set at the left of the paragraph above, PDF 664 -->
+    <figure xml:id="ch14-figure-tait-general">
+        <!-- The figure is printed with its label "Fig. 325." only. -->
+        <caption/>
+        <image source="ch14-figure-1" width="50%">
+            <description>
+                <p>
+                    A triangle drawn on a horizontal base-line. The left end of the base is
+                    labelled A and the right end a; the apex at the top, somewhat right of
+                    centre, is labelled O. On the left side AO a point Q is marked, and a short
+                    line runs from Q down and to the right to a point P a little above the base.
+                    On the right side aO a point q is marked, and a short line runs from q down
+                    and to the left to a point p a little above the base. So the side from A is
+                    the right-hand spiral AO, the side from a the left-handed spiral aO, and P
+                    and p are the leaves nearest the base-line reached from A and from a.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        If <m>m</m> and <m>n</m> have a common factor, <m>l</m>, it can easily be shewn that
+        the arrangement is composite, and that there are <m>l</m> fundamental,
+        or genetic spirals, and <m>l</m> leaves (including <m>A</m>) which are situated
+        exactly on the line <m>Aa</m>. That is to say, we have here a <em>whorled</em>
+        arrangement, which we have agreed to leave unconsidered in
+        favour of the simpler case. We restrict ourselves, accordingly,
+        to the cases where there is but one genetic spiral, and when
+        <em>therefore</em> <m>m</m> and <m>n</m> are prime to one another.
+    </p>
+
+    <p>
+        Our fundamental, or genetic, spiral, as we have seen, is that
+        which passes from <m>A</m> (or <m>a</m>) to the leaf which is situated nearest to
+        the base-line <m>Aa</m>. The fundamental spiral will thus be right-handed
+        (<m>A</m>, <m>P</m>, etc.) if <m>P</m>, which is nearer to <m>A</m> than to <m>a</m>, be this
+        leaf<mdash/>left-handed if it be <m>p</m>. That is to say, we make it a convention
+        that we shall always, for our fundamental spiral, run
+        <!-- page 645 (PDF 665) -->
+        round the system, from one leaf to the next, <em>by the shortest
+        way</em>.
+    </p>
+
+    <p>
+        Now it is obvious, from the symmetry of the figure (as further
+        shewn in <xref ref="ch14-figure-tait-particular" text="custom">Fig. 326</xref>), that, besides the spirals running along <m>AO</m> and
+        <m>aO</m>, we have a series running <em>from the steps on <m>aO</m></em> to the steps on
+        <m>AO</m>. In other words we can find a leaf (<m>S</m>) upon <m>AO</m>, which, like
+        the leaf <m>O</m>, is reached directly by a spiral series from <m>A</m> and from
+        <m>a</m>, such that <m>aS</m> includes <m>n</m> steps, and <m>AS</m> (being part of the old
+        spiral line <m>AO</m>) now includes <m>m-n</m> <!-- The minus is printed as a long dash, "m—n". -->steps. And, since <m>m</m> and <m>n</m>
+        are prime to one another (for otherwise the system would have
+        been a composite or whorled one), it is evident that we can
+        continue this process of convergence until we come down to a
+        1, 1 arrangement, that is to say to a leaf which is reached by a
+        single step, in opposite directions from <m>A</m> and from <m>a</m>, which leaf
+        is therefore the first leaf, next to <m>A</m>, of the fundamental or
+        generating spiral.
+    </p>
+
+    <!-- Original: Fig. 326, set across the page in the middle of the paragraph above, PDF 665 -->
+    <figure xml:id="ch14-figure-tait-particular">
+        <!-- The figure is printed with its label "Fig. 326." only. -->
+        <caption/>
+        <image source="ch14-figure-2" width="75%">
+            <description>
+                <p>
+                    A tall rectangle, its lower corners labelled A (left) and a (right), stands
+                    for the unwrapped surface of the stem; its two vertical sides are the same
+                    line of the cylinder. Leaves are marked as dots numbered 1 to 16 in order
+                    along the generating spiral: 1 (also labelled P) just above the middle of the
+                    base, 2 (also labelled T) to the right, 3 near the left side, then 4, 5, 6
+                    (also labelled S), 7, 8 (on both vertical sides), 9, 10, 11, 12, 13, 14, 15
+                    (also labelled O, near the top), and 16 at both top corners. Dotted lines
+                    join the leaves in two crossing families of parallel spirals.
+                </p>
+                <p>
+                    Solid lines form a large triangle from A up through 3, 6, 9, 12 to 15 (O),
+                    the side marked m, and from a up through 5, 10 to 15 (O), the side marked n.
+                    Further solid lines join 6 (S) to 4, 2 (T) and a; 2 (T) to 1 (P); and A
+                    and a each to 1 (P), forming a nested series of smaller triangles on the
+                    base Aa.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page 646 (PDF 666) -->
+    <p>
+        If our original lines along <m>AO</m> and <m>aO</m> contain, for instance,
+        13 and 8 steps respectively (i.e. <m>m = 13</m>, <m>n = 8</m>), then our next
+        series, observable in the same cone, will be 8 and <m>(13 - 8)</m> or 5;
+        the next 5 and <m>(8 - 5)</m> or 3; the next 3, 2; and the next 2, 1;
+        leading to the ultimate condition of 1, 1. These are the very
+        series which we have found to be common, or normal; and so
+        far as our investigation has yet gone, it has proved to us that, if
+        one of these exists, it entails, <em>ipso facto</em>, the presence of the rest.
+    </p>
+
+    <p>
+        In following down our series, according to the above construction,
+        we have seen that at every step we have changed
+        direction, the longer and the shorter sides of our triangle changing
+        places every time. Let us stop for a moment, when we come to
+        the 1, 2 series, or <m>AT</m>, <m>aT</m> of <xref ref="ch14-figure-tait-particular" text="custom">Fig. 326</xref>. It is obvious that there is
+        nothing to prevent us making a new 1, 3 series if we please, by
+        continuing the generating spiral through three leaves, and connecting
+        the leaf so reached directly with our initial one. But in
+        the case represented in <xref ref="ch14-figure-tait-particular" text="custom">Fig. 326</xref>, it is obvious that these two
+        series (<m>A</m>, 1, 2, 3, etc., and <m>a</m>, 3, 6, etc.) will be running in the same
+        direction; i.e. they will both be right-handed, or both left-handed
+        spirals. The simple meaning of this is that the third leaf of the
+        generating spiral was distant from our initial leaf by <em>more than the
+        circumference</em> of the cylindrical stem; in other words, that there
+        were more than two, but <em>less than three</em> leaves in a single turn of
+        the fundamental spiral.
+    </p>
+
+    <p>
+        Less than two there can obviously never be. When there are
+        exactly two, we have the simplest of all possible arrangements,
+        namely that in which the leaves are placed alternately on opposite
+        sides of the stem. When there are more than two, but less than
+        three, we have the elementary condition for the production of the
+        series which we have been considering, namely 1, 2; 2, 3; 3, 5,
+        etc. To put the latter part of this argument in more precise
+        language, let us say that: If, in our descending series, we come to
+        steps 1 and <m>t</m>, where <m>t</m> is determined by the condition that 1 and
+        <m>t + 1</m> would give spirals both right-handed, or both left-handed;
+        it follows that there are less than <m>t + 1</m> leaves in a single turn of
+        the fundamental spiral. And, determined in this manner, it is
+        found in the great majority of cases, in fir-cones and a host of
+        other examples of phyllotaxis, that <m>t = 2</m>. In other words, in the
+        <!-- page 647 (PDF 667) -->
+        great majority of cases, we have what corresponds to an arrangement
+        next in order of simplicity to the simplest case of all: next,
+        that is to say, to the arrangement which consists of opposite and
+        alternate leaves.
+    </p>
+
+    <p>
+        <q>These simple considerations,</q> as Tait says, <q>explain completely
+        the so-called mysterious appearance of terms of the
+        recurring series 1, 2, 3, 5, 8, 13, etc. <!-- The footnote mark * is printed here, after "etc.", inside the quotation; PreTeXt allows no fn in q, so the footnote follows the closing quotation mark below. -->The other natural series,
+        usually but misleadingly represented by convergents to an infinitely
+        extended continuous fraction, are easily explained, as above, by
+        taking <m>t = 3, 4, 5</m>, etc., etc.</q><!-- Original: footnote *, printed after "13, etc." above --><fn xml:id="ch14-fn-9">The necessary existence of these recurring spirals is also proved, in a
+        somewhat different way, by Leslie Ellis, On the Theory of Vegetable Spirals, in
+        <pubtitle>Mathematical and other Writings</pubtitle>, 1853, pp. 358<ndash/>372.</fn> Many examples of these latter series
+        have been given by Dickson<!-- Original: footnote † --><fn xml:id="ch14-fn-10"><pubtitle>Proc. Roy. Soc. Edin.</pubtitle> vii, p. 397, 1872; <pubtitle>Trans. Roy. Soc. Edin.</pubtitle> xxvi,
+        p. 505, 1870<ndash/>71.</fn> and other writers.
+    </p>
+
+    <!-- A wider space between paragraphs here (PDF 667). -->
+    <p>
+        We have now learned, among other elementary facts, that
+        wherever any one system of helical spirals is present, certain
+        others invariably and of necessity accompany it, and are definitely
+        related to it. In any diagram, such as <xref ref="ch14-figure-tait-particular" text="custom">Fig. 326</xref>, in which we
+        represent our leaf-arrangement by means of uniform and regularly
+        interspaced dots, we can draw one series of spirals after another,
+        and one as easily as another. But in our fir-cone, for instance,
+        one particular series, or rather two conjugate series, are always
+        conspicuous, while the others are sought and found with comparative
+        difficulty.
+    </p>
+
+    <p>
+        The phenomenon is illustrated by <xref ref="ch14-figure-divergence" text="custom">Fig. 327</xref>, <em>a</em><ndash/><em>d</em>. The ground-plan
+        of all these diagrams is identically the same. The generating
+        spiral in each case represents a divergence of 3/8, or 135<degree/> of
+        azimuth; and the points succeed one another at the same successional
+        distances parallel to the axis. The rectangular outlines,
+        which correspond to the exposed surface of the leaves or cone-scales,
+        are of equal area, and of equal number. Nevertheless
+        the appearances presented by these diagrams are very different;
+        for in one the eye catches a 5/8 arrangement, in another a 3/5;
+        and so on, down to an arrangement of 1/1. The mathematical
+        side of this very curious phenomenon I have not attempted to
+        investigate. But it is quite obvious that, in a system within
+        <!-- page 648 (PDF 668) -->
+        which various spirals are implicitly contained, the conspicuousness
+        of one set or another does not depend upon angular divergence.
+        It depends on the relative proportions in length and breadth of
+        the leaves themselves; or, more strictly speaking, on the ratio of
+        the diagonals of the rhomboidal figure by which each leaf-area is
+        circumscribed. When, as in the fir-cone, the scales by mutual
+        compression conform to these rhomboidal outlines, their inclined
+        edges at once guide the eye in the direction of some one particular
+        spiral; and we shall not fail to notice that in such cases the usual
+        <!-- page 649 (PDF 669) -->
+        result is to give us arrangements corresponding to the middle
+        diagrams in <xref ref="ch14-figure-divergence" text="custom">Fig. 327</xref>, which are the configurations in which the
+        quadrilateral outlines approach most nearly to a rectangular
+        form, and give us accordingly the least possible ratio (under the
+        given conditions) of sectional boundary-wall to surface area.
+    </p>
+
+    <!-- Original: Fig. 327, set across the page in the middle of the paragraph above, PDF 668 -->
+    <figure xml:id="ch14-figure-divergence">
+        <!-- The figure is printed with its label "Fig. 327." only. -->
+        <caption/>
+        <image source="ch14-figure-3" width="70%">
+            <description>
+                <p>
+                    Four rectangles of the same size, one above the other, lettered a, b, c and d
+                    at the left. In each, the same ten leaf positions are numbered 0 to 9 at the
+                    same places: 0 at the lower left, 5 at the middle of the left side, then 3, 8,
+                    1, 6, 4, 9, 2 and 7 across the rectangle. Each rectangle is crossed by two
+                    families of parallel lines that divide it into rhomboidal leaf-areas, one
+                    around each number. In a the lines are steep, and the fraction 5/8 stands at
+                    the right; in b they are less steep, with 3/5; in c they slope more gently,
+                    with 2/3; and in d one family is nearly horizontal, with 1/2. The points are
+                    the same in all four; only the shape of the areas, and so the spirals the eye
+                    picks out, changes.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The manner in which one system of spirals may be caused to
+        slide, so to speak, into another, has been ingeniously demonstrated
+        by Schwendener on a mechanical model, consisting essentially
+        of a framework which can be opened or closed to correspond
+        with one after another of the above series of diagrams<!-- Original: footnote * --><fn xml:id="ch14-fn-11">A common form of pail-shaped waste-paper basket, with wide rhomboidal
+        meshes of cane, is well-nigh as good a model as is required.</fn>.
+    </p>
+
+    <p>
+        The determination of the precise angle of divergence of two
+        consecutive leaves of the generating spiral does not enter into the
+        above general investigation (though Tait gives, in the same paper,
+        a method by which it may be easily determined); and the very fact
+        that it does not so enter shews it to be essentially unimportant.
+        The determination of so-called <q>orthostichies,</q> or precisely
+        vertical successions of leaves, is also unimportant. We have no
+        means, other than observation, of determining that one leaf is
+        vertically above another, and spiral series such as we have been
+        dealing with will appear, whether such orthostichies exist, whether
+        they be near or remote, or whether the angle of divergence be
+        such that no precise vertical superposition ever occurs. And
+        lastly, the fact that the successional numbers, expressed as
+        fractions, 1/2, 2/3, 3/5, represent a convergent series, whose final
+        term is equal to 0·61803..., the <em>sectio aurea</em> or <q>golden mean</q> of
+        unity, is seen to be a mathematical coincidence, devoid of
+        biological significance; it is but a particular case of Lagrange's
+        theorem that the roots of every numerical equation of the second
+        degree can be expressed by a periodic continued fraction. The
+        same number has a multitude of curious arithmetical properties.
+        It is the final term of all similar series to that with which we have
+        been dealing, such for instance as 1/3, 3/4, 4/7, etc., or 1/4, 4/5,
+        5/9, etc. It is a number beloved of the circle-squarer, and of all
+        those who seek to find, and then to penetrate, the secrets of the
+        Great Pyramid. It is deep-set in Pythagorean as well as in
+        Euclidean geometry. It enters (as the chord of an angle of 36<degree/>),
+        <!-- page 650 (PDF 670) -->
+        into the thrice-isosceles triangle of which we have spoken on
+        p. 511<!-- XREF: ch11, page 511 (PDF 531), the isosceles triangle with one angle of 36° and its gnomon (Fig. 254) -->; it is a number which becomes (by the addition of unity)
+        its own reciprocal; its properties never end. To Kepler (as
+        Naber tells us) it was a symbol of Creation, or Generation. Its
+        recent application to biology and art-criticism by Sir Theodore
+        Cook and others is not new. Naber's book, already quoted, is
+        full of it. Zeising, in 1854, found in it the key to all morphology,
+        and the same writer, later on<!-- Original: footnote * --><fn xml:id="ch14-fn-12"><pubtitle>Deutsche Vierteljahrsschrift</pubtitle>, <!-- The comma prints as a low dot. -->p. 261, 1868.</fn>, declared it to dominate both architecture
+        and music. But indeed, to use Sir Thomas Browne's
+        words (though it was of another number that he spoke): <q>To
+        enlarge this contemplation into all the mysteries and secrets accommodable
+        unto this number, were inexcusable Pythagorisme.</q>
+    </p>
+
+    <p>
+        If this number has any serious claim at all to enter into the
+        biological question of phyllotaxis, this must depend on the fact,
+        first emphasized by Chauncey Wright<!-- Original: footnote † --><fn xml:id="ch14-fn-13"><pubtitle>Memoirs of Amer. Acad.</pubtitle> ix, p. 389.</fn>, that, if the successive
+        leaves of the fundamental spiral be placed at the particular
+        azimuth which divides the circle in this <q>sectio aurea,</q> then no
+        two leaves will ever be superposed; and thus we are said to have
+        <q>the most thorough and rapid distribution of the leaves round the
+        stem, each new or higher leaf falling over the angular space
+        between the two older ones which are nearest in direction, so as
+        to divide it in the same ratio (<m>K</m>), in which the first two or any
+        two successive ones divide the circumference. Now 5/8 and all
+        successive fractions differ inappreciably from <m>K</m>.</q> To this view
+        there are many simple objections. In the first place, even 5/8,
+        or ·625, is but a moderately close approximation to the <q>golden
+        mean</q>: in the second place the arrangements by which a better
+        approximation is got, such as 8/13, 13/21, and the very close
+        approximations such as 34/55, 55/89, 89/144, etc., are comparatively
+        rare, while the much less close approximations of 3/5 or
+        2/3, or even 1/2, are extremely common. Again, the general
+        type of argument such as that which asserts that the plant is
+        <q>aiming at</q> something which we may call an <q>ideal angle</q> is
+        one that cannot commend itself to a plain student of physical
+        science: nor is the hypothesis rendered more acceptable when
+        Sir T. Cook qualifies it by telling us that <q>all that a plant can do
+        <!-- page 651 (PDF 671) -->
+        is to vary, to make blind shots at constructions, or to <sq>mutate</sq>
+        as it is now termed; and the most suitable of these constructions
+        will in the long run be isolated by the action of Natural Selection.</q>
+        Finally, and this is the most concrete objection of all, the supposed
+        isolation of the leaves, or their most complete <q>distribution to
+        the action of the surrounding atmosphere</q> is manifestly very little
+        affected by any conditions which are confined to the angle of
+        azimuth. If we could imagine a case in which all the leaves of
+        the stem, or all the scales of a fir-cone, were crushed down to one
+        and the same level, into a simple ring or whorl of leaves, then
+        indeed they would have their most equable distribution under
+        the condition of the <q>ideal angle,</q> that is to say of the <q>golden
+        mean.</q> But if it be (so to speak) Nature's object to set them
+        further apart than they actually are, to give them freer exposure
+        to the air than they actually have, then it is surely manifest that
+        the simple way to do so is to elongate the axis, and to set the
+        leaves further apart, lengthways on the stem. This has at once
+        a far more potent effect than any nice manipulation of the <q>angle
+        of divergence.</q> For it is obvious that in <m>F(\phi\,.\,\sin\theta)</m> we have a
+        greater range of variation by altering <m>\theta</m> than by altering <m>\phi</m>. We
+        come then, without more ado, to the conclusion that the <q>Fibonacci
+        series,</q> and its supposed usefulness, and the hypothesis of
+        its introduction into plant-structure through natural selection,
+        are all matters which deserve no place in the plain study of
+        botanical phenomena. As Sachs shrewdly recognised years ago,
+        all such speculations as these hark back to a school of mystical
+        idealism.
     </p>
 </chapter>

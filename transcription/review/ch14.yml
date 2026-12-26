@@ -1,0 +1,24 @@
+entry: ch14
+decisions:
+  - pdf_page: 663
+    where: "footnote † (Fibonacci series), first line, the continued fraction"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "The 400 dpi photograph (zooms fn663-cf-photo and fn663-cf-upper-bar) shows a clear horizontal rule, one digit wide, between the upper '1' and the leading '1' of '1 +'. It has the thickness of the lower fraction bar in the same formula (fn663-lower-bar) and is flat, unlike the round full stop after 'etc.' (fn663-etc-period). It is a short fraction bar, so the page prints 1/(1 + 1/(1+ etc.)). The upper '1' and the outer bar had been left out. The entry now has \\cfrac{1}{1 + \\cfrac{1}{1+}}, and the comment that called the place unclear is replaced by one noting the short bar. The decision rests on the photograph; the mathematics (the continued fraction of the golden ratio's reciprocal, 0·618...) agrees with it."
+  - pdf_page: 669
+    where: "paragraph \"The determination of the precise angle...\", \"0·61803...\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The page prints a raised decimal point and the transcription keeps it as printed, which the standing rule for printed numbers allows. Whether to normalise raised points book-wide is a decision for conventions.md, not for this entry."
+  - pdf_page: 670
+    where: "paragraph \"If this number has any serious claim...\", \"or ·625\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The page prints a raised decimal point and the transcription keeps it as printed. The book-wide choice about raised points is outside this entry."
+summary: "The continued fraction in the Fibonacci footnote (p. 663) is fixed: the 400 dpi photograph shows a short outer fraction bar, so the formula is 1/(1 + 1/(1+ etc.)). The two raised-decimal-point flags are rejected: the printed points are kept as printed."
