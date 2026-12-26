@@ -1,0 +1,17 @@
+entry: ch10
+decisions:
+  - pdf_page: 511
+    where: "p. 491, stomach paragraph: 'both obviously geodetic (or rather,'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Commas print as bare dots all over this worn page ('itself. or if at', 'pouch.', 'consists. in great part. of', 'tubes. after', 'say. these', 'understood. in'). A full stop here would end the sentence in the middle of a parenthesis, so it is a worn comma. The transcription reads a comma and already has a comment saying what the page shows."
+  - pdf_page: 511
+    where: "p. 491, heart paragraph: 'and especially twisting,'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "This is the same worn comma: the clause goes on with 'came together to constitute', and the commas on this page print as dots throughout. The comma is right, and a comment on it is already in the file."
+summary: "The single reviewer's two low-confidence findings are both worn commas on PDF 511, a page where commas print as dots throughout, so both are rejected and the transcription is unchanged."
