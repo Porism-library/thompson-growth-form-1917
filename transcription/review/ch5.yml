@@ -1,0 +1,17 @@
+entry: ch5
+decisions:
+  - pdf_page: 231
+    where: "footnote * (ch5-fn-haycraft), first word after \"Haycraft and\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints \"Haycraft and Carlier\": E. W. Carlier is a real co-author (Proc. R.S.E. xv, 1888), so it is not OCR damage for \"earlier\"."
+  - pdf_page: 277
+    where: "footnote * (ch5-fn-dujardin), French quotation from Dujardin"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "\"ont continué\" is French (\"have continued\") inside the quotation from Dujardin, not a damaged \"out\"."
+summary: "The Claude reviewer found nothing. The worker's checks flagged two words, \"Carlier\" (a real person's name) and \"ont\" (French in a quotation), and both are right as transcribed, so the entry is unchanged."
