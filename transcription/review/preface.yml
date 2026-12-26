@@ -1,0 +1,10 @@
+entry: preface
+decisions:
+  - pdf_page: 12
+    where: "p. vi, Fidler paragraph: '(figs. 339—346)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The faint dash between 339 and 346 runs across a gap as wide as the long dashes in 42—51 and 127—9, not the tight short dash of 388–93. Changed <ndash/> to <mdash/>, which also matches the file's own comment."
+summary: "The single finding was right: the faint dash in 'figs. 339 346' on page vi is a worn long dash, now <mdash/>. Nothing else needed changing."
