@@ -1,0 +1,17 @@
+entry: ch4
+decisions:
+  - pdf_page: 179
+    where: "footnote * (ch4-fn-7), after the quoted word vorgebildet"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "the page prints a semicolon after “vorgebildet” (zoomed at 300 dpi); colon changed to semicolon"
+  - pdf_page: 184
+    where: "p. 164 'also spherical,' and the group of worn commas on PDF 187, 191, 193, 197, 200, 202, 204, 208, 211, 212"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Zoomed at 300 dpi on PDF 184: the mark after 'spherical' is a short, slightly elongated dot, like a comma whose tail has worn away, and the sentence runs on in lower case. The standing rule on faint marks settles this: a mark whose reading does not change the sense keeps the sensible reading, with a comment saying what the page shows. Each place already has that comment."
+summary: "One certain error fixed: a colon that the page prints as a semicolon in footnote ch4-fn-7 (PDF 179). The group of worn commas that look like full stops is settled by the standing rule on faint marks, and each place already carries a comment, so no question is left for a person to decide."
