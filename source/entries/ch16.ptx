@@ -2,7 +2,2484 @@
 <!-- Original: XVI. On form and mechanical efficiency -->
 <chapter xml:id="ch16" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On form and mechanical efficiency</title>
+
+    <!-- The chapter has no subheadings; the original marks its breaks only by extra
+         vertical space, noted where they fall. -->
+
+    <!-- page 670 (PDF 690) -->
     <p>
-        Not yet transcribed (printed pages 670-718).
+        There is a certain large class of morphological problems of
+        which we have not yet spoken, and of which we shall be able to
+        say but little. Nevertheless they are so important, so full of
+        deep theoretical significance, and are so bound up with the general
+        question of form and of its determination as a result of growth,
+        that an essay on growth and form is bound to take account of
+        them, however imperfectly and briefly. The phenomena which
+        I have in mind are just those many cases where <em>adaptation</em>, in the
+        strictest sense, is obviously present, in the clearly demonstrable
+        form of mechanical fitness for the exercise of some particular
+        function or action which has become inseparable from the life
+        and well-being of the organism.
+    </p>
+
+    <p>
+        When we discuss certain so-called <q>adaptations</q> to outward
+        circumstance, in the way of form, colour and so forth, we are often
+        apt to use illustrations convincing enough to certain minds but
+        unsatisfying to others<mdash/>in other words, incapable of demonstration.
+        With regard to colouration, for instance, it is by colours
+        <q>cryptic,</q> <q>warning,</q> <q>signalling,</q> <q>mimetic,</q> and so on<!-- Original: footnote * --><fn xml:id="ch16-fn-1">For a more elaborate classification, into colours cryptic, procryptic, anticryptic. <!-- The mark after "anticryptic" prints as a full stop (zoom), where a comma is expected; kept as printed. -->apatetic, epigamic, sematic, episematic, aposematic, etc., see Poulton's
+        <pubtitle>Colours of Animals</pubtitle> (Int. Scientific Series, lxviii), 1890; cf. also Meldola, R.,
+        Variable Protective Colouring in Insects, <pubtitle>P.Z.S.</pubtitle> 1873, pp. 153<ndash/>162, etc.</fn>,
+        that we prosaically expound, and slavishly profess to justify, the
+        vast Aristotelian synthesis that Nature makes all things with a
+        purpose and <q>does nothing in vain.</q> Only for a moment let us
+        glance at some few instances by which the modern teleologist
+        accounts for this or that manifestation of colour, and is led on
+        and on to beliefs and doctrines to which it becomes more and more
+        difficult to subscribe.
+    </p>
+
+    <!-- page 671 (PDF 691) -->
+    <p>
+        Some dangerous and malignant animals are said (in sober
+        earnest) to wear a perpetual war-paint, in order to <q>remind their
+        enemies that they had better leave them alone</q><!-- Original: footnote *, printed inside the closing quotation mark, after "alone" --><fn xml:id="ch16-fn-2">Dendy, <pubtitle>Evolutionary Biology</pubtitle>, p. 336, 1912.</fn>. The wasp and
+        the hornet, in gallant black and gold, are terrible as an army
+        with banners; and the Gila Monster (the poison-lizard of the
+        Arizona desert) is splashed with scarlet<mdash/>its dread and black
+        complexion stained With heraldry more dismal. But the wasp-like
+        livery of the noisy, idle hover-flies and drone-flies is but
+        stage armour, and in their tinsel suits the little counterfeit cowardly
+        knaves mimic the <!-- A small stray mark, like a hyphen, stands before "fighting" (zoom); not a letter. -->fighting crew.
+    </p>
+
+    <p>
+        The jewelled splendour of the peacock and the humming-bird,
+        and the less effulgent glory of the lyre-bird and the Argus pheasant,
+        are ascribed to the unquestioned prevalence of vanity in the one
+        sex and wantonness in the other<!-- Original: footnote † --><fn xml:id="ch16-fn-3">Delight in beauty is one of the pleasures of the imagination; there is no
+        limit to its indulgence, and no end to the results which we may ascribe to its
+        exercise. But as for the particular <q>standard of beauty</q> which the bird (for
+        instance) admires and selects (as Darwin says in the <pubtitle>Origin</pubtitle>, p. 70, edit. 1884),
+        we are very much in the dark, and we run the risk of arguing in a circle: for wellnigh
+        all we can safely say is what Addison says (in the 412th <pubtitle>Spectator</pubtitle>)<mdash/>that each different
+        species <q>is most affected with the beauties of its own kind....Hinc merula in nigro
+        se oblectat nigra marito;...hinc noctua tetram Canitiem alarum et glaucos miratur
+        ocellos.</q></fn>.
+    </p>
+
+    <p>
+        The zebra is striped that it may graze unnoticed on the plain,
+        the tiger that it may lurk undiscovered in the jungle; the banded
+        Chaetodont and Pomacentrid fishes are further bedizened to the
+        hues of the coral-reefs in which they dwell<!-- Original: footnote ‡ --><fn xml:id="ch16-fn-4">Cf. Bridge, T. W., <pubtitle>Cambridge Natural History</pubtitle> (Fishes), vii, p. 173, 1904;
+        also Frisch, K. v., Ueber farbige Anpassung bei Fische, <pubtitle>Zool. Jahrb.</pubtitle> (<pubtitle>Abt. Allg. Zool.</pubtitle>),
+        xxxii, pp. 171<ndash/>230, 1914.</fn>. The tawny lion is
+        yellow as the desert sand: but the leopard wears its dappled hide
+        to blend, as it crouches on the branch, with the sun-flecks peeping
+        through the leaves.
+    </p>
+
+    <p>
+        The ptarmigan and the snowy owl, the arctic fox and the polar
+        bear, are white among the snows; but go he north or go he south,
+        the raven (like the jackdaw) is boldly and impudently black.
+    </p>
+
+    <p>
+        The rabbit has his white scut, and sundry antelopes their
+        piebald flanks, that one timorous fugitive may hie after another,
+        spying the warning signal. The primeval terrier or collie-dog
+        <!-- page 672 (PDF 692) -->
+        had brown spots over his eyes that he might seem awake when he
+        was sleeping<!-- Original: footnote * --><fn xml:id="ch16-fn-5"><pubtitle>Nature</pubtitle>, l, p. 572; li, pp. 33, 57, 533, 1894<ndash/>95.</fn>: so that an enemy might let the sleeping dog lie,
+        for the singular reason that he imagined him to be awake. And
+        a flock of flamingos, wearing on rosy breast and crimson wings
+        a garment of invisibility, fades away into the sky at dawn or
+        sunset like a cloud incarnadine<!-- Original: footnote † --><fn xml:id="ch16-fn-6">They are <q>wonderfully fitted for <sq>vanishment</sq> against the flushed, rich-coloured
+        skies of early morning and evening....their chief feeding-times</q>; and
+        <q>look like a real sunset or dawn, repeated on the opposite side of the heavens,<mdash/>either
+        east or west as the case may be</q>: Thayer, <pubtitle>Concealing-coloration in the
+        Animal Kingdom</pubtitle>, New York, 1909, pp. 154<ndash/>155. This hypothesis, like the rest,
+        is not free from difficulty. Twilight is apt to be short in the homes of the flamingo:
+        and moreover, <!-- The mark after "moreover" is faint and may be a full stop (zoom); read as a comma. -->Mr Abel Chapman, who watched them on the Guadalquivir, tells
+        us that they <em>feed by day</em>.</fn>.
+    </p>
+
+    <p>
+        To buttress the theory of natural selection the same instances
+        of <q>adaptation</q> (and many more) are used, which in an earlier
+        but not distant age testified to the wisdom of the Creator and
+        revealed to simple piety the high purpose of God. In the words
+        of a certain learned theologian<!-- Original: footnote ‡ --><fn xml:id="ch16-fn-7">Principal Galloway, <pubtitle>Philosophy of Religion</pubtitle>, p. 344, 1914.</fn>, <q>The free use of final causes to
+        explain what seems obscure was temptingly easy....Hence the
+        finalist was often the man who made a liberal use of the <em>ignava
+        ratio</em>, or lazy argument: when you failed to explain a thing by
+        the ordinary process of causality, you could <q>explain</q> it by
+        reference to some purpose of nature or of its Creator. This method
+        lent itself with dangerous facility to the well-meant endeavours
+        of the older theologians to expound and emphasise the beneficence
+        of the divine purpose.</q> <em>Mutatis mutandis</em>, the passage carries
+        its plain message to the naturalist.
+    </p>
+
+    <p>
+        The fate of such arguments or illustrations is always the same.
+        They attract and captivate for awhile; they go to the building
+        of a creed, which contemporary orthodoxy defends under its
+        severest penalties: but the time comes when they lose their
+        fascination, they somehow cease to satisfy and to convince, their
+        foundations are discovered to be insecure, and in the end no man
+        troubles to controvert them.
+    </p>
+
+    <p>
+        But of a very different order from all such <q>adaptations</q> as
+        these, are those very perfect adaptations of form which, for
+        instance, fit a fish for swimming or a bird for flight. Here we are
+        <!-- page 673 (PDF 693) -->
+        far above the region of mere hypothesis, for we have to deal with
+        questions of mechanical efficiency where statical and dynamical
+        considerations can be applied and established in detail. The
+        naval architect learns a great part of his lesson from the investigation
+        of the stream-lines of a fish; and the mathematical study
+        of the stream-lines of a bird, and of the principles underlying the
+        areas and curvatures of its wings and tail, has helped to lay the
+        very foundations of the modern science of aeronautics. When,
+        after attempting to comprehend the exquisite adaptation of the
+        swallow or the albatross to the navigation of the air, we try to
+        pass beyond the empirical study and contemplation of such
+        perfection of mechanical fitness, and to ask how such fitness came
+        to be, then indeed we may be excused if we stand wrapt in wonderment,
+        and if our minds be occupied and even satisfied with the
+        conception of a final cause. And yet all the while, with no loss
+        of wonderment nor lack of reverence, do we find ourselves constrained
+        to believe that somehow or other, in dynamical principles
+        and natural law, there lie hidden the steps and stages of physical
+        causation by which the material structure was so shapen to its
+        ends<!-- Original: footnote * --><fn xml:id="ch16-fn-8">Cf. Professor Flint, in his Preface to Affleck's translation of Janet's <pubtitle>Causes
+        finales</pubtitle>: <q>We are, no doubt, still a long way from a mechanical theory of organic
+        growth, but it may be said to be the <em>quaesitum</em> of modern science, and no one
+        can say that it is a chimaera.</q></fn>.
+    </p>
+
+    <p>
+        But the problems associated with these phenomena are
+        difficult at every stage, even long before we approach to the
+        unsolved secrets of causation; and for my part I readily confess
+        that I lack the requisite knowledge for even an elementary
+        discussion of the form of a fish or of a bird. But in the form of
+        a bone we have a problem of the same kind and order, so far
+        simplified and particularised that we may to some extent deal
+        with it, and may possibly even find, in our partial comprehension
+        of it, a partial clue to the principles of causation underlying this
+        whole class of problems.
+    </p>
+
+    <!-- Extra vertical space in the original here (PDF 693). -->
+    <p>
+        Before we speak of the form of a bone, let us say a word about <!-- A small comma-like mark follows "about" (zoom); a speck, not read. -->the mechanical properties of the material of which it is built<!-- Original: footnote † --><fn xml:id="ch16-fn-9">Cf. Sir Donald MacAlister, How a Bone is Built, <pubtitle>Engl. Ill. Mag.</pubtitle> 1884.</fn>, in
+        <!-- page 674 (PDF 694) -->
+        relation to the strength it has to manifest or the forces it has to
+        resist: understanding always that we mean thereby the properties
+        of fresh or living bone, with all its organic as well as inorganic
+        constituents, for dead, dry bone is a very different thing. In all
+        the structures raised by the engineer, in beams, pillars and girders
+        of every kind, provision has to be made, somehow or other, for
+        strength of two kinds, strength to resist compression or crushing,
+        and strength to resist tension or pulling asunder. The evenly
+        loaded column is designed with a view to supporting a downward
+        pressure, the wire-rope, like the tendon of a muscle, is adapted
+        only to resist a tensile stress; but in many or most cases the two
+        functions are very closely inter-related and combined. The case
+        of a loaded beam is a familiar one; though, by the way, we are
+        now told that it is by no means so simple as it looks, and indeed
+        that <q>the stresses and strains in this log of timber are so complex
+        that the problem has not yet been solved in a manner that reasonably
+        accords with the known strength of the beam as found by
+        actual experiment</q><!-- Original: footnote *, printed inside the closing quotation mark --><fn xml:id="ch16-fn-10">Professor Claxton Fidler, <pubtitle>On Bridge Construction</pubtitle>, p. 22 (4th ed.), 1909; cf.
+        (<em>int. al.</em>) Love's <pubtitle>Elasticity</pubtitle>, p. 20 (<em>Historical Introduction</em>), 2nd ed., 1906.</fn>. However, be that as it may, we know,
+        roughly, that when the beam is
+        loaded in the middle and supported
+        at both ends, it tends to be
+        bent into an arc, in which condition
+        its lower fibres are being
+        stretched, or are undergoing a
+        tensile stress, while its upper
+        fibres are undergoing compression.
+        It follows that in some
+        intermediate layer there is a <q>neutral zone,</q> where the
+        fibres of the wood are subject to no stress of either kind.
+        In like manner, a vertical pillar if unevenly loaded (as, for
+        instance, the shaft of our thigh-bone normally is) will tend to
+        bend, and so to endure compression on its concave, and tensile
+        stress upon its convex side. In many cases it is the business of
+        the engineer to separate out, as far as possible, the pressure-lines
+        from the tension-lines, in order to use separate modes of construction,
+        or even different materials for each. In a suspension-bridge,
+        <!-- page 675 (PDF 695) -->
+        for instance, a great part of the fabric is subject to tensile
+        strain only, and is built throughout of ropes or wires; but the
+        massive piers at either end of the bridge carry the weight of the
+        whole structure and of its load, and endure all the <q>compression-strains</q>
+        which are inherent in the system. Very much the
+        same is the case in that wonderful arrangement of struts and ties
+        which constitute, or complete, the skeleton of an animal. The
+        <q>skeleton,</q> as we see it in a Museum, is a poor and even a misleading
+        picture of mechanical efficiency<!-- Original: footnote * --><fn xml:id="ch16-fn-11">In preparing or <q>macerating</q> a skeleton, the naturalist nowadays carries
+        on the process till nothing is left but the whitened bones. But the old anatomists,
+        whose object was not the study of <q>comparative</q> morphology but the wider
+        theme of comparative physiology, were wont to macerate by easy stages; and in
+        many of their most instructive preparations, the ligaments were intentionally left
+        in connection with the bones, and as part of the <q>skeleton.</q></fn>. From the engineer's
+        point of view, it is a diagram showing all the compression-lines,
+        but by no means all of the tension-lines of the construction; it
+        shews all the struts, but few of the ties, and perhaps we might
+        even say <em>none</em> of the principal ones: it falls all to pieces unless
+        we clamp it together, as best we can, in a more or less clumsy and
+        immobilised way. But in life, that fabric of struts is surrounded
+        and interwoven with a complicated system of ties: ligament and
+        membrane, muscle and tendon, run between bone and bone;
+        and the beauty and strength of the mechanical construction lie
+        not in one part or in another, but in the complete fabric which
+        all the parts, soft and hard, rigid and flexible, tension-bearing
+        and pressure-bearing, make up together<!-- Original: footnote † --><fn xml:id="ch16-fn-12">In a few anatomical diagrams, for instance in some of the drawings in
+        Schmaltz's <pubtitle>Atlas der Anatomie des Pferdes</pubtitle>, we may see the system of <q>ties</q>
+        diagrammatically inserted in the figure of the skeleton. Cf. Gregory, On the
+        principles of Quadrupedal Locomotion, <pubtitle>Ann. N. Y. Acad. of Sciences</pubtitle>, xxii, p. 289,
+        1912.</fn>.
+    </p>
+
+    <!-- Original: Fig. 331, set at the left of the paragraph above, PDF 694 -->
+    <figure xml:id="ch16-figure-beam">
+        <!-- The figure is printed with its label "Fig. 331." only. -->
+        <caption/>
+        <image source="ch16-figure-1" width="40%">
+            <description>
+                <p>
+                    A beam resting across the tops of two upright rectangular pillars, one at
+                    each end, is drawn bent downwards into a shallow arc, sagging between the
+                    supports. A dotted line runs along the middle of the beam, following its
+                    curve: the neutral zone between the stretched lower fibres and the
+                    compressed upper fibres.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        However much we may find a tendency, whether in nature or
+        art, to separate these two constituent factors of tension and
+        compression, we cannot do so completely; and accordingly the
+        engineer seeks for a material which shall, as nearly as possible,
+        offer equal resistance to both kinds of strain. In the following
+        table<mdash/>I borrow it from Sir Donald MacAlister<mdash/>we see approximately
+        the relative breaking (or tearing) limit and crushing limit
+        in a few substances.
+    </p>
+
+    <!-- page 676 (PDF 696) -->
+    <!-- Table, PDF 696. Its heading is printed in italic above it, centred. A small speck
+         between 40 and 20 in the row of wrought iron is not a mark of the table. -->
+    <tabular halign="center">
+        <col halign="left"/>
+        <col/>
+        <col/>
+        <row>
+            <cell colspan="3"><em>Average Strength of Materials</em> (<em>in kg. per sq. mm.</em>).</cell>
+        </row>
+        <row>
+            <cell/>
+            <cell><line>Tensile</line><line>strength</line></cell>
+            <cell><line>Crushing</line><line>strength</line></cell>
+        </row>
+        <row>
+            <cell>Steel</cell>
+            <cell>100</cell>
+            <cell>145</cell>
+        </row>
+        <row>
+            <cell>Wrought Iron</cell>
+            <cell>40</cell>
+            <cell>20</cell>
+        </row>
+        <row>
+            <cell>Cast Iron</cell>
+            <cell>12</cell>
+            <cell>72</cell>
+        </row>
+        <row>
+            <cell>Wood</cell>
+            <cell>4</cell>
+            <cell>2</cell>
+        </row>
+        <row>
+            <cell>Bone</cell>
+            <cell>9<ndash/>12</cell>
+            <cell>13<ndash/>16</cell>
+        </row>
+    </tabular>
+
+    <p>
+        At first sight, bone seems weak indeed; but it has the great
+        and unusual advantage that it is very nearly as good for a tie
+        as for a strut, nearly as strong to withstand rupture, or tearing
+        asunder, as to resist crushing. We see that wrought-iron is only
+        half as strong to withstand the former as the latter; while in
+        cast-iron there is a still greater discrepancy the other way, for it
+        makes a good strut but a very bad tie indeed. Cast-steel is not
+        only actually stronger than any of these, but it also possesses,
+        like bone, the two kinds of strength in no very great relative
+        disproportion.
+    </p>
+
+    <p>
+        When the engineer constructs an iron or steel girder, to take
+        the place of the primitive wooden beam, we know that he takes
+        advantage of the elementary principle we have spoken of, and
+        saves weight and economises material by leaving out as far as
+        possible all the middle portion, all the parts in the neighbourhood
+        of the <q>neutral zone</q>; and in so doing he reduces his girder to
+        an upper and lower <q>flange,</q> connected together by a <q>web,</q>
+        the whole resembling, in cross-section, an <m>\mathbf{I}</m> or an <m>\underline{\mathbf{I}}</m>.
+        <!-- The two signs are printed as small bold girder sections: the first an I with
+             equal flanges, the second an I with a narrow upper and a broad lower flange
+             (zoom p696i). The second has no character of its own; written as a bold I
+             underlined, to show the broader lower flange. -->
+    </p>
+
+    <p>
+        But it is obvious that, if the strains in the two flanges are to
+        be equal as well as opposite, and if the material be such as cast-iron
+        or wrought-iron, one or other flange must be made much thicker
+        than the other in order that it may be equally strong; and if at
+        times the two flanges have, as it were, to change places, or play
+        each other's parts, then there must be introduced a margin of
+        safety by making both flanges thick enough to meet that kind of
+        stress in regard to which the material happens to be weakest.
+        There is great economy, then, in any material which is, as nearly
+        as possible, equally strong in both ways; and so we see that,
+        from the engineer's or contractor's point of view, bone is a very
+        good and suitable material for purposes of construction.
+    </p>
+
+    <!-- page 677 (PDF 697) -->
+    <p>
+        The I or the H-girder or rail is designed to resist bending in one
+        particular direction, but if, as in a tall pillar, it be necessary to
+        resist bending in all directions alike, it is obvious that the tubular
+        or cylindrical construction best meets the case; for it is plain
+        that this hollow tubular pillar is but the I-girder turned round
+        every way, in a <q>solid of revolution,</q> so that on any two opposite
+        sides compression and tension are equally met and resisted, and
+        there is now no need for any substance at all in the way of web
+        or <q>filling</q> within the hollow core of the tube. And it is not only
+        in the supporting pillar that such a construction is useful; it is
+        appropriate in every case where <em>stiffness</em> is required, where bending
+        has to be resisted. The long bone of a bird's wing has little or
+        no weight to carry, but it has to withstand powerful bending
+        moments; and in the arm-bone of a long-winged bird, such as
+        an albatross, we see the tubular construction manifested in its
+        perfection, the bony substance being reduced to a thin, perfectly
+        cylindrical, and almost empty shell. The quill of the bird's
+        feather, the hollow shaft of a reed, the thin tube of the wheat-straw
+        bearing its heavy burden in the ear, are all illustrations
+        which Galileo used in his account of this mechanical principle<!-- Original: footnote * --><fn xml:id="ch16-fn-13">Galileo, <pubtitle>Dialogues concerning Two New Sciences</pubtitle> (1638), Crew and Salvio's
+        translation, New York, 1914, p. 150; <pubtitle>Opere</pubtitle>, ed. Favaro, viii, p. 186. Cf. Borelli,
+        <pubtitle>De Motu Animalium</pubtitle>, i, prop. clxxx, 1685. Cf. also Camper, P., La structure des
+        os dans les oiseaux, <pubtitle>Opp.</pubtitle> iii, p. 459, ed. 1803; Rauber, A., Galileo über Knochenformen,
+        <pubtitle>Morphol. Jahrb.</pubtitle> vii, pp. 327, <!-- The mark after "327" looks like a full stop (zoom); read as a comma. -->328, 1881; Paolo Enriques, Della economia
+        di sostanza nelle osse cave, <pubtitle>Arch. f. Ent. Mech.</pubtitle> xx, pp. 427<ndash/>465, 1906.</fn>.
+    </p>
+
+    <p>
+        Two points, both of considerable importance, present themselves
+        here, and we may deal with them before we go further. In the
+        first place, it is not difficult to see that, in our bending beam, the
+        strain is greatest at its middle; if we press our walking-stick hard
+        against the ground, it will tend to snap midway. Hence, if our
+        cylindrical column be exposed to strong bending stresses, it will
+        be prudent and economical to make its walls thickest in the middle
+        and thinning off gradually towards the ends; and if we look at
+        a longitudinal section of a thigh-bone, we shall see that this is
+        just what nature has done. <!-- A stray mark, like a raised comma, follows "done." and again "bone." below (specks). -->The thickness of the walls is nothing
+        less than a diagram, or <q>graph,</q> of the <q>bending-moments</q>
+        from one point to another along the length of the bone.
+    </p>
+
+    <p>
+        The second point requires a little more explanation. If we
+        <!-- page 678 (PDF 698) -->
+        imagine our loaded beam to be supported at one end only (for
+        instance, by being built into a wall), so as to form what is called
+        a <q>bracket</q> or <q>cantilever,</q> then we can
+        see, without much difficulty, that the lines
+        of stress in the beam run somewhat as in
+        the accompanying diagram<!-- Fig. 332 -->. Immediately
+        under the load, the <q>compression-lines</q>
+        tend to run vertically downward; but
+        where the bracket is fastened to the
+        wall, there is pressure directed horizontally
+        against the wall in the lower part of the surface of
+        attachment; and the vertical beginning and the horizontal end
+        of these pressure-lines must be continued into one another in the
+        form of some even mathematical curve<mdash/>which, as it happens,
+        is part of a parabola. The tension-lines are identical in form
+        with the compression-lines, of which they constitute the <q>mirror-image</q>;
+        and where the two systems intercross, they do so at
+        right angles, or <q>orthogonally</q> to one another. Such systems
+        of stress-lines as these we shall deal with again; but let us take
+        note here of the important, though well-nigh obvious fact, that
+        while in the beam they both unite to carry the load, yet it is
+        always possible to weaken one set of lines at the expense of the
+        other, and in some cases to do altogether away with one set or
+        the other. For example, when we replace our end-supported
+        beam by a curved bracket, bent upwards or downwards as the
+        case may be, we have evidently cut away in the one case the
+        greater part of the tension-lines, and in the other the greater part
+        of the compression-lines. And if instead of bridging a stream
+        with our beam of wood we bridge it with a rope, it is evident that
+        this new construction contains all the tension-lines, but none of
+        the compression-lines of the old. The biological interest connected
+        with this principle lies chiefly in the mechanical construction of
+        the rush or the straw, or any other typically cylindrical stem.
+        The material of which the stalk is constructed is very weak to
+        withstand compression, but parts of it have a very great tensile
+        strength. Schwendener, who was both botanist and engineer,
+        has elaborately investigated the factor of strength in the
+        cylindrical stem, which Galileo was the first to call attention to.
+        <!-- page 679 (PDF 699) -->
+        Schwendener<!-- Original: footnote * --><fn xml:id="ch16-fn-14"><pubtitle>Das mechanische Prinzip im anatomischen Bau der Monocotylen</pubtitle>, Leipzig,
+        1874.</fn> shewed that the strength was concentrated in the
+        little bundles of <q>bast-tissue,</q> but that these bast-fibres had a
+        tensile strength per square mm. of section, up to the limit of
+        elasticity, not less than that of steel-wire of such quality as was
+        in use in his day.
+    </p>
+
+    <!-- Original: Fig. 332, set at the left of the paragraph above, PDF 698 -->
+    <figure xml:id="ch16-figure-bracket">
+        <!-- The figure is printed with its label "Fig. 332." only. -->
+        <caption/>
+        <image source="ch16-figure-2" width="35%">
+            <description>
+                <p>
+                    A rectangular beam projects horizontally to the right from a thick vertical
+                    wall at its left end. Two short arrows press down on the top of the beam
+                    near its free right end, and a third arrow points down below that end. A
+                    dashed horizontal line runs along the middle of the beam. Two families of
+                    curved lines fill the beam: one set starts at the top edge near the load and
+                    sweeps down and to the left to meet the wall horizontally, the other is its
+                    mirror image about the middle line, starting at the bottom edge and sweeping
+                    up to the wall; the two sets cross one another at right angles.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        For instance, we see in the following table the load which
+        various fibres, and various wires, were found capable of sustaining,
+        not up to the breaking-point, but up to the <q>elastic limit,</q> or
+        point beyond which complete recovery to the original length took
+        place no longer after release of the load.
+    </p>
+
+    <!-- Table, PDF 699. The names of the plants are printed in italic; the ditto marks
+         under "wire" are printed as ",," and written as closing quotation marks. Decimals
+         with raised points as printed. -->
+    <tabular halign="center">
+        <col halign="left"/>
+        <col/>
+        <col/>
+        <row>
+            <cell/>
+            <cell><line>Stress, or load in gms.</line><line>per sq. mm., at</line><line>Limit of Elasticity</line></cell>
+            <cell><line>Strain, or amount</line><line>of stretching,</line><line>per mille</line></cell>
+        </row>
+        <row>
+            <cell><em>Secale cereale</em></cell>
+            <cell>15<ndash/>20</cell>
+            <cell>4·4</cell>
+        </row>
+        <row>
+            <cell><em>Lilium auratum</em></cell>
+            <cell>19</cell>
+            <cell>7·6</cell>
+        </row>
+        <row>
+            <cell><em>Phormium tenax</em></cell>
+            <cell>20</cell>
+            <cell>13·0</cell>
+        </row>
+        <row>
+            <cell><em>Papyrus antiquorum</em></cell>
+            <cell>20</cell>
+            <cell>15·2</cell>
+        </row>
+        <row>
+            <cell><em>Molinia coerulea</em></cell>
+            <cell>22</cell>
+            <cell>11·0</cell>
+        </row>
+        <row>
+            <cell><em>Pincenectia recurvata</em></cell>
+            <cell>25</cell>
+            <cell>14·5</cell>
+        </row>
+        <row>
+            <cell>Copper wire</cell>
+            <cell>12·1</cell>
+            <cell>1·0</cell>
+        </row>
+        <row>
+            <cell>Brass <rq/></cell>
+            <cell>13·3</cell>
+            <cell>1·35</cell>
+        </row>
+        <row>
+            <cell>Iron <rq/></cell>
+            <cell>21·9</cell>
+            <cell>1·0</cell>
+        </row>
+        <row>
+            <cell>Steel <rq/></cell>
+            <cell>24·6</cell>
+            <cell>1·2</cell>
+        </row>
+    </tabular>
+
+    <p>
+        In other respects, it is true, the plant-fibres were inferior to
+        the wires; for the former broke asunder very soon after the
+        limit of elasticity was passed, while the iron-wire could stand,
+        before snapping, three times the load which was measured by its
+        limit of elasticity: in the language of a modern engineer, the
+        bast-fibres had a low <q>yield-point,</q> little above the elastic limit.
+        But nevertheless, within certain limits, plant-fibre and wire were
+        just as good and strong one as the other. And then Schwendener
+        proceeds to shew, in many beautiful diagrams, the various ways
+        in which these strands of strong tensile tissue are arranged in
+        various cases: sometimes, in the simpler cases, forming numerous
+        small bundles arranged in a peripheral ring, not quite at the
+        periphery, for a certain amount of space has to be left for living
+        and active tissue; sometimes in a sparser ring of larger and
+        <!-- page 680 (PDF 700) -->
+        stronger bundles; sometimes with these bundles further strengthened
+        by radial balks or ridges; sometimes with all the fibres set
+        close together in a continuous hollow
+        cylinder. In the case figured in <xref ref="ch16-figure-stem" text="custom">Fig. 333</xref>
+        Schwendener calculated that the
+        resistance to bending was at least
+        twenty-five times as great as it would
+        have been had the six main bundles
+        been brought close together in a solid
+        core. In many cases the centre of
+        the stem is altogether empty; in all
+        other cases it is filled with soft tissue,
+        suitable for the ascent of sap or other
+        functions, but never such as to confer mechanical rigidity. In a
+        tall conical stem, such as that of a palm-tree, we can see not only
+        these principles in the construction of the cylindrical trunk, but
+        we can observe, towards the apex, the bundles of fibre curving
+        over and intercrossing orthogonally with one another, exactly
+        after the fashion of our stress-lines in <xref ref="ch16-figure-bracket" text="custom">Fig. 332</xref>; but of course, in
+        this case, we are still dealing with tensile members, the opposite
+        bundles taking on in turn, as the tree sways, the alternate
+        function of resisting tensile strain<!-- Original: footnote * --><fn xml:id="ch16-fn-15">For further botanical illustrations, see (<em>int. al.</em>) Hegler, Einfluss der Zugkraften
+        auf die Festigkeit und die Ausbildung mechanischer Gewebe in Pflanzen,
+        <pubtitle>SB. sächs. Ges. d. Wiss.</pubtitle> p. 638, 1891; Kny, L, <!-- So printed: "L ," with no full stop after the initial (zoom). -->Einfluss von Zug und Druck auf
+        die Richtung der Scheidewande in sich teilenden Pflanzenzellen, <pubtitle>Ber. d. bot.
+        Gesellsch.</pubtitle> xiv, 1896; Sachs, Mechanomorphose und Phylogenie, <!-- The mark after "Phylogenie" is a comma or a full stop (zoom); read as a comma. --><pubtitle>Flora</pubtitle>, lxxviii,
+        1894; cf. also Pflüger, Einwirkung der Schwerkraft, etc., über die Richtung der
+        Zelltheilung, <pubtitle>Archiv</pubtitle>, xxxiv, 1884.</fn>.
+    </p>
+
+    <!-- Original: Fig. 333, set at the left of the paragraph above, PDF 700 -->
+    <figure xml:id="ch16-figure-stem">
+        <!-- The figure is printed with its label "Fig. 333." only. -->
+        <caption/>
+        <image source="ch16-figure-3" width="40%">
+            <description>
+                <p>
+                    A cross-section of a plant-stem drawn as a ring between two concentric
+                    circles. Set in the ring at equal distances are six large bundles of
+                    strengthening fibre, at the top, the bottom and the four oblique positions,
+                    each drawn as a group of fine parallel lines spanning the width of the ring.
+                    Between them, near the outer circle, lie four small oval bundles, each with
+                    a little attached knot, two above and two below.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Extra vertical space in the original here (PDF 700). -->
+    <p>
+        Let us now come, at last, to the mechanical structure of bone,
+        of which we find a well-known and classical illustration in the
+        various bones of the human leg. In the case of the tibia, the bone
+        is somewhat widened out above, and its hollow shaft is capped
+        by an almost flattened roof, on which the weight of the body
+        directly rest. <!-- "rest" so printed (zoom), for "rests". -->It is obvious that, under these circumstances, the
+        engineer would find it necessary to devise means for supporting
+        this flat roof, and for distributing the vertical pressures which
+        impinge upon it to the cylindrical walls of the shaft.
+    </p>
+
+    <!-- page 681 (PDF 701) -->
+    <p>
+        In the case of the bird's wing-bone, the hollow of the bone is
+        practically empty, as we have already said, being filled only with
+        air save for a thin layer of living tissue immediately within the
+        cylinder of bone; but in our own bones, and all weight-carrying
+        bones in general, the hollow space is filled with marrow, blood-vessels
+        and other tissues; and among these living tissues lies a
+        fine lattice-work of little interlaced <q>trabeculae</q> of bone, forming
+        the so-called <q>cancellous tissue.</q> The older anatomists were
+        content to describe this cancellous tissue as a sort of <q>spongy
+        network,</q> or irregular honeycomb, until, some fifty years ago, a
+        remarkable discovery was made regarding it. It was found by
+        Hermann Meyer (and afterwards shewn in greater detail by
+        Julius Wolff and others) that the trabeculae, as seen in a longitudinal
+        section of a long bone, were arranged in a very definite
+        and orderly way; in the femur, they spread in beautiful curving
+        <!-- page 682 (PDF 702) -->
+        lines from the head to the tubular shaft of the bone, and these
+        bundles of lines were crossed by others, with so nice a regularity
+        of arrangement that each intercrossing was as nearly as
+        possible an orthogonal one: that is to say, the one set of fibres
+        crossed the other everywhere at right angles. A great engineer,
+        Professor Culmann of Zürich (to whom, by the way, we owe the
+        whole modern method of <q>graphic statics</q>), happened to see
+        some of Meyer's drawings and preparations, and he recognised
+        in a moment that in the arrangement of the trabeculae we had
+        nothing more nor less than a diagram of the lines of stress, or
+        directions of compression and tension, in the loaded structure:
+        in short, that nature was strengthening the bone in precisely the
+        manner and direction in which strength was needed. In the
+        accompanying diagram of a crane-head, by Culmann, we recognise
+        a slight modification (caused entirely by the curved shape of the
+        structure) of the still simpler lines of tension and compression
+        which we have already seen in our end-supported beam as
+        represented in <xref ref="ch16-figure-bracket" text="custom">Fig. 332</xref>. In the shaft of the crane, the concave
+        <!-- page 683 (PDF 703) -->
+        or inner side, overhung by the loaded head, is the <q>compression-member</q>;
+        the outer side is the <q>tension-member</q>; and the
+        pressure-lines, starting from the loaded surface, gather themselves
+        together, always in the direction of the resultant pressure, till
+        they form a close bundle running down the compressed side
+        of the shaft: while the tension-lines, running upwards along the
+        opposite side of the shaft, spread out through the head, orthogonally
+        to, and linking together, the system of compression-lines.
+        The head of the femur (<xref ref="ch16-figure-crane" text="custom">Fig. 335</xref>) is a little more complicated in
+        form and a little less symmetrical than Culmann's diagrammatic
+        crane, from which it chiefly differs in the fact that the load is
+        divided into two parts, that namely which is borne by the head
+        of the bone, and that smaller portion which rests upon the great
+        trochanter; but this merely amounts to saying that a <em>notch</em> has
+        been cut out of the curved upper surface of the structure, and we
+        have no difficulty in seeing that the anatomical arrangement of
+        the trabeculae follows precisely the mechanical distribution of
+        compressive and tensile stress or, in other words, accords perfectly
+        with the theoretical stress-diagram of the crane. The lines of
+        stress are bundled close together along the sides of the shaft, and
+        lost or concealed there in the substance of the solid wall of bone;
+        but in and near the head of the bone, a peripheral shell of bone
+        does not suffice to contain them, and they spread out through the
+        central mass in the actual concrete form of bony trabeculae<!-- Original: footnote * --><fn xml:id="ch16-fn-16">Among other works on the mechanical construction of bone see: Bourgery,
+        <pubtitle>Traité de l'anatomie</pubtitle> (<pubtitle>I. Ostéologie</pubtitle>), 1832 (with admirable illustrations of trabecular
+        structure); Fick, L., <pubtitle>Die Ursachen der Knochenformen</pubtitle>, Göttingen, 1857; Meyer, H.,
+        Die Architektur der Spongiosa, <pubtitle>Archiv f. Anat. und Physiol.</pubtitle> xlvii, pp. 615<ndash/>628,
+        1867; <pubtitle>Statik u. Mechanik des menschlichen Knochengerüstes</pubtitle>, Leipzig, 1873;
+        Wolff, J., Die innere Architektur der Knochen, <pubtitle>Arch. f. Anat. und Phys.</pubtitle> l, 1870;
+        <pubtitle>Das Gesetz der Transformation bei Knochen</pubtitle>, 1892; von Ebner, V., Der feinere Bau
+        der Knochensubstanz, <pubtitle>Wiener Bericht</pubtitle>, lxxii, 1875; Rauber, Anton, <pubtitle>Elastizität und
+        Festigkeit der Knochen</pubtitle>, Leipzig, 1876; O. Meserer, <pubtitle>Elast. u. Festigk. d. menschlichen
+        Knochen</pubtitle>, Stuttgart, 1880; MacAlister, Sir Donald, How a Bone is Built,
+        <pubtitle>English Illustr. Mag.</pubtitle> pp. 640<ndash/>649, 1884; Rasumowsky, Architektonik des Fuss-skelets,
+        <pubtitle>Int. Monatsschr. f. Anat.</pubtitle> p. 197, 1889; Zschokke, <pubtitle>Weitere Unters. über das
+        Verhältniss der Knochenbildung zur Statik und Mechanik des Vertebratenskelets</pubtitle>,
+        Zürich, 1892; Roux, W., <pubtitle>Ges. Abhandlungen über Entwicklungsmechanik der
+        Organismen, Bd. I, Funktionelle Anpassung</pubtitle>, Leipzig, 1895; Triepel, H., <!-- The mark after "Triepel" prints like a full stop (zoom); read as a comma. -->Die
+        Stossfestigkeit der Knochen, <pubtitle>Arch. f. Anat. u. Phys.</pubtitle> 1900; Gebhardt, Funktionell
+        wichtige Anordnungsweisen der feineren und gröberen Bauelemente des Wirbelthierknochens,
+        etc., <pubtitle>Arch. f. Entw. Mech.</pubtitle> 1900<ndash/>1910; Kirchner, A., <!-- The mark after "Kirchner" prints like a full stop (zoom); read as a comma. -->Architektur
+        <!-- The footnote continues at the foot of page 684 (PDF 704). -->
+        der Metatarsalien, <pubtitle>A. f. E. M.</pubtitle> xxiv, 1907; Triepel, Herm., Die trajectorielle
+        Structuren (in <pubtitle>Einf. in die Physikalische Anatomie</pubtitle>, 1908); Dixon, A. F.,
+        Architecture of the Cancellous Tissue forming the Upper End of the Femur,
+        <pubtitle>Journ. of Anat. and Phys.</pubtitle> (3) xliv, pp. 223<ndash/>230, 1910.</fn>.
+    </p>
+
+    <!-- Original: Fig. 334, set across the page in the middle of the paragraph above, PDF 701 -->
+    <figure xml:id="ch16-figure-femur">
+        <caption>Head of the human femur in section. (After Schäfer, from
+        a photo by Prof. A. Robinson.)</caption>
+        <image source="ch16-figure-4" width="85%">
+            <description>
+                <p>
+                    A photograph of the upper end of a human thigh-bone sawn lengthwise, light
+                    bone on a black ground. The rounded head is at the upper right, the great
+                    trochanter at the upper left, with a notch between them, and the hollow
+                    shaft runs down to the lower left. Inside, the spongy bone is a fine lattice
+                    of thin plates and bars (trabeculae) arranged in curving bundles that spread
+                    from the walls of the shaft up into the head and the trochanter, crossing
+                    one another.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Fig. 335, set across the page in the middle of the paragraph above, PDF 702 -->
+    <figure xml:id="ch16-figure-crane">
+        <caption>Crane-head and femur. (After Culmann and H. Meyer.)</caption>
+        <image source="ch16-figure-5" width="90%">
+            <description>
+                <p>
+                    Two drawings side by side. On the left, Culmann's crane: a curved column
+                    rising from the bottom and bending over to the right into a rounded head,
+                    loaded along its upper surface by a row of small downward arrows. Two
+                    families of curved stress-lines fill it, crossing at right angles: one set
+                    gathers into a close bundle down the inner (concave) side of the shaft, the
+                    other runs up the outer side and spreads through the head.
+                </p>
+                <p>
+                    On the right, the upper end of a femur, drawn in the same way: the rounded
+                    head at the upper right and the great trochanter at the upper left, with
+                    the shaft below standing on a short base line. The trabeculae are drawn as
+                    two families of curves crossing at right angles, spreading from the two walls
+                    of the shaft (marked by dotted lines) into the head and the trochanter.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page 684 (PDF 704) -->
+    <p>
+        <em>Mutatis mutandis</em>, the same phenomenon may be traced in any
+        other bone which carries weight and is liable to flexure; and in
+        the <em>os calcis</em> and the tibia, and more or less in all the bones of the
+        lower limb, the arrangement is found to be very simple and
+        clear.
+    </p>
+
+    <p>
+        Thus, in the <em>os calcis</em>, the weight resting on the head of the
+        bone has to be transmitted partly through the backward-projecting
+        heel to the ground, and partly forwards through its articulation
+        with the cuboid bone, to the arch of the foot. We thus have,
+        very much as in a triangular roof-tree, two compression-members,
+        sloping apart from one another; and these have to be bound
+        together by a <q>tie</q> or tension-member, corresponding to the
+        third, horizontal member of the truss.
+    </p>
+
+    <!-- Original: Fig. 336, set across the page in the middle of the paragraph above, PDF 704 -->
+    <figure xml:id="ch16-figure-foot">
+        <caption>Diagram of stress-lines in the human foot. (From Sir
+        D. MacAlister, after H. Meyer.)</caption>
+        <image source="ch16-figure-6" width="70%">
+            <description>
+                <p>
+                    The bones of the human foot seen from the side, drawn a little apart from
+                    one another: at the top right the lower end of the tibia, below it the
+                    astragalus, and below and behind that the os calcis (heel-bone) at the lower
+                    right; running forwards and downwards to the left are the navicular, a
+                    cuneiform and a metatarsal. Each bone is filled with fine curved lines of
+                    stress, which cross one another in the astragalus and the os calcis and run
+                    continuously from one bone into the next along the arch of the foot.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Extra vertical space in the original here (PDF 704). -->
+    <p>
+        So far, dealing wholly with the stresses and strains due to
+        tension and compression, we have altogether omitted to speak
+        of a third very important factor in the engineer's calculations,
+        namely what is known as <q>shearing stress.</q> A shearing force is
+        one which produces <q>angular distortion</q> in a figure, or (what
+        comes to the same thing) which tends to cause its particles to
+        <!-- page 685 (PDF 705) -->
+        slide over one another. A shearing stress is a somewhat complicated
+        thing, and we must try to illustrate it (however
+        imperfectly) in the simplest possible way. If we build up a pillar,
+        for instance, of a pile of flat horizontal slates, or of a pack of
+        cards, a vertical load placed upon it will produce compression, but
+        will have no tendency to cause one card to slide, or shear, upon
+        another; and in like manner, if we make up a cable of parallel
+        wires and, letting it hang vertically, load it evenly with a weight,
+        again the tensile stress produced has no tendency to cause one
+        wire to slip or shear upon another. But the case would have
+        been very different if we had built up our pillar of cards or slates
+        lying obliquely to the lines of pressure, for then at once there
+        would have been a tendency for the elements of the pile to slip
+        and slide asunder, and to produce what the geologists call <q>a
+        fault</q> in the structure.
+    </p>
+
+    <!-- Original: Fig. 337, set across the page in the middle of the paragraph above, PDF 705 -->
+    <figure xml:id="ch16-figure-os-calcis">
+        <caption>Trabecular structure of the os calcis. (From MacAlister.)</caption>
+        <image source="ch16-figure-7" width="75%">
+            <description>
+                <p>
+                    A photograph of a human heel-bone (os calcis) sawn lengthwise, light bone on
+                    a black ground, with the heel to the right. The spongy bone inside is a fine
+                    network of trabeculae arranged in two crossing systems of curved lines,
+                    which fan out from the lower surface and from the upper articular surface;
+                    at the left, towards the front of the bone, the lines converge in a dense
+                    radiating bundle.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Set in small type in the original (PDF 705-706). -->
+    <p>
+        Somewhat more generally, if <m>AB</m> be a bar, or pillar, of cross-section <m>a</m>
+        under a direct load <m>P</m>, giving a stress per unit area <m>= p</m>, then the whole
+        pressure <m>P = pa</m>. Let <m>CD</m> be an oblique section, inclined at an angle <m>\theta</m> to the
+        cross-section; the pressure on <m>CD</m> will evidently be <m>= pa \cos\theta</m>. But at any
+        point <m>O</m> in <m>CD</m>, the pressure <m>P</m> may be resolved into the force <m>Q</m> acting along
+        <m>CD</m>, and <m>N</m> perpendicular to it: where <m>N = P\cos\theta</m>, and <m>Q = P\sin\theta = pa\sin\theta</m>.
+        The whole force <m>Q</m> upon <m>CD = q\,.\,\text{area}</m> of <m>CD</m>, which is <m>= q\,.\,a/\cos\theta</m>.
+        <!-- page 686 (PDF 706) -->
+        Therefore <m>qa/\cos\theta = pa\sin\theta</m>, therefore <m>q = p\sin\theta\cos\theta, = \frac{1}{2}p\sin 2\theta</m>.
+        Therefore when <m>\sin 2\theta = 1</m>, that is, when <m>\theta = 45^{\circ}</m>, <m>q</m> is a maximum, and
+        <m>= p/2</m>; and when <m>\sin 2\theta = 0</m>, that is when <m>\theta = 0^{\circ}</m>
+        or 90<degree/>, then <m>q</m> vanishes altogether.
+    </p>
+
+    <!-- Original: Fig. 338, set at the left of the text that follows, PDF 706 -->
+    <figure xml:id="ch16-figure-shear">
+        <!-- The figure is printed with its label "Fig. 338." only. -->
+        <caption/>
+        <image source="ch16-figure-8" width="35%">
+            <description>
+                <p>
+                    An upright rectangle, a pillar, with corners A at the upper left and B at
+                    the lower right, loaded by three downward arrows above it and pressed by
+                    three upward arrows below it. A straight line runs obliquely up across it
+                    from C, on the left side, to D, on the right side, with a small arrowhead on
+                    it pointing up the slope. A dashed horizontal line from C marks the
+                    cross-section, and the angle between it and CD is marked θ. From a point on
+                    CD a vertical arrow P comes down from above, and a short arrow N points up and
+                    to the left, perpendicular to CD.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        This is as much as to say, that a
+        shearing stress vanishes altogether along
+        the lines of maximum compression or
+        tension; it has a definite value in all
+        other positions, and a maximum value
+        when it is inclined at 45<degree/> to either, or
+        half-way between the two. This may be
+        further illustrated in various simple ways.
+        When we submit a cubical block of iron
+        to compression in the testing machine, it
+        does not tend to give way by crumbling
+        all to pieces; but as a rule it disrupts by shearing, and along
+        some plane approximately at 45<degree/> to the axis of compression.
+        Again, in the beam which we have already considered under a
+        bending moment, we know that if we substitute for it a pack of
+        cards, they will be strongly sheared on one another; and the
+        shearing stress is greatest in the <q>neutral zone,</q> where neither
+        tension nor compression is manifested: that is to say in the line
+        which cuts at equal angles of 45<degree/> the orthogonally intersecting
+        lines of pressure and tension.
+    </p>
+
+    <p>
+        In short we see that, while shearing <em>stresses</em> can by no means
+        be got rid of, the danger of rupture or breaking-down under
+        shearing stress is completely got rid of when we arrange the
+        materials of our construction wholly along the pressure-lines and
+        tension-lines of the system; for <em>along these lines</em> there is no shear.
+    </p>
+
+    <p>
+        To apply these principles to the growth and development of
+        our bone, we have only to imagine a little trabecula (or group of
+        trabeculae) being secreted and laid down fortuitously in any
+        direction within the substance of the bone. If it lie in the
+        direction of one of the pressure-lines, for instance, it will be in
+        a position of comparative equilibrium, or minimal disturbance;
+        but if it be inclined obliquely to the pressure-lines, the shearing
+        force will at once tend to act upon it and move it away. This
+        is neither more nor less than what happens when we comb our
+        <!-- page 687 (PDF 707) -->
+        hair, or card a lock of wool: filaments lying in the direction of
+        the comb's path remain where they were; but the others, under
+        the influence of an oblique component of pressure, are sheared
+        out of their places till they too come into coincidence with the
+        lines of force. So straws show how the wind blows<mdash/><!-- The dash is printed short, after a space (zoom). -->or rather
+        how it has been blowing. For every straw that lies askew to the
+        wind's path tends to be sheared into it; but as soon as it has
+        come to lie the way of the wind it tends to be disturbed no
+        more, save (of course) by a violence such as to hurl it bodily
+        away.
+    </p>
+
+    <p>
+        In the biological aspect of the case, we must always remember
+        that our bone is not only a living, but a highly plastic
+        structure; the little trabeculae are constantly being formed and
+        deformed, demolished and formed anew. Here, for once, it is
+        safe to say that <q>heredity</q> need not and cannot be invoked to
+        account for the configuration and arrangement of the trabeculae:
+        for we can see them, at any time of life, in the making, under the
+        direct action and control of the forces to which the system is
+        exposed. If a bone be broken and so repaired that its parts lie
+        somewhat out of their former place, so that the pressure- and
+        tension-lines have now a new distribution, before many weeks are
+        over the trabecular system will be found to have been entirely
+        remodelled, so as to fall into line with the new system of forces.
+        And as Wolff pointed out, this process of reconstruction extends
+        a long way off from the seat of injury, and so cannot be looked
+        upon as a mere accident of the physiological process of healing
+        and repair; for instance, it may happen that, after a fracture of
+        the <em>shaft</em> of a long bone, the trabecular meshwork is wholly altered
+        and reconstructed within the distant <em>extremities</em> of the bone.
+        Moreover, in cases of transplantation of bone, for example when
+        a diseased metacarpal is repaired by means of a portion taken
+        from the lower end of the ulna, with astonishing quickness the
+        plastic capabilities of the bony tissue are so manifested that
+        neither in outward form nor inward structure can the old portion
+        be distinguished from the new.
+    </p>
+
+    <p>
+        Herein then lies, so far as we can discern it, a great part at
+        least of the physical causation of what at first sight strikes us as
+        a purely functional adaptation: as a phenomenon, in other words,
+        <!-- page 688 (PDF 708) -->
+        whose physical cause is as obscure as its final cause or end is,
+        apparently, manifest.
+    </p>
+
+    <!-- Extra vertical space in the original here (PDF 708). -->
+    <p>
+        Partly associated with the same phenomenon, and partly to
+        be looked upon (meanwhile at least) as a fact apart, is the very
+        important physiological truth that a condition of <em>strain</em>, the
+        result of a <em>stress</em>, is a direct stimulus to growth itself. This indeed
+        is no less than one of the cardinal facts of theoretical biology.
+        The soles of our boots wear thin, but the soles of our feet grow
+        thick, the more we walk upon them: for it would seem that the
+        living cells are <q>stimulated</q> by pressure, or by what we call
+        <q>exercise,</q> to increase and multiply. The surgeon knows, when
+        he bandages a broken limb, that his bandage is doing something
+        more than merely keeping the parts together: and that the even,
+        constant pressure which he skilfully applies is a direct encouragement
+        of growth and an active agent in the process of repair. In the
+        classical experiments of Sédillot<!-- Original: footnote * --><fn xml:id="ch16-fn-17">Sédillot, De l'influence des fonctions sur la structure et la forme des organes;
+        <pubtitle>C. R.</pubtitle> lix, p. 539, 1864; cf. lx, p. 97, 1865, lxviii, p. 1444, 1869.</fn>, the greater part of the shaft of the
+        tibia was excised in some young puppies, leaving the whole weight
+        of the body to rest upon the fibula. The latter bone is normally
+        about one-fifth or sixth of the diameter of the tibia; but under
+        the new conditions, and under the <q>stimulus</q> of the increased
+        load, it grew till it was as thick or even thicker than the normal
+        bulk of the larger bone. Among plant tissues this phenomenon
+        is very apparent, and in a somewhat remarkable way; for a strain
+        caused by a constant or increasing weight (such as that in the
+        stalk of a pear while the pear is growing and ripening) produces
+        a very marked increase of <em>strength</em> without any necessary increase
+        of bulk, but rather by some histological, or molecular, alteration
+        of the tissues. Hegler, and also Pfeffer, have investigated this
+        subject, by loading the young shoot of a plant nearly to its
+        breaking point, and then redetermining the breaking-strength
+        after a few days. Some young shoots of the sunflower were found
+        to break with a strain of 160 gms.; but when loaded with 150 gms.,
+        and retested after two days, they were able to support 250 gms.:
+        and being again loaded with something short of this, by next day
+        they sustained 300 gms., and a few days later even 400 gms.
+    </p>
+
+    <!-- page 689 (PDF 709) -->
+    <p>
+        Such experiments have been amply confirmed, but so far as
+        I am aware, we do not know much more about the matter: we
+        do not know, for instance, how far the change is accompanied by
+        increase in number of the bast-fibres, through transformation of
+        other tissues; or how far it is due to increase in size of these
+        fibres; or whether it be not simply due to strengthening of the
+        original fibres by some molecular change. But I should be much
+        inclined to suspect that the latter had a good deal to do with the
+        phenomenon. We know nowadays that a railway axle, or any
+        other piece of steel, is weakened by a constant succession of
+        frequently interrupted strains; it is said to be <q>fatigued,</q> and
+        its strength is restored by a period of rest. The converse effect
+        of continued strain in a uniform direction may be illustrated by
+        a homely example. The confectioner takes a mass of boiled
+        sugar or treacle (in a particular molecular condition determined
+        by the temperature to which it has been exposed), and draws the
+        soft sticky mass out into a rope; and then, folding it up lengthways,
+        he repeats the process again and again. At first the rope is pulled
+        out of the ductile mass without difficulty; but as the work goes
+        on it gets harder to do, until all the man's force is used to stretch
+        the rope. Here we have the phenomenon of increasing strength,
+        following mechanically on a rearrangement of molecules, as the
+        original isotropic condition is transmuted more and more into
+        molecular asymmetry or anisotropy; and the rope apparently
+        <q>adapts itself</q> to the increased strain which it is called on to bear,
+        all after a fashion which at least suggests a parallel to the increasing
+        strength of the stretched and weighted fibre in the plant. For
+        increase of strength by rearrangement of the particles we have
+        already a rough illustration in our lock of wool or hank of tow.
+        The piece of tow will carry but little weight while its fibres are
+        tangled and awry: but as soon as we have carded it out, and
+        brought all its long fibres parallel and side by side, we may at once
+        make of it a strong and useful cord.
+    </p>
+
+    <p>
+        In some such ways as these, then, it would seem that we may
+        co-ordinate, or hope to co-ordinate, the phenomenon of growth
+        with certain of the beautiful structural phenomena which present
+        themselves to our eyes as <q>provisions,</q> or mechanical adaptations,
+        for the display of strength where strength is most required.
+        <!-- page 690 (PDF 710) -->
+        That is to say, the origin, or causation, of the phenomenon would
+        seem to lie, partly in the tendency of growth to be accelerated
+        under strain: and partly in the automatic effect of shearing
+        strain, by which it tends to displace parts which grow obliquely
+        to the direct lines of tension and of pressure, while leaving those
+        in place which happen to lie parallel or perpendicular to those
+        lines: an automatic effect which we can probably trace as working
+        on all scales of magnitude, and as accounting therefore for the
+        rearrangement of minute particles in the metal or the fibre, as
+        well as for the bringing into line of the fibres themselves within
+        the plant, or of the little trabeculae within the bone.
+    </p>
+
+    <!-- Extra vertical space in the original here (PDF 710). -->
+    <p>
+        But we may now attempt to pass from the study of the
+        individual bone to the much wider and not less beautiful problems
+        of mechanical construction which are presented to us by the
+        skeleton as a whole. Certain problems of this class are by no
+        means neglected by writers on anatomy, and many have been
+        handed down from Borelli, and even from older writers. For
+        instance, it is an old tradition of anatomical teaching to point
+        out in the human body examples of the three orders of levers<!-- Original: footnote * --><fn xml:id="ch16-fn-18">E.g. (1) the head, nodding backwards and forwards on a fulcrum, represented
+        by the atlas vertebra, lying between the weight and the power; (2) the foot, raising
+        on tip-toe the weight of the body against the fulcrum of the ground, where the
+        weight is between the fulcrum and the power, the latter being represented by the
+        <em>tendo Achillis</em>; (3) the arm, lifting a weight in the hand, with the power (i.e. the
+        biceps muscle) between the fulcrum and the weight. (The second case, by the way,
+        has been much disputed; cf. Haycraft in Schäfer's <pubtitle>Textbook of Physiology</pubtitle>, p. 251,
+        <!-- The mark after "251" may be a full stop (zoom); read as a comma. -->1900.)</fn>;
+        again, the principle that the limb-bones tend to be shortened in
+        order to support the weight of a very heavy animal is well understood
+        by comparative anatomists, in accordance with Euler's law,
+        that the weight which a column liable to flexure is capable of
+        supporting varies inversely as the square of its length; and again,
+        the statical equilibrium of the body, in relation for instance to
+        the erect posture of man, has long been a favourite theme of the
+        philosophical anatomist. But the general method, based upon
+        that of graphic statics, to which we have been introduced in our
+        study of a bone, has not, so far as I know, been applied to the
+        general fabric of the skeleton. Yet it is plain that each bone plays
+        <!-- page 691 (PDF 711) -->
+        a part in relation to the whole body, analogous to that which a
+        little trabecula, or a little group of trabeculae, plays within the
+        bone itself: that is to say, in the normal distribution of forces
+        in the body, the bones tend to follow the lines of stress, and
+        especially the pressure-lines. To demonstrate this in a comprehensive
+        way would doubtless be difficult; for we should be dealing
+        with a framework of very great complexity, and should have to
+        take account of a great variety of conditions<!-- Original: footnote * --><fn xml:id="ch16-fn-19">Our problem is analogous to Dr Thomas Young's problem of the best disposition
+        of the timbers in a wooden ship (<pubtitle>Phil. Trans.</pubtitle> 1814, p. 303). He was not long
+        of finding that the forces which may act upon the fabric are very numerous and
+        very variable, and that the best mode of resisting them, or best structural arrangement
+        for ultimate strength, becomes an immensely complicated problem.</fn>. This framework
+        is complicated as we see it in the skeleton, where (as we have said)
+        it is only, or chiefly, the <em>struts</em> of the whole fabric which are
+        represented; but to understand the mechanical structure in
+        detail, we should have to follow out the still more complex
+        arrangement of the <em>ties</em>, as represented by the muscles and
+        ligaments, and we should also require much detailed information
+        as to the weights of the various parts and as to the other forces
+        concerned. Without these latter data we can only treat the
+        question in a preliminary and imperfect way. But, to take once
+        again a small and simplified part of a big problem, let us think
+        of a quadruped (for instance, a horse) in a standing posture, and
+        see whether the methods and terminology of the engineer may not
+        help us, as they did in regard to the minute structure of the single
+        bone.
+    </p>
+
+    <p>
+        Standing four-square upon its forelegs and hindlegs, with the
+        weight of the body suspended between, the quadruped at once
+        suggests to us the analogy of a bridge, carried by its two piers.
+        And if it occurs to us, as naturalists, that we never look at a
+        standing quadruped without contemplating a bridge, so, conversely,
+        a similar idea has occurred to the engineer: for Professor
+        Fidler, in this <!-- "this" so printed (zoom), for "his". --><pubtitle>Treatise on Bridge-Construction</pubtitle>, deals with the chief
+        descriptive part of his subject under the heading of <q>The Comparative
+        Anatomy of Bridges.</q> The designation is most just, for
+        in studying the various types of bridges we are studying a series
+        of well-planned <em>skeletons</em><!-- Original: footnote † --><fn xml:id="ch16-fn-20">In like manner, Clerk Maxwell could not help employing the term <q>skeleton</q>
+        <!-- The footnote continues at the foot of page 692 (PDF 712). -->
+        in defining the mathematical conception of a <q>frame,</q> constituted by points and
+        their interconnecting lines: in studying the equilibrium of which, we consider its
+        different points as mutually acting on each other with forces whose directions are
+        those of the lines joining each pair of points. Hence (says Maxwell), <q>in order to
+        exhibit the mechanical action of the frame in the most elementary manner, we may
+        draw it as a <em>skeleton</em>, in which the different points are joined by straight lines,
+        and we may indicate by numbers attached to these lines the tensions or compressions
+        in the corresponding pieces of the frame</q> (<pubtitle>Trans. R. S. E.</pubtitle> xxvi, p. 1,
+        1870). It follows that the diagram so constructed represents a <q>diagram of
+        forces,</q> in this limited sense that it is geometrical as regards the position and
+        direction of the forces, but arithmetical as regards their magnitude. It is to just
+        such a diagram that the animal's skeleton tends to approximate.</fn>; and (at the cost of a little pedantry)
+        <!-- page 692 (PDF 712) -->
+        we might go even further, and study (after the fashion of the
+        anatomist) the <q>osteology</q> and <q>desmology</q> of the structure,
+        that is to say the bones which are represented by <q>struts,</q> and
+        the ligaments, etc., which are represented by <q>ties.</q> Furthermore
+        after the methods of the comparative anatomist, we may
+        classify the families, genera and species of bridges according to
+        their distinctive mechanical features, which correspond to certain
+        definite conditions and functions.
+    </p>
+
+    <p>
+        In more ways than one, the quadrupedal bridge is a remarkable
+        one; and perhaps its most remarkable peculiarity is that it is a
+        jointed and flexible bridge, remaining in equilibrium under
+        considerable and sometimes great modifications of its curvature,
+        such as we see, for instance, when a cat humps or flattens her
+        back. The fact that <em>flexibility</em> is an essential feature in the
+        quadrupedal bridge, while it is the last thing which an engineer
+        desires and the first which he seeks to provide against, will impose
+        certain important limiting conditions upon the design of the
+        skeletal fabric; but to this matter we shall afterwards return.
+        Let us begin by considering the quadruped at rest, when he stands
+        upright and motionless upon his feet, and when his legs exercise
+        no function save only to carry the weight of the whole body. So
+        far as that function is concerned, we might now perhaps compare
+        the horse's legs with the tall and slender piers of some railway
+        bridge; but it is obvious that these jointed legs are ill-adapted
+        to receive the <em>horizontal thrust</em> of any <em>arch</em> that may be placed
+        atop of them. Hence it follows that the curved backbone of the
+        horse, which appears to cross like an arch the span between his
+        shoulders and his flanks, cannot be regarded as an <em>arch</em>, in the
+        <!-- page 693 (PDF 713) -->
+        engineer's sense of the word. It resembles an arch in <em>form</em>, but
+        not in <em>function</em>, for it cannot act as an arch unless it be held back
+        at each end (as every arch is held back) by <em>abutments</em> capable of
+        resisting the horizontal thrust; and these necessary abutments
+        are not present in the structure. But in various ways the
+        engineer can modify his superstructure so as to supply the place
+        of these <em>external</em> reactions, which in the simple arch are obviously
+        indispensable. Thus, for example, we may begin by inserting a
+        straight steel tie, <m>AB</m> (<xref ref="ch16-figure-arch" text="custom">Fig. 339</xref>), uniting the ends of the curved rib
+        <m>AaB</m>; and this tie will supply the place of the external reactions,
+        converting the structure into a <q>tied arch,</q> such as we may see
+        in the roofs of many railway-stations. Or we may go on to fill
+        in the space between arch and tie by a <q>web-system,</q> converting
+        it into what the engineer describes as a <q>parabolic bowstring
+        girder</q> (<xref ref="ch16-figure-arch" text="custom">Fig. 339</xref> <m>b</m>). In either case, the structure becomes an
+        independent <q>detached girder,</q> supported at each end but not
+        otherwise fixed, and consisting essentially of an upper compression-member,
+        <m>AaB</m>, and a lower tension-member, <m>AB</m>. But again, in
+        the skeleton of the quadruped, <em>the necessary tie, <m>AB</m>, is not to be
+        found</em>; and it follows that these comparatively simple types of
+        bridge do not correspond to, nor do they help us to understand,
+        the type of bridge which nature has designed in the skeleton of
+        the quadruped. Nevertheless if we try to look, as an engineer
+        would look, at the actual design of the animal skeleton and the
+        actual distribution of its load, we find that the one is most admirably
+        adapted to the other, according to the strict principles of
+        engineering construction. The structure is not an arch, nor a
+        tied arch, nor a bowstring girder: but it is strictly and beautifully
+        <!-- page 694 (PDF 714) -->
+        comparable to the main girder of a double-armed cantilever
+        bridge.
+    </p>
+
+    <!-- Original: Fig. 339, set across the page in the middle of the paragraph above, PDF 713 -->
+    <figure xml:id="ch16-figure-arch">
+        <!-- The figure is printed with its label "Fig. 339." only; its two parts are
+             lettered a and b (italic) above them. -->
+        <caption/>
+        <image source="ch16-figure-9" width="85%">
+            <description>
+                <p>
+                    Two long, flat diagrams, one above the other, each spanning from a point A at
+                    the left to a point B at the right. Above, lettered a: a tied arch, a thin
+                    curved rib rising in a low arc from A to B, with a straight horizontal tie
+                    joining A and B beneath it. Below, lettered b: a parabolic bowstring girder,
+                    the same low curved upper member and straight lower member from A to B, with
+                    the space between them filled by a zigzag of diagonal bracing forming a row
+                    of triangles, which grow smaller towards the two ends.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Obviously, in our quadrupedal bridge, the superstructure does
+        not terminate (as it did in our former diagram) at the two points
+        of support, but it extends beyond them at each end, carrying the
+        head at one end and the tail at the other, upon a pair of projecting
+        arms or <q>cantilevers</q> (<xref ref="ch16-figure-two-pier-cantilever" text="custom">Fig. 346</xref>).
+    </p>
+
+    <p>
+        In a typical cantilever bridge, such as the Forth Bridge
+        (<xref ref="ch16-figure-forth" text="custom">Fig. 345</xref>), a certain simplification is introduced. For each pier
+        carries, in this case, its own double-armed cantilever, linked by
+        a short connecting girder to the next, but so jointed to it that no
+        weight is transmitted from one cantilever to another. The bridge
+        in short is <em>cut</em> into separate sections, practically independent of
+        one another: at the joints a certain amount of bending is not
+        precluded, but shearing strain is evaded: and each pier carries
+        only its own load. By this arrangement the engineer finds that
+        design and construction are alike simplified and facilitated. In
+        the case of the horse, it is obvious that the two piers of the bridge,
+        that is to say the fore-legs and the hind-legs, do not bear (as they
+        do in the Forth Bridge) separate and independent loads, but the
+        whole system forms a continuous structure. In this case, the
+        calculation of the loads will be a little more difficult and the
+        corresponding design of the structure a little more complicated.
+        We shall accordingly simplify our problem very considerably if,
+        to begin with, we look upon the quadrupedal skeleton as constituted
+        of two separate systems, that is to say of two balanced
+        cantilevers, one supported on the fore-legs and the other on the
+        hind; and we may deal afterwards with the fact that these two
+        cantilevers are not independent, but are bound up in one common
+        field of force and plan of construction.
+    </p>
+
+    <p>
+        In the horse it is plain that the two cantilever systems into
+        which we may thus analyse the quadrupedal bridge are unequal
+        in magnitude and importance. The fore-part of the animal is
+        much bulkier than its hind quarters, and the fact that the fore-legs
+        carry, as they so evidently do, a greater weight than the hind-legs
+        has long been known and is easily proved; we have only to walk
+        a horse onto a weigh-bridge, weigh first his fore-legs and then his
+        hind-legs, to discover that what we may call his front half weighs
+        <!-- page 695 (PDF 715) -->
+        a good deal more than what is carried on his hind feet, say about
+        three-fifths of the whole weight of the animal.
+    </p>
+
+    <p>
+        The great (or anterior) cantilever then, in the horse, is constituted
+        by the heavy head and still heavier neck on one side of
+        the pier which is represented by the fore-legs, and by the dorsal
+        vertebrae carrying a large part of the weight of the trunk upon
+        the other side; and this weight is so balanced over the fore-legs
+        that the cantilever, while <q>anchored</q> to the other parts of the
+        structure, transmits but little of its weight to the hind-legs, and
+        the amount so transmitted will vary with the position of the
+        head and with the position of any artificial load<!-- Original: footnote * --><fn xml:id="ch16-fn-21">When the jockey crouches over the neck of his race-horse, and when Tod
+        Sloan introduced the <q>American seat,</q> the object in both cases is to relieve the
+        hind-legs of weight, and so leave them free for the work of propulsion. Nevertheless,
+        we must not exaggerate the share taken by the hind-limbs in this latter
+        duty; cf. Stillman, <pubtitle>The Horse in Motion</pubtitle>, p. 69, 1882.</fn>. Under certain
+        conditions, as when the head is thrust well forward, it is evident
+        that the hind-legs will be actually relieved of a portion of the
+        comparatively small load which is their normal share.
+    </p>
+
+    <p>
+        Our problem now is to discover, in a rough and approximate
+        way, some of the structural details which the balanced load upon
+        the double cantilever will impress upon the fabric.
+    </p>
+
+    <!-- Extra vertical space in the original here (PDF 715). -->
+    <p>
+        Working by the methods of graphic statics, the engineer's
+        task is, in theory, one of great simplicity. He begins by drawing
+        in outline the structure which he desires to erect: he calculates
+        the stresses and bending-moments necessitated by the dimensions
+        and load on the structure: he draws a new diagram representing
+        these forces, and he designs and builds his fabric on the lines of this
+        statical diagram. He does, in short, precisely what we have seen
+        <em>nature</em> doing in the case of the bone. For if we had begun, as
+        it were, by blocking out the femur roughly, and considering its
+        position and dimensions, its means of support and the load which
+        it has to bear, we could have proceeded at once to draw the system
+        of stress-lines which must occupy the field of force: and to
+        precisely these stress-lines has nature kept in the building of the
+        bone, down to the minute arrangement of its trabeculae.
+    </p>
+
+    <p>
+        The essential function of a bridge is to stretch across a certain
+        span, and carry a certain definite load; and this being so, the
+        <!-- page 696 (PDF 716) -->
+        chief problem in the designing of a bridge is to provide due
+        resistance to the <q>bending-moments</q> which result from the load.
+        These bending-moments will vary from point to point along the
+        girder, and taking the simplest case of a uniform load supported
+        at both ends, they will be represented by points on a parabola.
+        If the girder be of uniform depth, that is to say if its two flanges,
+        respectively under tension and compression, be parallel to one
+        another, then the stress upon these flanges will vary as the bending-moments,
+        and will accordingly be very severe in the middle and
+        will dwindle towards the ends. But if we make the <em>depth</em> of the
+        girder everywhere proportional to the bending-moments, that is
+        to say if we copy in the girder the outlines of the bending-moment
+        diagram, then our design will automatically meet the circumstances
+        of the case, for the horizontal stress in each flange will
+        now be uniform throughout the length of the girder. In short, in
+        <!-- page 697 (PDF 717) -->
+        Professor Fidler's words, <q>Every diagram of moments represents
+        the outline of a framed structure which will carry the given load
+        with a uniform horizontal stress in the principal members.</q><!-- Original: footnote *, its mark printed at the end of the caption of Fig. 340 (PDF 716); moved here --><fn xml:id="ch16-fn-22">This and the following diagrams are borrowed and adapted from Professor
+        Fidler's <pubtitle>Bridge Construction</pubtitle>.</fn>
+    </p>
+
+    <!-- Original: Fig. 340, set across the page in the middle of the paragraph above, PDF 716 -->
+    <figure xml:id="ch16-figure-span">
+        <!-- The caption ends "bending-moments*." in the original: its footnote mark * stands
+             in the caption. PreTeXt allows no footnote in a caption, so the footnote hangs
+             at the end of the paragraph this figure interrupts. -->
+        <caption>A, Span of proposed bridge. B, Stress diagram, or diagram
+        of bending-moments.</caption>
+        <image source="ch16-figure-10" width="50%">
+            <description>
+                <p>
+                    Two diagrams, one above the other. Above, labelled A: a straight girder,
+                    drawn as a long flat rectangle, lies across the tops of two tall upright
+                    piers standing on a horizontal ground line. Below, labelled B: a low
+                    parabolic arc standing on a straight base line of the same length as the
+                    span, highest in the middle and falling to the base at both ends, the
+                    diagram of the bending-moments of a uniformly loaded girder.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Fig. 341, set across the page in the middle of the paragraph above, PDF 716 -->
+    <figure xml:id="ch16-figure-parabolic-girder">
+        <caption>The bridge constructed, as a parabolic girder.</caption>
+        <image source="ch16-figure-11" width="50%">
+            <description>
+                <p>
+                    The same two tall piers on a horizontal ground line, now carrying a girder
+                    whose upper member is a parabolic arc and whose lower member is straight;
+                    the space between them is braced by a zigzag of diagonals and short uprights
+                    forming triangles, deepest in the middle and shallowest at the ends.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        In the following diagrams (<xref ref="ch16-figure-bracket-reciprocal" text="custom">Fig. 342</xref>, <m>a</m>, <m>b</m>) (which are taken
+        from the original ones of Culmann), we see at once that the
+        loaded beam or bracket (<m>a</m>) has
+        a <q>danger-point</q> close to its
+        fixed base, that is to say at the
+        point remotest from its load.
+        But in the parabolic bracket
+        (<m>b</m>) there is no danger-point at
+        all, for the dimensions <!-- A small speck, like a colon, follows "dimensions" (zoom). -->of the
+        structure are made to increase <em>pari passu</em> with the bending-moments:
+        stress and resistance vary together. Again in <xref ref="ch16-figure-span" text="custom">Fig. 340</xref>,
+        we have a simple span (A), with its stress diagram (B); and in
+        <xref ref="ch16-figure-parabolic-girder" text="custom">Fig. 341</xref> we have the corresponding parabolic girder, whose
+        stresses are now uniform throughout. In fact we see that, by a
+        process of conversion, the stress diagram in each case becomes
+        the structural diagram in the other<!-- Original: footnote * --><fn xml:id="ch16-fn-23">The method of constructing <em>reciprocal diagrams</em>, in which one should represent
+        the outlines of a frame, and the other the system of forces necessary to keep it
+        in equilibrium, was first indicated in Culmann's <pubtitle>Graphische Statik</pubtitle>; it was greatly
+        developed soon afterwards by Macquorn Rankine (<pubtitle>Phil. Mag.</pubtitle> Feb. 1864, and
+        <pubtitle>Applied Mechanics</pubtitle>, passim), to whom is mainly due the general application of the
+        principle to engineering practice.</fn>. Now all this is but the
+        modern rendering of one of Galileo's most famous propositions.
+        In the Dialogue which we have already quoted more than once<!-- Original: footnote † --><fn xml:id="ch16-fn-24"><pubtitle>Dialogues concerning Two New Sciences</pubtitle> (1638): Crew and Salvio's translation,
+        p. 140 <em>seq.</em></fn>,
+        Sagredo says <q>It would be a fine thing if one could discover the
+        proper shape to give a solid in order to make it equally resistant
+        at every point, in which case a load placed at the middle would
+        not produce fracture more easily than if placed at any other
+        point.</q> And Galileo (in the person of Salviati) first puts the
+        problem into its more general form; and then shews us how, by
+        giving a parabolic outline to our beam, we have its simple and
+        comprehensive solution.
+    </p>
+
+    <!-- Original: Fig. 342, set at the right of the paragraph above, PDF 717 -->
+    <figure xml:id="ch16-figure-bracket-reciprocal">
+        <!-- The figure is printed with its label "Fig. 342." only; its two parts are
+             lettered a and b (italic) below them. -->
+        <caption/>
+        <image source="ch16-figure-12" width="45%">
+            <description>
+                <p>
+                    Two brackets side by side, each projecting to the right from a vertical
+                    support on its left. Left, lettered a: a rectangular beam of uniform depth,
+                    with a load W hanging from its free right end, shown by a dotted line with an
+                    arrow pointing down. Right, lettered b: a parabolic bracket, flat on top,
+                    whose lower edge curves up from deep at the support to a point at the free
+                    end, from which the load W hangs in the same way.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        In the case of our cantilever bridge, we shew the primitive girder
+        <!-- page 698 (PDF 718) -->
+        in <xref ref="ch16-figure-cantilever" text="custom">Fig. 343</xref>, A, with its bending-moment diagram (B); and it is
+        evident that, if we turn this diagram upside down, it will still be
+        illustrative, just as before, of the bending-moments from point
+        to point: for as yet it is merely a diagram, or graph, of relative
+        magnitudes.
+    </p>
+
+    <p>
+        To either of these two stress diagrams, direct or inverted, we
+        may fit the design of the construction, as in <xref ref="ch16-figure-cantilever" text="custom">Figs. 343</xref>, C and <xref ref="ch16-figure-cantilever-inverted" text="custom">344</xref>.
+    </p>
+
+    <!-- Original: Fig. 343, PDF 718 -->
+    <figure xml:id="ch16-figure-cantilever">
+        <!-- The figure is printed with its label "Fig. 343." only; its three parts are
+             lettered A, B, C at the left. -->
+        <caption/>
+        <image source="ch16-figure-13" width="85%">
+            <description>
+                <p>
+                    Three diagrams, one above another, of a cantilever bridge on two piers.
+                    A: two straight girders, drawn as long flat rectangles meeting end to end in
+                    the middle, lie on two tall piers set in from the ends, with short supports
+                    at the two outer ends, all standing on a ground line. B: its bending-moment
+                    diagram, drawn below a straight base line: over each pier it dips to a deep,
+                    flat-bottomed point, and between and beyond the piers it rises in curves to
+                    the base line, touching it midway between the piers and at the ends. C: the
+                    construction fitted to that diagram: a straight upper member along the top,
+                    and below it a lower member curving down to each pier and up again, the
+                    space between braced by diagonals and uprights, the bracing deepest over the
+                    two piers.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Fig. 344, PDF 718 -->
+    <figure xml:id="ch16-figure-cantilever-inverted">
+        <!-- The figure is printed with its label "Fig. 344" only (no full stop). -->
+        <caption/>
+        <image source="ch16-figure-14" width="90%">
+            <description>
+                <p>
+                    The same cantilever bridge built to the inverted diagram: a straight lower
+                    deck runs the length of the bridge on two tall piers and on short supports
+                    at the ends, standing on a ground line, and above each pier the upper member
+                    rises in a curved, peaked truss, braced with diagonals, highest over the
+                    pier and sloping down to the deck on either side.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Now in different animals the amount and distribution of the
+        load differs so greatly that we can expect no single diagram,
+        drawn from the comparative anatomy of bridges, to apply equally
+        well to all the cases met with in the comparative anatomy of
+        quadrupeds; but nevertheless we have already gained an insight
+        into the general principles of <q>structural design</q> in the quadrupedal
+        bridge.
+    </p>
+
+    <p>
+        In our last diagram the upper member of the cantilever is under
+        <!-- page 699 (PDF 719) -->
+        tension; it is represented in the quadruped by the <em>ligamentum
+        nuchae</em> on the one side of the cantilever, and by the supraspinous
+        ligaments of the dorsal vertebrae on the other. The compression
+        member is similarly represented, on both sides of the cantilever,
+        by the vertebral column, or rather by the <em>bodies</em> of the vertebrae;
+        while the web, or <q>filling,</q> of the girders, that is to say the upright
+        or sloping members which extend from one flange to the other, is
+        represented on the one hand by the spines of the vertebrae, and
+        on the other hand, by the oblique interspinous ligaments and
+        muscles. The high spines over the quadruped's withers are no
+        other than the high struts which rise over the supporting piers
+        in the parabolic girder, and correspond to the position of the
+        maximal bending-moments. The fact that these tall vertebrae
+        of the withers usually slope backwards, sometimes steeply, in
+        a quadruped, is easily and obviously explained<!-- Original: footnote * --><fn xml:id="ch16-fn-25">The form and direction of the vertebral spines have been frequently and
+        elaborately described; cf. (e.g.) Gottlieb, H., Die Anticlinie der Wirbelsäule der
+        Säugethiere, <pubtitle>Morphol. Jahrb.</pubtitle> lxix, pp. 179<ndash/>220, 1915, and many works quoted
+        therein. According to Morita, Ueber die Ursachen der Richtung und Gestalt der
+        thoracalen Dornfortsätze der Säugethierwirbelsäule (<em>ibi cit.</em> p. 201), various changes
+        take place in the direction or inclination of these processes in rabbits, after section
+        of the interspinous ligaments and muscles. These changes seem to be very much
+        what we should expect, on simple mechanical grounds. See also Fischer, O.,
+        <pubtitle>Theoretische Grundlagen für eine Mechanik der lebenden Körper</pubtitle>, Leipzig, pp. x,
+        372, 1906.</fn>. For each
+        vertebra tends to act as a <q>hinged lever,</q> and its spine, acted
+        on by the tensions transmitted by the ligaments on either side,
+        takes up its position as the diagonal of the parallelogram of
+        forces to which it is exposed.
+    </p>
+
+    <p>
+        It happens that in these comparatively simple types of
+        cantilever bridge the whole of the parabolic curvature is transferred
+        to one or other of the principal members, either the
+        tension-member or the compression-member as the case may be.
+        But it is of course equally permissible to have both members
+        curved, in opposite directions. This, though not exactly the case
+        in the Forth Bridge, is approximately so; for here the main
+        compression-member is curved or arched, and the main tension-member
+        slopes downwards on either side from its maximal height
+        above the piers. In short, the Forth Bridge is a nearer approach
+        than either of the other cantilever bridges which we have
+        <!-- page 700 (PDF 720) -->
+        illustrated to the plan of the quadrupedal skeleton; for the main
+        compression-member almost exactly recalls the form of the vertebral
+        column, while the main tension-member, though not so
+        closely similar to the supraspinous and nuchal ligaments, corresponds
+        to the plan of these in a somewhat simplified form.
+    </p>
+
+    <!-- Original: Fig. 345, PDF 720 -->
+    <figure xml:id="ch16-figure-forth">
+        <caption>A two-armed cantilever of the Forth Bridge. Thick lines, compression-members
+        (bones); thin lines, tension-members (ligaments).</caption>
+        <image source="ch16-figure-15" width="80%">
+            <description>
+                <p>
+                    One double-armed cantilever of the Forth Bridge, standing on a single pier
+                    of four upright posts on a ground line. A tall rectangular tower rises over
+                    the pier. From its foot, thick curved lines (the compression-members) sweep
+                    out and up to left and right, rising towards the ends of the two arms; thin
+                    straight lines (the tension-members) slope down from the top of the tower to
+                    the ends of the arms. The space between them is braced by crossing diagonals,
+                    deepest at the tower and narrowing towards the tips.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        We may now pass without difficulty from the two-armed
+        cantilever supported on a single pier, as it is in each separate
+        section of the Forth Bridge, or as we have imagined it to be in
+        the forequarters of a horse, to the condition which actually exists
+        in that quadruped, where a two-armed cantilever has its load
+        distributed over two separate piers. This is not precisely what
+        an engineer calls a <q>continuous</q> girder, for that term is applied
+        to a girder which, as a continuous structure, crosses two or more
+        spans, while here there is only one. But nevertheless, this girder
+        is <em>effectively</em> continuous from the head to the tip of the tail; and
+        at each point of support (<m>A</m> and <m>B</m>) it is subjected to the negative
+        bending-moment due to the overhanging load on each of the
+        projecting cantilever arms <m>AH</m> and <m>BT</m>. The diagram of bending-moments
+        will (according to the ordinary conventions) lie below
+        <!-- page 701 (PDF 721) -->
+        the base line (because the moments are negative), and must take
+        some such form as that shown in the diagram: for the girder
+        must suffer its greatest bending stress not at the centre, but at
+        the two points of support <m>A</m> and <m>B</m>, where the moments are
+        measured by the vertical ordinates. It is plain that this figure
+        only differs from a representation of <em>two</em> independent two-armed
+        cantilevers in the fact that there is no point midway in the span
+        where the bending-moment vanishes, but only a region between
+        the two piers in which its magnitude tends to diminish.
+    </p>
+
+    <!-- Original: Fig. 346, set across the page in the middle of the paragraph above, PDF 720 -->
+    <figure xml:id="ch16-figure-two-pier-cantilever">
+        <!-- The figure is printed with its label "Fig. 346." only. -->
+        <caption/>
+        <image source="ch16-figure-16" width="65%">
+            <description>
+                <p>
+                    Above: a long straight girder, drawn as a flat rectangle, carried on two
+                    piers, each of two upright lines, set some way in from its ends, so that it
+                    overhangs both piers. Below: its bending-moment diagram, drawn under a
+                    straight base line of the same length; the curve falls from the left end to
+                    a deep point under the first pier, rises somewhat between the piers without
+                    reaching the base line, falls to a second deep point under the second pier,
+                    and rises again to the right end. Vertical lines join the base line to the
+                    two deep points. Under the diagram are the letters H, A, B and T: H at the
+                    left end, A and B under the piers, T at the right end.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The diagram effects a graphic summation of the positive and
+        negative moments, but its form may assume various modifications
+        according to the method of graphic summation which we may
+        choose to adopt; and it is obvious also that the form of the
+        diagram may assume many modifications of detail according to
+        the actual distribution of the load. In all cases the essential
+        points to be observed are these: firstly that the girder which is
+        to resist the bending-moments induced by the load must possess
+        its two principal members<mdash/>an upper tension-member or tie,
+        represented by ligament, and a lower compression-member
+        represented by bone: these members being united by a web
+        represented by the vertebral spines with their interspinous ligaments,
+        and being placed one above the other in the order named
+        because the moments are negative; secondly we observe that the
+        depth of the web, or distance apart of the principal members,<mdash/>that
+        is to say the height of the vertebral spines,<mdash/>must be proportional
+        to the bending-moment at each point along the length
+        of the girder.
+    </p>
+
+    <!-- Original: Fig. 347, set across the page in the middle of the paragraph above, PDF 721 -->
+    <figure xml:id="ch16-figure-horse">
+        <caption>Stress-diagram of horse's backbone.</caption>
+        <image source="ch16-figure-17" width="60%">
+            <description>
+                <p>
+                    A long, narrow bending-moment diagram. A straight upper line rises gently
+                    from the left end, marked Tail, to a point over A, and runs on level to the
+                    right end, marked Head. Below it the lower curve dips to a shallow point B,
+                    rises a little, and dips again to a much deeper point A, from which it curves
+                    up to the head end. Vertical lines join the upper line to B and to A; the one
+                    at A is about three times as long as the one at B.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        In the case of an animal carrying two-thirds of his weight
+        upon his fore-legs and only one-third upon his hind-legs, the
+        bending-moment diagram will be unsymmetrical, after the fashion
+        of <xref ref="ch16-figure-horse" text="custom">Fig. 347</xref>, the vertical ordinate at <m>A</m> being thrice the height of
+        that at <m>B</m>.
+    </p>
+
+    <!-- page 702 (PDF 722) -->
+    <p>
+        On the other hand the Dinosaur, with his light head and
+        enormous tail would give us a moment-diagram with the opposite
+        kind of asymmetry, the greatest bending stress being now found
+        over the haunches, at <m>B</m> (<xref ref="ch16-figure-dinosaur" text="custom">Fig. 348</xref>). A glance at the skeleton of
+        <em>Diplodocus Carnegii</em> will shew us the high vertebral spines over
+        the loins, in precise correspondence with the requirements of this
+        diagram: just as in the horse, under the opposite conditions of
+        load, the highest vertebral spines are those of the withers, that
+        is to say those of the posterior cervical and anterior dorsal
+        vertebrae.
+    </p>
+
+    <p>
+        We have now not only dealt with the general resemblance,
+        both in structure and in function, of the quadrupedal backbone
+        with its associated ligaments to a double-armed cantilever girder,
+        but we have begun to see how the characters of the vertebral
+        system must differ in different quadrupeds, according to the
+        conditions imposed by the varying distribution of the load: and
+        in particular how the height of the vertebral spines which constitute
+        the web will be in a definite relation, as regards magnitude
+        and position, to the bending-moments induced thereby. We
+        should require much detailed information as to the actual weights
+        of the several parts of the body before we could follow out
+        quantitatively the mechanical efficiency of each type of skeleton;
+        but in an approximate way what we have already learnt will
+        enable us to trace many interesting correspondences between
+        structure and function in this particular part of comparative
+        anatomy. We must, however, be careful to note that the great
+        cantilever system is not of necessity constituted by the vertical
+        <!-- "vertical" so printed (zoom), where "vertebral" is meant. -->column and its ligaments alone, but that the pelvis, firmly united
+        as it is to the sacral vertebrae, and stretching backwards far
+        beyond the acetabulum, becomes an intrinsic part of the system;
+        and helping (as it does) to carry the load of the abdominal viscera,
+        <!-- page 703 (PDF 723) -->
+        constitutes a great portion of the posterior cantilever arm, or
+        even its chief portion in cases where the size and weight of the
+        tail are insignificant, as is the case in the majority of terrestrial
+        mammals.
+    </p>
+
+    <!-- Original: Fig. 348, set across the page in the middle of the paragraph above, PDF 722 -->
+    <figure xml:id="ch16-figure-dinosaur">
+        <caption>Stress-diagram of backbone of Dinosaur.</caption>
+        <image source="ch16-figure-18" width="75%">
+            <description>
+                <p>
+                    A long, narrow bending-moment diagram, the reverse of the horse's. A straight
+                    upper line runs from the left end, marked Tail, rising to a point over B and
+                    then falling gently to the right end, marked Head. Below it the lower curve
+                    sweeps down from the tail end to a deep point B, rises a little, dips again to
+                    a shallower point A, and rises to the head end. Vertical lines join the upper
+                    line to B and to A; the one at B is the longer.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        We may also note here, that just as a bridge is often a
+        <q>combined</q> or composite structure, exhibiting a combination of
+        principles in its construction, so in the quadruped we have, as
+        it were, another girder supported by the same piers to carry the
+        viscera; and consisting of an inverted parabolic girder, whose
+        compression-member is again constituted by the backbone, its
+        tension-member by the line of the sternum and the abdominal
+        muscles, while the ribs and intercostal muscles play the part of
+        the web or filling.
+    </p>
+
+    <p>
+        A very few instances must suffice to illustrate the chief
+        variations in the load, and therefore in the bending-moment
+        diagram, and therefore also in the plan of construction, of various
+        quadrupeds. But let us begin by setting forth, in a few cases,
+        the actual weights which are borne by the fore-limbs and the
+        hind-limbs, in our quadrupedal bridge<!-- Original: footnote * --><fn xml:id="ch16-fn-26">I owe the first four of these determinations to the kindness of Dr Chalmers
+        Mitchell, who had them made for me at the Zoological Society's Gardens; while
+        the great Clydesdale carthorse was weighed for me by a friend in Dundee.</fn>.
+    </p>
+
+    <!-- Table, PDF 723. Decimals with raised points as printed. "Horse (large Clydesdale)"
+         is printed over two lines, "Clydes-" / "dale)". Some rows do not add up (camel:
+         9·25 + 4·5 = 13·75, not 14·25; llama: 1·75 + ·875 = 2·625, not 2·75; elephant:
+         20·5 + 14·75 = 35·25 cwts., not 1 ton 15·75 cwts.); kept as printed. -->
+    <tabular halign="center">
+        <col halign="left"/>
+        <col/>
+        <col/>
+        <col/>
+        <col/>
+        <col/>
+        <col/>
+        <row>
+            <cell/>
+            <cell colspan="2"><line>Gross weight.</line><line>ton<nbsp/><nbsp/>cwts.</line></cell>
+            <cell><line>On</line><line>Fore-feet.</line><line>cwts.</line></cell>
+            <cell><line>On</line><line>Hind-feet</line><line>cwts.</line></cell>
+            <cell><line>% on</line><line>Fore-</line><line>feet.</line></cell>
+            <cell><line>% on</line><line>Hind-</line><line>feet.</line></cell>
+        </row>
+        <row>
+            <cell>Camel (Bactrian)</cell>
+            <cell><ndash/></cell>
+            <cell>14·25</cell>
+            <cell>9·25</cell>
+            <cell>4·5</cell>
+            <cell>67·3</cell>
+            <cell>32·7</cell>
+        </row>
+        <row>
+            <cell>Llama</cell>
+            <cell><ndash/></cell>
+            <cell>2·75</cell>
+            <cell>1·75</cell>
+            <cell>·875</cell>
+            <cell>66·7</cell>
+            <cell>33·3</cell>
+        </row>
+        <row>
+            <cell>Elephant (Indian)</cell>
+            <cell>1</cell>
+            <cell>15·75</cell>
+            <cell>20·5</cell>
+            <cell>14·75</cell>
+            <cell>58·2</cell>
+            <cell>41·8</cell>
+        </row>
+        <row>
+            <cell>Horse</cell>
+            <cell><ndash/></cell>
+            <cell>8·25</cell>
+            <cell>4·75</cell>
+            <cell>3·5</cell>
+            <cell>57·6</cell>
+            <cell>42·4</cell>
+        </row>
+        <row>
+            <cell>Horse (large Clydesdale)</cell>
+            <cell><ndash/></cell>
+            <cell>15·5</cell>
+            <cell>8·5</cell>
+            <cell>7·0</cell>
+            <cell>54·8</cell>
+            <cell>45·2</cell>
+        </row>
+    </tabular>
+
+    <p>
+        It will be observed that in all these animals the load upon the
+        fore-feet preponderates considerably over that upon the hind, the
+        preponderance being rather greater in the elephant than in the
+        horse, and markedly greater in the camel and the llama than in
+        the other two. But while these weights are helpful and suggestive,
+        it is obvious that they do not go nearly far enough to
+        give us a full insight into the constructional diagram to which
+        the animals are conformed. For such a purpose we should
+        <!-- page 704 (PDF 724) -->
+        require to weigh the total load, not in two portions, but in many:
+        and we should also have to take close account of the general form
+        of the animal, of the relation between that form and the distribution
+        of the load, and of the actual directions of each bone and
+        ligament by which the forces of compression and tension were
+        transmitted. All this lies beyond us for the present; but nevertheless
+        we may consider, very briefly, the principal cases involved
+        in our enquiry, of which the above animals form only a partial
+        and preliminary illustration.
+    </p>
+
+    <p>
+        (1) Wherever we have a heavily loaded anterior cantilever
+        arm, that is to say whenever the head and neck represent a
+        considerable fraction of the whole weight of the body, we tend
+        to have large bending-moments over the fore-legs, and correspondingly
+        high spines over the vertebrae of the withers. This
+        is the case in the great majority of four-footed, terrestrial animals,
+        the chief exceptions being found in animals with comparatively
+        small heads but large and heavy tails, such as the anteaters or
+        the Dinosaurian reptiles, and also (very naturally) in animals
+        such as the crocodile, where the <q>bridge</q> can scarcely be said
+        to be developed, for the long heavy body sags down to rest upon
+        the ground. The case is sufficiently exemplified by the horse,
+        and still more notably by the stag, the ox, or the pig. It is
+        illustrated in the accompanying diagram of the conditions in the
+        great extinct Titanotherium.
+    </p>
+
+    <!-- Original: Fig. 349, set across the page in the middle of the paragraph above, PDF 724 -->
+    <figure xml:id="ch16-figure-titanotherium">
+        <caption>Stress-diagram of Titanotherium.</caption>
+        <image source="ch16-figure-19" width="75%">
+            <description>
+                <p>
+                    A bending-moment diagram hanging below a straight horizontal base line that
+                    runs from Tail at the left to Head at the right. The curve below it falls
+                    gently from the tail end to a small notch at B, then descends ever more
+                    steeply to a deep point A well to the right of the middle, and rises steeply
+                    again to the head end. A row of vertical lines (ordinates) joins the base
+                    line to the curve, the longest at A.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        (2) In the elephant and the camel we have similar conditions,
+        but slightly modified. In both cases, and especially in the latter,
+        the weight on the fore-quarters is relatively large; and in both
+        cases the bending-moments are all the larger, by reason of the
+        length and forward extension of the camel's neck, and the forward
+        <!-- page 705 (PDF 725) -->
+        position of the heavy tusks of the elephant. In both cases the
+        dorsal spines are large, but they do not strike us as exceptionally
+        so; but in both cases, and especially in the elephant, they slope
+        backwards in a marked degree. Each spine, as already explained,
+        must in all cases assume the position of the diagonal in the
+        parallelogram of forces defined by the tensions acting on it at
+        its extremity; for it constitutes a <q>hinged lever,</q> by which the
+        bending-moments on either side are automatically balanced; and
+        it is plain that the more the spine slopes backwards the more it
+        indicates a relatively large strain thrown upon the great ligament
+        of the neck, and a relief of strain upon the more directly acting,
+        but weaker, ligaments of the back and loins. In both cases, the
+        bending-moments would seem to be more evenly distributed over
+        the region of the back than, for instance, in the stag, with its
+        light hind-quarters and heavy load of antlers: and in both cases
+        the high <q>girder</q> is considerably prolonged, by an extension of
+        the tall spines backwards in the direction of the loins. When
+        we come to such a case as the mammoth, with its immensely
+        heavy and immensely elongated tusks, we perceive at once that
+        the bending-moments over the fore-legs are now very severe:
+        and we see also that the dorsal spines in this region are much
+        more conspicuously elevated than in the ordinary elephant.
+    </p>
+
+    <p>
+        (3) In the case of the giraffe we have, without doubt, a very
+        heavy load upon the fore-legs, though no weighings are at hand
+        to define the ratio; but as far as possible this disproportionate
+        load would seem to be relieved, by help of a downward as well
+        as backward thrust, through the sloping back, to the unusually
+        low hind-quarters. The dorsal spines of the vertebrae are very
+        high and strong, and the whole girder-system very perfectly
+        formed. The elevated, rather than protruding position of the
+        head lessens the anterior bending-moment as far as possible; but
+        it leads to a strong compressional stress transmitted almost
+        directly downwards through the neck: in correlation with which
+        we observe that the bodies of the cervical vertebrae are exceptionally
+        large and strong and steadily increase in size and strength
+        from the head downwards.
+    </p>
+
+    <p>
+        (4) In the kangaroo, the fore-limbs are entirely relieved of
+        their load, and accordingly the tall spines over the withers, which
+        <!-- page 706 (PDF 726) -->
+        were so conspicuous in all heavy-headed <em>quadrupeds</em>, have now
+        completely vanished. The creature has become bipedal, and body
+        and tail form the extremities of <em>a single</em> balanced cantilever,
+        whose maximal bending-moments are marked by strong, high
+        lumbar and sacral vertebrae, and by iliac bones of peculiar form
+        and exceptional strength.
+    </p>
+
+    <p>
+        Precisely the same condition is illustrated in the Iguanodon,
+        and better still by reason of the great bulk of the creature, and of
+        the heavy load which falls to be supported by the great cantilever
+        and by the hind-legs which form its piers. The long and heavy
+        body and neck require a balance-weight (as in the kangaroo) in
+        the form of a long heavy tail. And the double-armed cantilever,
+        so constituted, shews a beautiful parabolic curvature in the graded
+        heights of the whole series of vertebral spines, which rise to a
+        maximum over the haunches and die away slowly towards the
+        neck and the tip of the tail.
+    </p>
+
+    <p>
+        (5) In the case of some of the great American fossil reptiles,
+        such as Diplodocus, it has always been a more or less disputed
+        question whether or not they assumed, like Iguanodon, an erect,
+        bipedal attitude. In all of these we see an elongated pelvis, and,
+        in still more marked degree, we see elevated spinous processes of
+        the vertebrae over the hind-limbs; in all of them we have a long
+        heavy tail, and in most of them we have a marked reduction in
+        size and weight both of the fore-limb and of the head itself. The
+        great size of these animals is not of itself a proof against the erect
+        attitude; because it might well have been accompanied by an
+        aquatic or partially submerged habitat, and the crushing stress of
+        the creature's huge bulk proportionately relieved. But we must
+        consider each such case in the whole light of its own evidence;
+        and it is easy to see that, just as the quadrupedal mammal may
+        carry the greater part but not all of its weight upon its fore-limbs,
+        so a heavy-tailed reptile may carry the greater part upon its hind-limbs,
+        without this process going so far as to relieve its fore-limbs
+        of all weight whatsoever. This would seem to be the case in such
+        a form as Diplodocus, and also in Stegosaurus, whose restoration
+        by Marsh is doubtless substantially correct<!-- Original: footnote * --><fn xml:id="ch16-fn-27">This pose of Diplodocus, and of other Sauropodous reptiles, has been much
+        discussed. Cf. (<em>int. al.</em>) Abel, O., <pubtitle>Abh. k. k. zool. bot. Ges. Wien</pubtitle>, v. 1909<ndash/>10 (60 pp.);
+        <!-- The footnote continues at the foot of page 707 (PDF 727). -->
+        Tornier, <pubtitle>SB. Ges. Naturf. Fr. Berlin</pubtitle>, pp. 193<ndash/>209, 1909; Hay, O. P., <pubtitle>Amer. Nat.</pubtitle>
+        Oct. 1908; <pubtitle>Tr. Wash. Acad. Sci.</pubtitle> xlii, pp. 1<ndash/>25, 1910; Holland, <pubtitle>Amer. Nat.</pubtitle> May,
+        1910, pp. 259<ndash/>283; Matthew, <em>ibid.</em> pp. 547<ndash/>560; Gilmore, C. W. (<pubtitle>Restoration of
+        Stegosaurus</pubtitle>), <pubtitle>Pr. U.S. Nat. Museum</pubtitle>, 1915.</fn>. The fore-limbs,
+        <!-- page 707 (PDF 727) -->
+        though comparatively small, are obviously fashioned for support,
+        but the weight which they have to carry is far less than that
+        which the hind-limbs bear. The head is small and the neck
+        short, while on the other hand the hind-quarters and the tail are
+        big and massive. The backbone bends into a great, double-armed
+        cantilever, culminating over the pelvis and the hind-limbs, and
+        here furnished with its highest and strongest spines to separate
+        the tension-member from the compression-member of the girder.
+        The fore-legs form a secondary supporting pier to this great
+        cantilever, the greater part of whose weight is poised upon the
+        hind-limbs alone.
+    </p>
+
+    <!-- Original: Fig. 350, PDF 727 -->
+    <figure xml:id="ch16-figure-stegosaurus">
+        <caption>Diagram of Stegosaurus.</caption>
+        <image source="ch16-figure-20" width="80%">
+            <description>
+                <p>
+                    The skeleton of Stegosaurus seen from the side, head to the left. The
+                    backbone rises from the small, low head in a great arch, highest over the
+                    hips, and falls in a long sweep to the tip of the tail at the right. Tall
+                    spines stand up all along the top of the arch, highest over the pelvis, and
+                    chevron-bones hang beneath the tail. The short fore-legs stand under the
+                    front of the arch and the much longer hind-legs under its crest. A shaded band
+                    within the arch marks the line of the vertebral bodies.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        (6) In a bird, such as an ostrich or a common fowl, the
+        bipedal habit necessitates the balancing of the load upon a single
+        double-armed cantilever-girder, just as in the Iguanodon and the
+        kangaroo, but the construction is effected in a somewhat different
+        way. The great heavy tail has entirely disappeared; but, though
+        from the skeleton alone it would seem that nearly all the bulk of
+        the animal lay in front of the hind-limbs, yet in the living bird
+        we can easily perceive that the great weight of the abdominal
+        organs lies suspended <em>behind</em> the socket for the thigh-bone, and
+        so hangs from the posterior lever-arm of the cantilever, balancing
+        the head and neck and thorax whose combined weight hangs from
+        <!-- page 708 (PDF 728) -->
+        the anterior arm. The great cantilever girder appears, accordingly,
+        balanced over the hind-legs. It is now constituted in part by
+        the posterior dorsal or lumbar vertebrae, all traces of special
+        elevation having disappeared from the anterior dorsals; but the
+        greater part of the girder is made up of the great iliac bones,
+        placed side by side, and gripping firmly the sacral vertebrae, often
+        almost to the extinction of these latter. In the form of these
+        iliac bones, the arched curvature of their upper border, in their
+        elongation fore-and-aft to overhang both ways their supporting
+        pier, and in the coincidence of their greatest height with the
+        median line of support over the centre of gravity, we recognise
+        all the characteristic properties of the typical balanced cantilever<!-- Original: footnote * --><fn xml:id="ch16-fn-28">The form of the cantilever is much less typical in the small flying birds,
+        where the strength of the pelvic region is insured in another way, with which we
+        need not here stop to deal.</fn>.
+    </p>
+
+    <p>
+        (7) We find a highly important corollary in the case of
+        aquatic animals. For here the effect of gravity is neutralised;
+        we have neither piers nor cantilevers; and we find accordingly
+        in all aquatic mammals of whatsoever group<mdash/>whales, seals or
+        sea-cows<mdash/>that the high arched vertebral spines over the withers,
+        or corresponding structures over the hind-limbs, have both
+        entirely disappeared.
+    </p>
+
+    <p>
+        Just as the cantilever girder tended to become obsolete in the
+        aquatic mammal so does it tend to weaken and disappear in the
+        aquatic bird. There is a very marked contrast between the high-arched
+        strongly-built pelvis in the ostrich or the hen, and the
+        long, thin, comparatively straight and weakly bone which represents
+        it in a diver, a grebe or a penguin.
+    </p>
+
+    <p>
+        But in the aquatic mammal, such as a whale or a dolphin (and
+        not less so in the aquatic bird), <em>stiffness</em> must be ensured in order
+        to enable the muscles to act against the resistance of the water
+        in the act of swimming; and accordingly nature must provide
+        against bending-moments irrespective of gravity. In the dolphin,
+        at any rate as regards its tail end, the conditions will be not very
+        different from those of a column or beam with fixed ends, in
+        which, under deflexion, there will be two points of contrary
+        flexure, as at <m>C</m>, <m>D</m>, in <xref ref="ch16-figure-fixed-beam" text="custom">Fig. 351</xref>.
+    </p>
+
+    <!-- page 709 (PDF 729) -->
+    <p>
+        Here, between <m>C</m> and <m>D</m> we have a varying bending-moment,
+        represented by a continuous curve with its maximal elevation
+        midway between the points of inflexion. And correspondingly,
+        in our dolphin, we have a continuous
+        series of high dorsal
+        spines, rising to a maximum
+        about the middle of the animal's
+        body, and falling to nil at some
+        distance from the end of the tail. It is their business (as
+        usual) to keep the tension-member, represented by the strong
+        supraspinous ligaments, wide apart from the compression-member,
+        which is as usual represented by the backbone itself. But in
+        our diagram we see that on the further side of <m>C</m> and <m>D</m> we
+        have a <em>negative</em> curve of bending-moments, or bending-moments
+        in a contrary direction. Without inquiring how these stresses
+        are precisely met towards the dolphin's head (where the coalesced
+        cervical vertebrae suggest themselves as a partial explanation),
+        we see at once that towards the tail they are met by the strong
+        series of chevron-bones, which in the caudal region, where tall
+        <em>dorsal</em> spines are no longer needed, take their place <em>below</em> the
+        vertebrae, in precise correspondence with the bending-moment
+        diagram. In many cases other than these aquatic ones, when
+        we have to deal with animals with long and heavy tails (like the
+        Iguanodon and the kangaroo of which we have already spoken),
+        we are apt to meet with similar, though usually shorter chevron-bones;
+        and in all these cases we may see without difficulty that
+        a negative bending-moment is there to be resisted.
+    </p>
+
+    <!-- Original: Fig. 351, set at the right of the paragraph above, PDF 729 -->
+    <figure xml:id="ch16-figure-fixed-beam">
+        <!-- The figure is printed with its label "Fig. 351." only. -->
+        <caption/>
+        <image source="ch16-figure-21" width="45%">
+            <description>
+                <p>
+                    A thick horizontal base line from A at the left to B at the right, with
+                    short vertical lines hanging from its two ends down to G and H. A curve of
+                    bending-moments starts at G below the line, rises to cross it at C, arches
+                    above it to a highest point E in the middle, comes down to cross it again at
+                    D, and ends at H below the line. A vertical line joins E to the point F on the
+                    base line beneath it.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        In the dolphin we may find a good illustration of the fact
+        that not only is it necessary to provide for rigidity in the vertical
+        direction, but also in the horizontal, where a tendency to bending
+        must be resisted on either side. This function is effected in part
+        by the ribs with their associated muscles, but they extend but a
+        little way and their efficacy for this purpose can be but small.
+        We have, however, behind the region of the ribs and on either side
+        of the backbone a strong series of elongated and flattened transverse
+        processes, forming a web for the support of a tension-member
+        in the usual form of ligament, and so playing a part precisely
+        analogous to that performed by the dorsal spines in the same
+        <!-- page 710 (PDF 730) -->
+        animal. In an ordinary fish, such as a cod or a haddock, we see
+        precisely the same thing: the backbone is stiffened by the indispensable
+        help of its <em>three series</em> of ligament-connected processes,
+        the dorsal and the two transverse series. And here we see (as
+        we see partly also among the whales), that these three series of
+        processes, or struts, tend to be arranged well-nigh at equal angles,
+        of 120<degree/>, with one another, giving the greatest and most uniform
+        strength of which such a system is capable. On the other hand,
+        in a flat fish, such as a plaice, where from the natural mode of
+        progression it is necessary that the backbone should be flexible
+        in one direction while stiffened in another, we find the whole
+        outline of the fish comparable to that of a double bowstring
+        girder, the compression-member being (as usual) the backbone,
+        the tension-member on either side being constituted by the interspinous
+        ligaments and muscles, while the web or filling is very
+        beautifully represented by the long and evenly graded spines,
+        which spring symmetrically from opposite sides of each individual
+        vertebra.
+    </p>
+
+    <!-- Extra vertical space in the original here (PDF 730). -->
+    <p>
+        The main result at which we have now arrived, in regard to
+        the construction of the vertebral column and its associated parts,
+        is that we may look upon it as a certain type of <em>girder</em>, whose depth,
+        as we cannot help seeing, is everywhere very nearly proportional
+        to the height of the corresponding ordinate in the diagram of
+        moments: just as it is in the girder of a cantilever bridge as
+        designed by a modern engineer. In short, after the nineteenth
+        or twentieth century engineer has done his best in framing the
+        design of a big cantilever, he may find that some of his best ideas
+        had, so to speak, been anticipated ages ago in the fabric of the
+        great saurians and the larger mammals.
+    </p>
+
+    <p>
+        But it is possible that the modern engineer might be disposed
+        to criticise the skeleton girder at two or three points; and in
+        particular he might think the girder, as we see it for instance in
+        Diplodocus or Stegosaurus, not deep enough for carrying the
+        animal's enormous weight of some twenty tons. If we adopt a
+        much greater depth (or ratio of depth to length) as in the modern
+        cantilever, we shall greatly increase the <em>strength</em> of the structure:
+        but at the same time we should greatly increase its <em>rigidity</em>, and
+        <!-- page 711 (PDF 731) -->
+        this is precisely what, in the circumstances of the case, it would
+        seem that nature is bound to avoid. We need not suppose that
+        the great saurian was by any means active and limber; but a
+        certain amount of activity and flexibility he was bound to have,
+        and in a thousand ways he would find the need of a backbone
+        that should be <em>flexible</em> as well as <em>strong</em>. Now this opens up a
+        new aspect of the matter and is the beginning of a long, long story,
+        for in every direction this double requirement of strength and
+        flexibility imposes new conditions upon our design. To represent
+        all the correlated quantities we should have to construct not only
+        a diagram of moments but also a diagram of elastic deflexion and
+        its so-called <q>curvature</q>; and the engineer would want to know
+        something more about the <em>material</em> of the ligamentous tension-member<mdash/>its
+        modulus of elasticity in direct tension, its elastic
+        limit, and its safe working stress.
+    </p>
+
+    <p>
+        In various ways our structural problem is beset by <q>limiting
+        conditions.</q> Not only must rigidity be associated with flexibility,
+        but also stability must be ensured in various positions and
+        attitudes; and the primary function of support or weight-carrying
+        must be combined with the provision of <em>points d'appui</em> for the
+        muscles concerned in locomotion. We cannot hope to arrive at
+        a numerical or quantitative solution of this complicate problem,
+        but we have found it possible to trace it out in part towards a
+        qualitative solution. And speaking broadly we may certainly
+        say that in each case the problem has been solved by nature
+        herself, very much as she solves the difficult problems of minimal
+        areas in a system of soap-bubbles; so that each animal is fitted
+        with a backbone adapted to his own individual needs, or (in
+        other words) corresponding exactly to the mean resultant of the
+        stresses to which as a mechanical system it is exposed.
+    </p>
+
+    <!-- Extra vertical space in the original here (PDF 731). -->
+    <p>
+        Throughout this short discussion of the principles of construction,
+        limited to one part of the skeleton, we see the same
+        general principles at work which we recognise in the plan and
+        construction of an individual bone. That is to say, we see a
+        tendency for material to be laid down just in the lines of <em>stress</em>,
+        and so as to evade thereby the distortions and disruptions due to
+        <em>shear</em>. In these phenomena there lies a definite law of growth,
+        <!-- page 712 (PDF 732) -->
+        whatever its ultimate expression or explanation may come to be.
+        Let us not press either argument or hypothesis too far: but be
+        content to see that skeletal form, as brought about by growth,
+        is to a very large extent determined by mechanical considerations,
+        and tends to manifest itself as a diagram, or reflected image, of
+        mechanical stress. If we fail, owing to the immense complexity
+        of the case, to unravel all the mathematical principles involved
+        in the construction of the skeleton, we yet gain something, and
+        not a little, by applying this method to the familiar objects of our
+        anatomical study: <em>obvia conspicimus, nubem pellente mathesi</em><!-- Original: footnote * --><fn xml:id="ch16-fn-29">The motto was Macquorn Rankine's.</fn>.
+    </p>
+
+    <p>
+        Before we leave this subject of mechanical adaptation, let us
+        dwell once more for a moment upon the considerations which
+        arise from our conception of a field of force, or field of stress, in
+        which tension and compression (for instance) are inevitably
+        combined, and are met by the materials naturally fitted to resist
+        them. It has been remarked over and over again how harmoniously
+        the whole organism hangs together, and how throughout
+        its fabric one part is related and fitted to another in strictly
+        functional correlation. But this conception, though never denied,
+        is sometimes apt to be forgotten in the course of that process of
+        more and more minute analysis by which, for simplicity's sake,
+        we seek to unravel the intricacies of a complex organism.
+    </p>
+
+    <p>
+        We tend, as we analyse a thing into its parts or into its
+        properties, to magnify these, to exaggerate their apparent
+        independence, and to hide from ourselves (at least for a time) the
+        essential integrity and individuality of the composite whole. We
+        divide the body into its organs, the skeleton into its bones, as
+        in very much the same fashion we make a subjective analysis of
+        the mind, according to the teachings of psychology, into component
+        factors: but we know very well that judgment and knowledge,
+        courage or gentleness, love or fear, have no separate existence,
+        but are somehow mere manifestations, or imaginary co-efficients,
+        of a most complex integral. And likewise, as biologists, we may
+        go so far as to say that even the bones themselves are only in a
+        limited and even a deceptive sense, separate and individual
+        things. The skeleton begins as a <em>continuum</em>, and a <em>continuum</em> it
+        remains all life long. The things that link bone with bone,
+        <!-- page 713 (PDF 733) -->
+        cartilage, ligaments, membranes, are fashioned out of the same
+        primordial tissue, and come into being <em>pari passu</em>, with the bones
+        themselves. The entire fabric has its soft parts and its hard, its
+        rigid and its flexible parts; but until we disrupt and dismember
+        its bony, gristly and fibrous parts, one from another, it exists
+        simply as a <q>skeleton,</q> as one integral and individual whole.
+    </p>
+
+    <p>
+        A bridge was once upon a time a loose heap of pillars and rods
+        and rivets of steel. But the identity of these is lost, just as if
+        they were fused into a solid mass, when once the bridge is built;
+        their separate functions are only to be recognised and analysed
+        in so far as we can analyse the stresses, the tensions and the
+        pressures, which affect this part of the structure or that; and
+        these forces are not themselves separate entities, but are the
+        resultants of an analysis of the whole field of force. Moreover
+        when the bridge is broken it is no longer a bridge, and all its
+        strength is gone. So is it precisely with the skeleton. In it is
+        reflected a field of force: and keeping pace, as it were, in action
+        and interaction with this field of force, the whole skeleton and
+        every part thereof, down to the minute intrinsic structure of the
+        bones themselves, is related in form and in position to the lines
+        of force, to the resistances it has to encounter; for by one of
+        the mysteries of biology, resistance begets resistance, and where
+        pressure falls there growth springs up in strength to meet it.
+        And, pursuing the same train of thought, we see that all this is
+        true not of the skeleton alone but of the whole fabric of the body.
+        Muscle and bone, for instance, are inseparably associated and
+        connected; they are moulded one with another; they come into
+        being together, and act and react together<!-- Original: footnote * --><fn xml:id="ch16-fn-30">John Hunter was seldom wrong; but I cannot believe that he was right when
+        he said (<pubtitle>Scientific Works</pubtitle>, ed. Owen, i, p. 371), <q>The bones, in a mechanical view,
+        appear to be the first that are to be considered. We can study their shape,
+        connexions, number, uses, etc., <em>without considering any other part of the body</em>.</q></fn>. We may study
+        them apart, but it is as a concession to our weakness and to the
+        narrow outlook of our minds. We see, dimly perhaps, but yet
+        with all the assurance of conviction, that between muscle and
+        bone there can be no change in the one but it is correlated with
+        changes in the other; that through and through they are linked
+        in indissoluble association; that they are only separate entities
+        <!-- page 714 (PDF 734) -->
+        in this limited and subordinate sense, that they are <em>parts</em> of a
+        whole which, when it loses its composite integrity, ceases to
+        exist.
+    </p>
+
+    <p>
+        The biologist, as well as the philosopher, learns to recognise
+        that the whole is not merely the sum of its parts. It is this, and
+        much more than this. For it is not a bundle of parts but an
+        organisation of parts, of parts in their mutual arrangement,
+        fitting one with another, in what Aristotle calls <q>a single and
+        indivisible principle of unity</q>; and this is no merely metaphysical
+        conception, but is in biology the fundamental truth which lies at
+        the basis of Geoffroy's (or Goethe's) law of <q>compensation,</q> or
+        <q>balancement of growth.</q>
+    </p>
+
+    <p>
+        Nevertheless Darwin found no difficulty in believing that
+        <q>natural selection will tend in the long run to reduce <em>any part</em>
+        of the organisation, as soon as, through changed habits, it becomes
+        superfluous: without by any means causing some other part to
+        be largely developed in a corresponding degree. And conversely,
+        that natural selection may perfectly well succeed in largely developing
+        an organ without requiring as a necessary compensation
+        the reduction of some adjoining part.</q><!-- Original: footnote *, printed after "part" inside the closing quotation mark, before the full stop --><fn xml:id="ch16-fn-31"><pubtitle>Origin of Species</pubtitle>, 6th ed. p. 118.</fn> This view has been
+        developed into a doctrine of the <q>independence of single characters</q>
+        (not to be confused with the germinal <q>unit characters</q>
+        of Mendelism), especially by the palaeontologists. Thus Osborn
+        asserts a <q>principle of hereditary correlation,</q> combined with a
+        <q>principle of <em>hereditary separability</em> whereby the body is a colony,
+        a mosaic, of single individual and separable characters.</q><!-- Original: footnote †, printed after "characters" inside the closing quotation mark, before the full stop --><fn xml:id="ch16-fn-32"><pubtitle>Amer. Naturalist</pubtitle>, April, 1915, p. 198, etc. Cf. <em>infra</em>, p. 727<!-- XREF: ch17, page 727 (PDF 747), the paragraph on "character by character" description and the independent variability of parts, with its footnote † quoting Osborn -->.</fn>
+        I cannot think that there is more than a small element of truth
+        in this doctrine. As Kant said, <q>die Ursache der Art der Existenz
+        bei jedem Theile eines lebenden Körpers <em>ist im Ganzen enthalten</em>.</q>
+        And, according to the trend or aspect of our thought, we may
+        look upon the co-ordinated parts, now as related and fitted <em>to the
+        end or function of</em> the whole, and now as related to or resulting
+        <em>from the physical causes</em> inherent in the entire system of forces
+        to which the whole has been exposed, and under whose influence
+        it has come into being<!-- Original: footnote ‡ --><fn xml:id="ch16-fn-33">Driesch sees in <q>Entelechy</q> that something which differentiates the whole
+        <!-- The footnote continues at the foot of page 715 (PDF 735). -->
+        from the sum of its parts in the case of the organism: <q>The organism, we know,
+        is a system the single constituents of which are inorganic in themselves; only the
+        whole constituted by them in their typical order or arrangement owes its specificity
+        to <sq>Entelechy</sq></q> (<pubtitle>Gifford Lectures</pubtitle>, p. 229, 1908): and I think it could be shewn
+        that many other philosophers have said precisely the same thing. So far as the
+        argument goes, I fail to see how <em>this</em> Entelechy is shewn to be peculiarly or
+        specifically related to the <em>living</em> organism. The conception that the whole is
+        <em>always</em> something very different from its parts is a very ancient doctrine. The
+        reader will perhaps remember how, in another vein, the theme is treated by Martinus
+        Scriblerus: <q>In every Jack there is a <em>meat-roasting</em> Quality, which neither resides
+        in the fly, nor in the weight, nor in any particular wheel of the Jack, but is the
+        result of the whole composition; etc., etc.</q></fn>.
+    </p>
+
+    <!-- page 715 (PDF 735) -->
+    <p>
+        It would seem to me that the mechanical principles and
+        phenomena which we have dealt with in this chapter are of no small
+        importance to the morphologist, all the more when he is inclined
+        to direct his study of the skeleton exclusively to the problem of
+        phylogeny; and especially when, according to the methods of
+        modern comparative morphology, he is apt to take the skeleton
+        to pieces, and to draw from the comparison of a series of scapulae,
+        humeri, or individual vertebrae, conclusions as to the descent
+        and relationship of the animals to which they belong.
+    </p>
+
+    <p>
+        It would, I dare say, be a gross exaggeration to see in every
+        bone nothing more than a resultant of immediate and direct
+        physical or mechanical conditions; for to do so would be to deny
+        the existence, in this connection, of a principle of heredity. And
+        though I have tried throughout this book to lay emphasis on the
+        direct action of causes other than heredity, in short to circumscribe
+        the employment of the latter as a working hypothesis in
+        morphology, there can still be no question whatsoever but that
+        heredity is a vastly important as well as a mysterious thing; it
+        is <em>one</em> of the great factors in biology, however we may attempt to
+        figure to ourselves, or howsoever we may fail even to imagine,
+        its underlying physical explanation. But I maintain that it is
+        no less an exaggeration if we tend to neglect these direct physical
+        and mechanical modes of causation altogether, and to see in the
+        characters of a bone merely the results of variation and of heredity,
+        and to trust, in consequence, to those characters as a sure and
+        certain and unquestioned guide to affinity and phylogeny.
+        Comparative anatomy has its physiological side, which filled
+        men's minds in John Hunter's day, and in Owen's day; it has its
+        <!-- page 716 (PDF 736) -->
+        classificatory and phylogenetic aspect, which has all but filled
+        men's minds during the last couple of generations; and we can
+        lose sight of neither aspect without risk of error and misconception.
+    </p>
+
+    <p>
+        It is certain that the question of phylogeny, always difficult,
+        becomes especially so in cases where a great change of physical
+        or mechanical conditions has come about, and where accordingly
+        the physical and physiological factors in connection with change
+        of form are bound to be large. To discuss these questions at
+        length would be to enter on a discussion of Lamarck's philosophy
+        of biology, and of many other things besides. But let us take
+        one single illustration.
+    </p>
+
+    <p>
+        The affinities of the whales constitute, as will be readily
+        admitted, a very hard problem in phylogenetic classification.
+        We know now that the extinct Zeuglodons are related to the
+        old Creodont carnivores, and thereby (though distantly) to the
+        seals; and it is supposed, but it is by no means so certain, that
+        in turn they are to be considered as representing, or as allied to,
+        the ancestors of the modern toothed whales<!-- Original: footnote * --><fn xml:id="ch16-fn-34"><q>There can be no doubt that Fraas is correct in regarding this type (<em>Procetus</em>)
+        as an annectant form between the Zeuglodonts and the Creodonta, but, although
+        the origin of the Zeuglodonts is thus made clear, it still seems to be by no means
+        so certain as that author believes, that they may not themselves be the ancestral
+        forms of the Odontoceti</q>; Andrews, <pubtitle>Tertiary Vertebrata of the Fayum</pubtitle>, 1906,
+        p. 235.</fn>. The proof of any
+        such a contention becomes, to my mind, extraordinarily difficult
+        and complicated; and the arguments commonly used in such cases
+        may be said (in Bacon's phrase) to allure, rather than to extort
+        assent. Though the Zeuglodonts were aquatic animals, we do not
+        know, and we have no right to suppose or to assume, that they
+        swam after the fashion of a whale (any more than the seal does),
+        that they dived like a whale, and leaped like a whale. But the fact
+        that the whale does these things, and the way in which he does
+        them, is reflected in many parts of his skeleton<mdash/>perhaps more
+        or less in all: so much so that the lines of stress which these
+        actions impose are the very plan and working-diagram of great
+        part of his structure. That the Zeuglodon has a scapula like that
+        of a whale is to my mind no necessary argument that he is akin
+        by blood-relationship to a whale: that his dorsal vertebrae are
+        very different from a whale's is no conclusive argument that
+        <!-- page 717 (PDF 737) -->
+        such blood-relationship is lacking. The former fact goes a long
+        way to prove that he used his flippers very much as a whale does;
+        the latter goes still farther to prove that his general movements
+        and equilibrium in the water were totally different. The whale
+        may be descended from the Carnivora, or might for that matter,
+        as an older school of naturalists believed, be descended from the
+        Ungulates; but whether or no, we need not expect to find in him
+        the scapula, the pelvis or the vertebral column of the lion or of
+        the cow, for it would be physically impossible that he could live
+        the life he does with any one of them. In short, when we hope to
+        find the missing links between a whale and his terrestrial ancestors,
+        it must be not by means of conclusions drawn from a scapula, an
+        axis, or even from a tooth, but by the discovery of forms so intermediate
+        in their general structure as to indicate an organisation
+        and, <em>ipso facto</em>, a mode of life, intermediate between the terrestrial
+        and the Cetacean form. There is no valid syllogism to the effect
+        that <m>A</m> has a flat curved scapula like a seal's, and <m>B</m> has a flat,
+        curved scapula like a seal's: and therefore <m>A</m> and <m>B</m> are related
+        to the seals and to each other; it is merely a flagrant case of an
+        <q>undistributed middle.</q> But there is validity in an argument
+        that <m>B</m> shews in its general structure, extending over this bone
+        and that bone, resemblances both to <m>A</m> and to the seals: and that
+        therefore he may be presumed to be related to both, in his
+        hereditary habits of life and in actual kinship by blood. It is
+        cognate to this argument that (as every palaeontologist knows)
+        we find clues to affinity more easily, that is to say with less
+        confusion and perplexity, in certain structures than in others.
+        The deep-seated rhythms of growth which, as I venture to
+        think, are the chief basis of morphological heredity, bring about
+        similarities of form, which endure in the absence of conflicting
+        forces; but a new system of forces, introduced by altered environment
+        and habits, impinging on those particular parts of the fabric
+        which lie within this particular field of force, will assuredly not
+        be long of manifesting itself in notable and inevitable modifications
+        of form. And if this be really so, it will further imply that
+        modifications of form will tend to manifest themselves, not so
+        much in small and <em>isolated</em> phenomena, in this part of the fabric
+        or in that, in a scapula for instance or a humerus: but rather in
+        <!-- page 718 (PDF 738) -->
+        some slow, general, and more or less uniform or graded modification,
+        spread over a number of correlated parts, and at times extending
+        over the whole, or over great portions, of the body. Whether
+        any such general tendency to widespread and correlated transformation
+        exists, we shall attempt to discuss in <xref ref="ch17" text="custom">the following
+        chapter</xref>.
     </p>
 </chapter>
