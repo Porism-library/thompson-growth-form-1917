@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: thompson-growth-form-1917
+scan: {provider: internet-archive, provider_id: "ongrowthform1917thom", sha256: f450e2e4428c6c8a9a557887b7c477b891bd6a0118d7099ef38f8a2a10fe754b}
