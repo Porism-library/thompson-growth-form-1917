@@ -1,0 +1,17 @@
+entry: ch8
+decisions:
+  - pdf_page: 397
+    where: "Fig. 162 caption, footnote mark after 'Pringsheim'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page does put the mark in the caption of Fig. 162, but PreTeXt allows no fn inside a caption. The footnote is attached to the text's mention of the figure on p. 379, and comments in both places record the move."
+  - pdf_page: 408
+    where: "§ on corals, 'simpler conditions than those of Alcyonium'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The zoom clearly shows 'Alcyonium' (roman c), as transcribed. 'Aleyonium' is how the OCR read it."
+summary: "Two findings, both rejected. The footnote in the Fig. 162 caption cannot be expressed in PreTeXt and its move is already documented. 'Alcyonium' is correct on the page. The transcription is unchanged."
