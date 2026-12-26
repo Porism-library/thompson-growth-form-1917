@@ -2,7 +2,720 @@
 <!-- Original: VI. A note on adsorption -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>A note on adsorption</title>
+
+    <!-- page 277 (PDF 297) -->
     <p>
-        Not yet transcribed (printed pages 277-292).
+        A very important corollary to, or amplification of the theory
+        of surface tension is to be found in the modern chemico-physical
+        doctrine of Adsorption<!-- Original: footnote * --><fn xml:id="ch6-fn-michaelis">See for a further but still elementary account, Michaelis, <pubtitle>Dynamics of Surfaces</pubtitle>,
+        1914, p. 22 <em>seq.</em>; Macallum, <pubtitle>Oberflächenspannung und Lebenserscheinungen</pubtitle>, in
+        Asher-Spiro's <pubtitle>Ergebnisse der Physiologie</pubtitle>, xi, pp. 598<ndash/>658, 1911; see also W. W.
+        Taylor's <pubtitle>Chemistry of Colloids</pubtitle>, 1915, p. 221 <em>seq.</em>, Wolfgang Ostwald, <pubtitle>Grundriss der
+        Kolloidchemie</pubtitle>, 1909, and other text-books of physical chemistry; and Bayliss's
+        <pubtitle>Principles of General Physiology</pubtitle>, pp. 54<ndash/>73, 1915.</fn>. In its full statement this subject soon
+        becomes complicated, and involves physical conceptions and
+        mathematical treatment which go beyond our range. But it is
+        necessary for us to take account of the phenomenon, though it
+        be in the most elementary way.
+    </p>
+
+    <p>
+        In the brief account of the theory of surface tension with which
+        our last chapter began, it was pointed out that, in a drop of liquid,
+        the potential energy of the system could be diminished, and work
+        manifested accordingly, in two ways. In the first place we saw
+        that, at our liquid surface, surface tension tends to set up an
+        equilibrium of form, in which the surface is reduced or contracted
+        either to the absolute minimum of a sphere, or at any rate to the
+        least possible area which is permitted by the various circumstances
+        and conditions: and if the two bodies which comprise our system,
+        namely the drop of liquid and its surrounding medium, be simple
+        substances, and the system be uncomplicated by other distributions
+        of force, then the energy of the system will have done its work
+        when this equilibrium of form, this minimal area of surface, is
+        once attained. This phenomenon of the production of a minimal
+        surface-area we have now seen to be of fundamental importance
+        in the external morphology of the cell, and especially (so far
+        as we have yet gone) of the solitary cell or unicellular organism.
+    </p>
+
+    <!-- page 278 (PDF 298) -->
+    <p>
+        But we also saw, according to Gauss's equation, that the
+        potential energy of the system will be diminished (and its diminution
+        will accordingly be manifested in work) if from any cause
+        the specific surface energy be diminished, that is to say if it be
+        brought more nearly to an equality with the specific energy of the
+        molecules in the interior of the liquid mass. This latter is a
+        phenomenon of great moment in modern physiology, and, while
+        we need not attempt to deal with it in detail, it has a bearing on
+        cell-form and cell-structure which we cannot afford to overlook.
+    </p>
+
+    <p>
+        In various ways a diminution of the surface energy may be
+        brought about. For instance, it is known that every isolated drop
+        of fluid has, under normal circumstances, a surface-charge of
+        electricity: in such a way that a positive or negative charge (as
+        the case may be) is inherent in the surface of the drop, while a
+        corresponding charge, of contrary sign, is inherent in the
+        immediately adjacent molecular layer of the surrounding medium.
+        Now the effect of this distribution, by which all the surface
+        molecules of our drop are similarly charged, is that by virtue of
+        this charge they tend to repel one another, and possibly also to
+        draw other molecules, of opposite charge, from the interior of the
+        mass; the result being in either case to antagonise or cancel,
+        more or less, that normal tendency of the surface molecules to
+        attract one another which is manifested in surface tension. In
+        other words, an increased electrical charge concentrating at the
+        surface of a drop tends, whether it be positive or negative, to
+        <em>lower</em> the surface tension.
+    </p>
+
+    <p>
+        But a still more important case has next to be considered.
+        Let us suppose that our drop consists no longer of a single chemical
+        substance, but contains other substances either in suspension or
+        in solution. Suppose (as a very simple case) that it be a watery
+        fluid, exposed to air, and containing droplets of oil: we know that
+        the specific surface tension of oil in contact with air is much less
+        than that of water, and it follows that, if the watery surface of
+        our drop be replaced by an oily surface the specific surface energy
+        of the system will be notably diminished. Now under these
+        circumstances it is found that (quite apart from gravity, by which
+        the oil might <em>float</em> to the surface) the oil has a tendency to be
+        <em>drawn</em> to the surface; and this phenomenon of molecular attraction
+        <!-- page 279 (PDF 299) -->
+        or <q>adsorption</q> represents the work done, equivalent to the
+        diminished potential energy of the system<!-- Original: footnote * --><fn xml:id="ch6-fn-leidenfrost">The first instance of what we now call an adsorptive phenomenon was
+        observed in soap-bubbles. Leidenfrost, in 1756, was aware that the outer layer
+        of the bubble was covered by an <q>oily</q> layer. A hundred years later Dupré
+        shewed that in a soap-solution the soap tends to concentrate at the surface, so
+        that the surface-tension of a very weak solution is very little different from that
+        of a strong one (<pubtitle>Théorie mécanique de la chaleur</pubtitle>, 1869, p. 376; cf. Plateau, ii,
+        p. 100).</fn>. In more general
+        terms, if a liquid (or one or other of two adjacent liquids) be a
+        chemical mixture, some one constituent in which, if it entered
+        into or increased in amount in the surface layer, would have the
+        effect of diminishing its surface tension, then that constituent will
+        have a tendency to accumulate or concentrate at the surface: the
+        surface tension may be said, as it were, to exercise an attraction
+        on this constituent substance, drawing it into the surface layer,
+        and this tendency will proceed until at a certain <q>surface concentration</q>
+        equilibrium is reached, its opponent being that osmotic
+        force which tends to keep the substance in uniform solution or
+        diffusion.
+    </p>
+
+    <p>
+        In the complex mixtures which constitute the protoplasm of
+        the living cell, this phenomenon of <q>adsorption</q> has abundant
+        play: for many of these constituents, such as oils, soaps, albumens,
+        etc. possess the required property of diminishing surface tension.
+    </p>
+
+    <p>
+        Moreover, the more a substance has the power of lowering the
+        surface tension of the liquid in which it happens to be dissolved,
+        the more will it tend to displace another and less effective substance
+        from the surface layer. Thus we know that protoplasm<!-- The page shows a dot after "protoplasm" at mid-sentence, read as a stray mark and not transcribed (PDF 299). --> always
+        contains fats or oils, not only in visible drops, but also in the
+        finest suspension or <q>colloidal solution.</q> If under any impulse,
+        such for instance as might arise from the Brownian movement,
+        a droplet of oil be brought close to the surface, it is at once drawn
+        into that surface, and tends to spread itself in a thin layer over
+        the whole surface of the cell. But a soapy surface (for instance)
+        would have in contact with the surrounding water a surface tension
+        even less than that of the film of oil: and consequently, if soap
+        be present in the water it will in turn be adsorbed, and will tend
+        to displace the oil from the surface pellicle<!-- Original: footnote † (runs on to p. 280) --><fn xml:id="ch6-fn-quincke">This identical phenomenon was the basis of Quincke's theory of amoeboid
+        <!-- footnote continues at the foot of page 280 (PDF 300) -->
+        movement (Ueber periodische Ausbreitung von Flüssigkeitsoberflächen, etc., <pubtitle>SB.
+        Berlin. Akad.</pubtitle> 1888, pp. 791<ndash/>806; cf. <pubtitle>Pflüger's Archiv</pubtitle>, 1879, p. 136).</fn>. And this is all as
+        <!-- page 280 (PDF 300) -->
+        much as to say that the molecules of the dissolved or suspended
+        substance or substances will so distribute themselves throughout
+        the drop as to lead towards an equilibrium, for each small unit
+        of volume, between the superficial and internal energy; or so, in
+        other words, as to lead towards a reduction to a minimum of the
+        potential energy of the system. This tendency to concentration
+        at the surface of any substance within the cell by which the surface
+        tension tends to be diminished, or <em>vice versa,</em> constitutes, then,
+        the phenomenon of <em>Adsorption</em>; and the general statement by
+        which it is defined is known as the Willard-Gibbs, or Gibbs-Thomson
+        law<!-- Original: footnote * --><fn xml:id="ch6-fn-gibbs">J. Willard Gibbs, Equilibrium of Heterogeneous Substances, <pubtitle>Tr. Conn. Acad.</pubtitle>
+        iii, pp. 380<ndash/>400, 1876, also in <pubtitle>Collected Papers</pubtitle>, i, pp. 185<ndash/>218, London, 1906;
+        J. J. Thomson, <pubtitle>Applications of Dynamics to Physics and Chemistry</pubtitle>, 1888 (Surface
+        tension of solutions), p. 190. See also (<em>int. al.</em>) the various papers by C. M. Lewis,
+        <pubtitle>Phil. Mag.</pubtitle> (6), xv, p. 499, 1908, xvii, p. 466, 1909, <pubtitle>Zeitschr. f. physik. Chemie</pubtitle>,
+        lxx, p. 129, 1910; Milner,<!-- The mark after "Milner" is worn; read as a comma (PDF 300). --> <pubtitle>Phil. Mag.</pubtitle> (6), xiii, p. 96, 1907, etc.</fn>.
+    </p>
+
+    <p>
+        Among the many important physical features or concomitants
+        of this phenomenon, let us take note at present that we need
+        not conceive of a strictly superficial distribution of the adsorbed
+        substance, that is to say of its direct association with the surface
+        layer of molecules such as we imagined in the case of the electrical
+        charge; but rather of a progressive tendency to concentrate,
+        more and more, as the surface is nearly approached. Indeed we
+        may conceive the colloid or gelatinous precipitate in which, in the
+        case of our protoplasmic cell, the dissolved substance tends often
+        to be thrown down, to constitute one boundary layer after another,
+        the general effect being intensified and multiplied by the repeated
+        addition of these new surfaces.
+    </p>
+
+    <p>
+        Moreover, it is not less important to observe that the process
+        of adsorption, in the neighbourhood of the surface of a heterogeneous
+        liquid mass, is a process which <em>takes time</em>; the tendency
+        to surface concentration is a gradual and progressive one, and will
+        fluctuate with every minute change in the composition of our
+        substance and with every change in the area of its surface. In
+        other words, it involves (in every heterogeneous substance) a
+        continual instability of equilibrium: and a constant manifestation
+        <!-- page 281 (PDF 301) -->
+        of motion, sometimes in the mere invisible transfer of molecules
+        but often in the production of visible currents of fluid or manifest
+        alterations in the form or outline of the system.
+    </p>
+
+    <p>
+        The physiologist, as we have already remarked, takes account
+        of the general phenomenon of adsorption in many ways: particularly
+        in connection with various results and consequences of
+        osmosis, inasmuch as this process is dependent on the presence
+        of a membrane, or membranes, such as the phenomenon of adsorption
+        brings into existence. For instance it plays a leading part
+        in all modern theories of muscular contraction, in which phenomenon
+        a connection with surface tension was first indicated by
+        FitzGerald and d'Arsonval nearly forty years ago<!-- Original: footnote * --><fn xml:id="ch6-fn-fitzgerald">G. F. FitzGerald, On the Theory of Muscular Contraction, <pubtitle>Brit. Ass. Rep.</pubtitle>
+        1878; also in <pubtitle>Scientific Writings</pubtitle>, ed. Larmor, 1902, pp. 34, 75. A. d'Arsonval,
+        Relations entre l'électricité animale et la tension superficielle, <pubtitle>C. R.</pubtitle> cvi, p. 1740,
+        1888; cf. A.<!-- No point is visible after "A" on the page (PDF 301); read as a worn full stop. --> Imbert, Le mécanisme de la contraction musculaire,<!-- The mark after "musculaire" looks like a full stop on the page; read as a worn comma (PDF 301). --> déduit de la considération
+        des forces de tension superficielle, <pubtitle>Arch. de Phys.</pubtitle> (5), ix,<!-- The mark after "ix" looks like a full stop; read as a comma (PDF 301). --> pp. 289<ndash/>301, 1897.</fn>. And, as
+        W. Ostwald was the first to shew, it gives us an entirely new
+        conception of the relation of gases (that is to say, of oxygen and
+        carbon dioxide) to the red corpuscles of the blood<!-- Original: footnote † --><fn xml:id="ch6-fn-ostwald">Ueber die Natur der Bindung der Gase im Blut und in seinen Bestandtheilen,
+        <pubtitle>Kolloid. Zeitschr.</pubtitle> ii, pp. 264<ndash/>272, 294<ndash/>301, 1908; cf. Loewy, Dissociationsspannung
+        des Oxyhaemoglobin im Blut, <pubtitle>Arch. f. Anat. und Physiol.</pubtitle> 1904, p. 231.</fn>.
+    </p>
+
+    <p>
+        But restricting ourselves, as much as may be, to our morphological
+        aspect of the case, there are several ways in which adsorption
+        begins at once to throw light upon our subject.
+    </p>
+
+    <p>
+        In the first place, our preliminary account, such as it is, is
+        already tantamount to a description of the process of development
+        of a cell-membrane, or cell-wall. The so-called <q>secretion</q>
+        of this cell-wall is nothing more than a sort of exudation, or
+        striving towards the surface, of certain constituent molecules or
+        particles within the cell; and the Gibbs-Thomson law formulates,
+        in part at least, the conditions under which they do so. The
+        adsorbed material may range from the almost unrecognisable
+        pellicle of a blood-corpuscle to the distinctly differentiated
+        <q>ectosarc</q> of a protozoan, and again to the development of a
+        fully formed cell-wall, as in the cellulose partitions of a vegetable
+        tissue. In such cases, the dissolved and adsorbable material has
+        not only the property of lowering the surface tension, and hence
+        <!-- page 282 (PDF 302) -->
+        of itself accumulating at the surface, but has also the property
+        of increasing the viscosity and mechanical rigidity of the material
+        in which it is dissolved or suspended, and so of constituting
+        a visible and tangible <q>membrane.</q><!-- Original: footnote *, printed inside the quotation marks, before the full stop ("membrane*."); PreTeXt allows no fn inside q, so it follows the closing mark. --><fn xml:id="ch6-fn-melsens">We may trace the first steps in the study of this phenomenon to Melsens,
+        who found that thin films of white of egg become firm and insoluble (Sur les modifications
+        apportées à l'albumine<ellipsis/>par l'action purement mécanique, <pubtitle>C. R. Acad.
+        Sci.</pubtitle> xxxiii, p. 247, 1851); and Harting made similar observations about the same
+        time. Ramsden has investigated the same subject, and also the more general
+        phenomenon of the formation of albuminoid and fatty membranes by adsorption:
+        cf. Koagulierung der Eiweisskörper auf mechanischer Wege, <pubtitle>Arch. f. Anat. u. Phys.</pubtitle>
+        (<pubtitle>Phys. Abth.</pubtitle>) 1894, p. 517; Abscheidung fester Körper in Oberflächenschichten
+        <pubtitle>Z. f. phys. Chem.</pubtitle> xlvii, p. 341, 1902; <pubtitle>Proc. R. S.</pubtitle> lxxii, p. 156, 1904. For a general
+        review of the whole subject see H. Zangger, Ueber Membranen und Membranfunktionen,
+        in Asher-Spiro's <pubtitle>Ergebnisse der Physiologie</pubtitle>, vii, pp. 99<ndash/>160, 1908.</fn> The <q>zoogloea</q> around a
+        group of bacteria is probably a phenomenon of the same order.
+        In the superficial deposition of inorganic materials we see the
+        same process abundantly exemplified. Not only do we have the
+        simple case of the building of a shell or <q>test</q> upon the outward
+        surface of a living cell, as for instance in a Foraminifer, but in a
+        subsequent chapter, when we come to deal with various spicules
+        and spicular skeletons such as those of the sponges and of the
+        Radiolaria, we shall see that it is highly characteristic of the
+        whole process of spicule-formation for the deposits to be laid
+        down just in the <q>interfacial</q> boundaries between cells or
+        vacuoles, and that the form of the spicular structures tends in
+        many cases to be regulated and determined by the arrangement
+        of these boundaries.
+    </p>
+
+    <!-- Small type begins (PDF 302) -->
+    <p>
+        In physical chemistry, an important distinction is drawn between adsorption
+        and <em>pseudo-adsorption</em><!-- Original: footnote † --><fn xml:id="ch6-fn-taylor">Cf. Taylor, <pubtitle>Chemistry of Colloids</pubtitle>, p. 252.</fn>, the former being a <em>reversible</em>, the latter an irreversible
+        or permanent phenomenon. That is to say, adsorption, strictly speaking,
+        implies the surface-concentration of a dissolved substance, under circumstances
+        which, if they be altered or reversed, will cause the concentration to diminish
+        or disappear. But pseudo-adsorption includes cases, doubtless originating in
+        adsorption proper, where subsequent changes leave the concentrated substance
+        incapable of re-entering the liquid system. It is obvious that many (though
+        not all) of our biological illustrations, for instance the formation of spicules
+        or of permanent cell-membranes, belong to the class of so-called pseudo-adsorption
+        phenomena. But the apparent contrast between the two is in
+        the main a secondary one, and however important to the chemist is of little
+        consequence to us.
+    </p>
+    <!-- Small type ends -->
+
+    <!-- page 283 (PDF 303) -->
+    <p>
+        While this brief sketch of the theory of membrane-formation
+        is cursory and inadequate, it is enough to shew that the physical
+        theory of adsorption tends in part to overturn, in part to simplify
+        enormously, the older histological descriptions. We can no longer
+        be content with such statements as that of Strasbürger, that
+        membrane-formation in general is associated with the <q>activity
+        of the kinoplasm,</q> or that of Harper that a certain spore-membrane
+        arises directly from the astral rays<!-- Original: footnote * --><fn xml:id="ch6-fn-strasburger">Strasbürger, Ueber Cytoplasmastrukturen, etc. <pubtitle>Jahrb. f. wiss. Bot.</pubtitle> xxx,
+        1897; R. A. Harper, Kerntheilung und freie Zellbildung im Ascus, <em>ibid.</em>; cf.
+        Wilson, <pubtitle>The Cell in Development, etc.</pubtitle> pp. 53<ndash/>55.</fn>. In short, we have easily
+        reached the general conclusion that the formation of a cell-wall
+        or cell-membrane is a chemico-physical phenomenon, which the
+        purely objective methods of the biological microscopist do not
+        suffice to interpret.
+    </p>
+
+    <p>
+        If the process of adsorption, on which the formation of a
+        membrane depends, be itself dependent on the power of the
+        adsorbed substance to lower the surface tension, it is obvious that
+        adsorption can only take place when the surface tension already
+        present is greater than zero. It is for this reason that films or
+        threads of creeping protoplasm shew little tendency, or none, to
+        cover themselves with an encysting membrane; and that it is
+        only when, in an altered phase, the protoplasm has developed
+        a positive surface tension, and has accordingly gathered itself up
+        into a more or less spherical body, that the tendency to form a
+        membrane is manifested, and the organism develops its <q>cyst</q>
+        or cell-wall.
+    </p>
+
+    <p>
+        It is found that a rise of temperature greatly reduces the
+        adsorbability of a substance, and this doubtless comes, either in
+        part or whole, from the fact that a rise of temperature is itself
+        a cause of the lowering of surface tension. We may in all probability
+        ascribe to this fact and to its converse, or at least associate
+        with it, such phenomena as the encystment of unicellular organisms
+        at the approach of winter, or the frequent formation of strong
+        shells or membranous capsules in <q>winter-eggs.</q>
+    </p>
+
+    <p>
+        Again, since a film or a froth (which is a system of films) can
+        only be maintained by virtue of a certain viscosity or rigidity of
+        <!-- page 284 (PDF 304) -->
+        the liquid, it may be quickly caused to disappear by the presence
+        in its neighbourhood of some substance capable of reducing the
+        surface tension; for this substance, being adsorbed, may displace
+        from the adsorptive layer a material to which was due the rigidity
+        of the film. In this way a <q>bathytonic</q> substance such as ether
+        causes most foams to subside, and the pouring oil on troubled
+        waters not only stills the waves but still more quickly dissipates
+        the foam of the breakers. The process of breaking up an alveolar
+        network, such as occurs at a certain stage in the nuclear division
+        of the cell, may perhaps be ascribed in part to such a cause, as
+        well as to the direct lowering of surface tension by electrical
+        agency.
+    </p>
+
+    <p>
+        Our last illustration has led us back to the subject of a previous
+        chapter, namely to the visible configuration of the interior of the
+        cell; and in connection with this wide subject there are many
+        phenomena on which light is apparently thrown by our knowledge
+        of adsorption, and of which we took little or no account in our
+        former discussion. One of these phenomena is that visible or
+        concrete <q>polarity,</q> which we have already seen to be in some way
+        associated with a dynamical polarity of the cell.
+    </p>
+
+    <p>
+        This morphological polarity may be of a very simple kind, as
+        when, in an epithelial cell, it is manifested by the outward shape
+        of the elongated or columnar cell itself, by the essential difference
+        between its free surface and its attached base, or by the presence
+        in the neighbourhood of the former of mucous or other products
+        of the cell's activity. But in a great many cases, this <q>polarised</q>
+        symmetry is supplemented by the presence of various fibrillae, or
+        of linear arrangements of particles, which in the elongated or
+        <q>monopolar</q> cell run parallel with its axis, and which tend to
+        a radial arrangement in the more or less rounded or spherical
+        cell. Of late years especially, an immense importance has been
+        attached to these various linear or fibrillar arrangements, as they
+        occur (<em>after staining</em>) in the cell-substance of intestinal epithelium,
+        of spermatocytes, of ganglion cells, and most abundantly and
+        most frequently of all in gland cells. Various functions, which
+        seem somewhat arbitrarily chosen, have been assigned, and many
+        hard names given to them; for these structures now include your
+        mitochondria and your chondriokonts (both of these being varieties
+        <!-- page 285 (PDF 305) -->
+        of chondriosomes), your Altmann's granules, your microsomes,
+        pseudo-chromosomes, epidermal fibrils and basal filaments, your
+        archeoplasm and ergastoplasm, and probably your idiozomes,
+        plasmosomes, and many other histological minutiae<!-- Original: footnote * --><fn xml:id="ch6-fn-gurwitsch">Cf. A. Gurwitsch,<!-- A speck over the c of "Gurwitsch" on the page (PDF 305); not transcribed. --> <pubtitle>Morphologie und Biologie der Zelle</pubtitle>, 1904, pp. 169<ndash/>185;
+        Meves, Die Chondriosomen als Träger erblicher Anlagen, <pubtitle>Arch. f. mikrosk. Anat.</pubtitle>
+        1908, p. 72; J. O. W. Barratt, Changes in Chondriosomes, etc. <pubtitle>Q.J.M.S.</pubtitle> lviii,
+        pp. 553<ndash/>566, 1913, etc.; A. Mathews, Changes in Structure of the Pancreas
+        Cell, etc., <pubtitle>J. of Morph.</pubtitle> xv (Suppl.), pp. 171<ndash/>222, 1899.</fn>.
+    </p>
+
+    <p>
+        The position of these bodies with regard to the other cell-structures
+        is carefully described. Sometimes they lie in the
+        neighbourhood of the nucleus itself, that is to say in proximity to
+        the fluid boundary surface which separates the nucleus from the
+        cytoplasm; and in this position they often form a somewhat cloudy
+        sphere which constitutes the <em>Nebenkern</em>. In the majority of cases,
+        as in the epithelial cells, they form filamentous structures, and rows
+        of granules, whose main direction is parallel to the axis of the
+        <!-- Fig. 97 is printed here, mid-sentence, on page 285 (PDF 305); it is placed after the end of this paragraph, on page 286. -->
+        cell, and which may, in some cases, and in some forms, be conspicuous
+        at the one end, and in some cases at the other end of
+        the cell. But I do not find that the histologists attempt to explain,
+        or to correlate with other phenomena, the tendency of these bodies
+        to lie parallel with the axis, and perpendicular to the extremities
+        of the cell; it is merely noted as a peculiarity, or a specific character,
+        of these particular structures. Extraordinarily complicated and
+        diverse functions have been ascribed to them. Engelmann's
+        <q>Fibrillenkonus,</q> which was almost certainly another aspect of
+        the same phenomenon, was held by him and by cytologists like
+        Breda and Heidenhain, to be an apparatus connected in some
+        <!-- page 286 (PDF 306) -->
+        unexplained way with the mechanism of ciliary movement.
+        Meves looked upon the chondriosomes as the actual carriers or
+        transmitters of heredity<!-- Original: footnote * --><fn xml:id="ch6-fn-heredity">The question whether chromosomes, chondriosomes or chromidia be the true
+        vehicles or transmitters of <q>heredity</q> is not without its analogy to the older problem
+        of whether the pineal gland or the pituitary body were the actual seat and domicile
+        of the soul.</fn>. Altmann invented a new aphorism,
+        <em>Omne granulum e granulo,</em> as a refinement of Virchow's <em>omnis
+        cellula e cellula</em>; and many other histologists, more or less in accord,
+        accepted the chondriosomes as important entities, <em>sui generis,</em>
+        intermediate in grade between the cell itself and its ultimate
+        molecular components. The extreme cytologists of the Munich
+        school, Popoff, Goldschmidt and others, following Richard Hertwig,
+        declaring these structures to be identical with <q>chromidia</q> (under
+        which name Hertwig ranked all extra-nuclear chromatin), would
+        assign them complex functions in maintaining the balance between
+        nuclear and cytoplasmic material; and the <q>chromidial hypothesis,</q>
+        as every reader of recent cytological literature knows, has
+        become a very abstruse and complicated thing<!-- Original: footnote † --><fn xml:id="ch6-fn-dobell">Cf. C. C. Dobell, Chromidia and the Binuclearity Hypotheses; a review and
+        a criticism, <pubtitle>Q.J.M.S.</pubtitle> liii, 279<ndash/>326, 1909; Prenant, A., Les Mitochondries et
+        l'Ergastoplasme, <pubtitle>Journ. de l'Anat. et de la Physiol.</pubtitle> xlvi, pp. 217<ndash/>285, 1910 (both
+        with copious bibliography).</fn>. With the help
+        of the <q>binuclearity hypothesis</q> of Schaudinn and his school, it
+        has given us the chromidial net, the chromidial apparatus, the
+        trophochromidia, idiochromidia, gametochromidia, the protogonoplasm,
+        and many other novel and original conceptions. The
+        names are apt to vary somewhat in significance from one writer
+        to another.
+    </p>
+
+    <!-- Original: Fig. 97, printed on page 285 (PDF 305), within the paragraph above -->
+    <figure xml:id="ch6-figure-chondriosomes">
+        <caption><em>A</em>, <em>B</em>, Chondriosomes in<!-- The i of "in" is damaged (dotless) on the page (PDF 305). --> kidney-cells, prior to and during secretory
+        activity (after Barratt); <em>C</em>, do. in pancreas of frog (after Mathews).</caption>
+        <image source="ch6-figure-1" width="90%">
+            <description>
+                <p>
+                    Three drawings of gland cells, labelled A, B and C. A and B are blocks of
+                    cytoplasm standing on a base line, each with a large round nucleus in the
+                    middle; above the nucleus are scattered dark round granules, and near the
+                    base are rod-shaped or thread-like bodies set upright, parallel to the long
+                    axis of the cell. In A the granules are few and small and the basal rods are
+                    thick; in B the granules are larger and crowded in the upper half and the
+                    basal threads are fine and wavy. C is a single rounded cell with its nucleus
+                    near the base, fine threads running lengthwise through the cytoplasm, and a
+                    cluster of dark granules near its upper end.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The outstanding fact, as it seems to me, is that physiological
+        science has been heavily burdened in this matter, with a jargon
+        of names and a thick cloud of hypotheses; while, from the physical
+        point of view we are tempted to see but little mystery in the
+        whole phenomenon, and to ascribe it, in all probability and in
+        general terms, to the gathering or <q>clumping</q> together, under
+        surface tension, of various constituents of the heterogeneous cell-content,
+        and to the drawing out of these little clumps along the
+        axis of the cell towards one or other of its extremities, in relation
+        to osmotic currents, as these in turn are set up in direct relation
+        <!-- page 287 (PDF 307) -->
+        to the phenomena of surface energy and of adsorption<!-- Original: footnote * --><fn xml:id="ch6-fn-traube">Traube in particular has maintained that in differences of surface-tension
+        we have the origin of the active force productive of osmotic currents, and that
+        herein we find an explanation, or an approach to an explanation, of many phenomena
+        which were formerly deemed peculiarly <q>vital</q> in their character. <q>Die Differenz
+        der Oberflächenspannungen oder der Oberflächendruck eine Kraft darstellt, welche
+        als treibende Kraft der Osmose, an die Stelle des nicht mit dem Oberflächendruck
+        identischen osmotischen Druckes, zu setzen ist, etc.</q> (Oberflächendruck und
+        seine Bedeutung im Organismus, <pubtitle>Pflüger's Archiv</pubtitle>,<!-- The italic v of "Archiv" has the curled form that resembles an r (PDF 307). --> cv, p. 559, 1904.) Cf. also
+        Hardy (<pubtitle>Pr. Phys. Soc.</pubtitle> xxviii, p. 116, 1916), <q>If the surface film of a colloid
+        membrane separating two masses of fluid were to change in such a way as to lower
+        the potential of the water in it, water would enter the region from both sides at
+        once. But if the change of state were to be propagated as a wave of change,
+        starting at one face and dying out at the other face, water would be carried along
+        from one side of the membrane to the other. A succession of such waves would
+        maintain a flow of fluid.</q></fn>. And
+        all this implies that the study of these minute structures, if it
+        teach us nothing else, at least surely and certainly reveals to us
+        the presence of a definite <q>field of force,</q> and a dynamical polarity
+        within the cell.
+    </p>
+
+    <p>
+        Our next and last illustration of the effects of adsorption,
+        which we owe to the investigations of Professor Macallum, is of
+        great importance; for it introduces us to a series of phenomena
+        in regard to which we seem now to stand on firmer ground than
+        in some of the foregoing cases, though we cannot yet consider that
+        the whole story has been told. In our last chapter we were
+        restricted mainly, though not entirely, to a consideration of figures
+        of equilibrium, such as the sphere, the cylinder or the unduloid;
+        and we began at once to find ourselves in difficulties when we were
+        confronted by departures from symmetry, as for instance in the
+        simple case of the ellipsoidal yeast-cell and the production of its
+        bud. We found the cylindrical cell of Spirogyra, with its plane
+        or spherical ends, a comparatively simple matter to understand:
+        but when this uniform cylinder puts out a lateral outgrowth, in
+        the act of conjugation, we have a new and very different system
+        of forces to explain. The analogy of the soap-bubble, or of the
+        simple liquid drop, was apt to lead us to suppose that the surface
+        tension was, on the whole, uniform over the surface of our cell:
+        and that its departures from symmetry of form were therefore
+        likely to be due to variations in external resistance. But if we
+        have been inclined to make such an assumption we must now
+        <!-- page 288 (PDF 308) -->
+        reconsider it, and be prepared to deal with important localised
+        variations in the surface tension of the cell. For, as a matter of
+        fact, the simple case of a perfectly symmetrical drop, with uniform
+        surface, at which adsorption takes place with similar uniformity,
+        is probably rare in physics, and rarer still (if it exist at all) in the
+        fluid or fluid-containing system which we call in biology a cell.
+        We have mostly to do with cells whose general heterogeneity of
+        substance leads to qualitative differences of surface, and hence to
+        varying distributions of surface tension. We must accordingly
+        investigate the case of a cell which displays some definite and
+        regular heterogeneity of its liquid surface, just as Amoeba displays
+        a heterogeneity which is complex, irregular and continually
+        fluctuating in amount and distribution. Such heterogeneity as
+        we are speaking of must be essentially chemical, and the preliminary
+        problem is to devise methods of <q>microchemical</q> analysis,
+        which shall reveal <em>localised</em> accumulations of particular substances
+        within the narrow limits of a cell, in the hope that, their normal
+        effect on surface tension being ascertained, we may then correlate
+        with their presence and distribution the actual indications of
+        varying surface tension which the form or movement of the cell
+        displays. In theory the method is all that we could wish, but in
+        practice we must be content with a very limited application of it:
+        for the substances which may have such action as we are looking
+        for, and which are also actual or possible constituents of the cell,
+        are very numerous, while the means are very seldom at hand to
+        demonstrate their precise distribution and localisation. But in
+        one or two cases we have such means, and the most notable is in
+        connection with the element potassium. As Professor Macallum
+        has shewn, this element can be revealed, in very minute quantities,
+        by means of a certain salt, a nitrite of cobalt and sodium<!-- Original: footnote * --><fn xml:id="ch6-fn-macallum-potassium">On the Distribution of Potassium in animal and vegetable Cells; <pubtitle>Journ. of
+        Physiol.</pubtitle> xxxii, p. 95, 1905.</fn>. This
+        salt penetrates readily into the tissues and into the interior of the
+        cell: it combines with potassium to form a sparingly soluble
+        nitrite of cobalt, sodium and potassium: and this, on subsequent
+        treatment with ammonium sulphide, is converted into a characteristic
+        black precipitate of cobaltic sulphide<!-- Original: footnote † (runs on to p. 289) --><fn xml:id="ch6-fn-microchemistry">The reader will recognise that there is a fundamental difference, and contrast,
+        <!-- footnote continues at the foot of page 289 (PDF 309) -->
+        between such experiments as these of Professor Macallum's and the ordinary
+        staining processes of the histologist. The latter are (as a general rule) purely
+        empirical,<!-- The page sets a short raised mark after "purely" at the line end, perhaps a hyphen; read as the space of "purely empirical" (PDF 309). --> while the former endeavour to reveal the true microchemistry of the
+        cell. <q>On peut dire que la microchimie n'est encore qu'à la période d'essai, et
+        que l'avenir de l'histologie et spécialement de la cytologie est tout entier dans la
+        microchimie</q> (Prenant, A., Méthodes et résultats de la Microchimie, <pubtitle>Journ. de
+        l'Anat. et de la Physiol.</pubtitle> xlvi, pp. 343<ndash/>404, 1910).</fn>.
+    </p>
+
+    <!-- page 289 (PDF 309) -->
+    <p>
+        By this means Macallum demonstrated some years ago the
+        unexpected presence of accumulations of potassium (i.e. of chloride
+        or other salts of potassium) localised in particular parts of various
+        cells, both solitary cells and tissue cells; and he arrived at the
+        conclusion that the localised accumulations in question were
+        simply evidences of <em>concentration</em> of the dissolved potassium salts,
+        formed and localised in accordance with the Gibbs-Thomson law.
+        In other words, these accumulations, occurring as they actually do
+        in connection with various boundary surfaces, are evidence, when
+        they appear irregularly distributed over such a surface, of inequalities
+        in its surface tension<!-- Original: footnote * --><fn xml:id="ch6-fn-macallum-address">Cf. Macallum, Presidential Address, Section I, <pubtitle>Brit. Ass. Rep.</pubtitle> (Sheffield),
+        1910, p. 744.</fn>; and we may safely take it that
+        our potassium salts, like inorganic substances in general, tend to
+        <em>raise</em> the surface tension, and will therefore be found concentrating
+        at a portion of the surface whose tension is weak<!-- Original: footnote † --><fn xml:id="ch6-fn-corollary">In accordance with a simple <em>corollary</em> to the Gibbs-Thomson law.</fn>.
+    </p>
+
+    <p>
+        In Professor Macallum's figure (<xref ref="ch6-figure-potassium" text="custom">Fig. 98</xref>, 1) of the little green
+        alga Pleurocarpus, we see that one side of the cell is beginning to
+        bulge out in<!-- The n of "in" carries a damaged mark on the page (PDF 309). --> a wide convexity. This bulge is, in the first place,
+        a sign of weakened surface tension on one side of the cell, which as
+        a whole had hitherto been a symmetrical cylinder; in the second
+        place, we see that the bulging area corresponds to the position of
+        a great concentration of the potassic salt; while in the third place,
+        from the physiological point of view, we call the phenomenon
+        the first stage in the process of conjugation. In <xref ref="ch6-figure-potassium" text="custom">Fig. 98</xref>, 2, of
+        Mesocarpus (a close ally of Spirogyra), we see the same phenomenon
+        admirably exemplified in a later stage. From the adjacent cells
+        distinct outgrowths are being emitted, where the surface tension has
+        been weakened: just as the glass-blower warms and softens a small
+        part of his tube to blow out the softened area into a bubble or
+        diverticulum; and in our Mesocarpus cells (besides a certain
+        amount of potassium rendered visible over the boundary which
+        <!-- page 290 (PDF 310) -->
+        separates the green protoplasm from the cell-sap), there is a very
+        large accumulation precisely at the point where the tension of the
+        originally cylindrical cell is weakening to produce the bulge.
+        But in a still later stage, when the boundary between the two
+        conjugating cells is lost and the cytoplasm of the two cells becomes
+        fused together, then the signs of potassic concentration quickly
+        disappear, the salt becoming generally diffused through the now
+        symmetrical and spherical <q>zygospore.</q>
+    </p>
+
+    <!-- Original: Fig. 98, printed on page 290 (PDF 310) -->
+    <figure xml:id="ch6-figure-potassium">
+        <caption>Adsorptive concentration of potassium salts in (1) cell of <em>Pleurocarpus</em>
+        about to conjugate; (2) conjugating cells of <em>Mesocarpus</em>; (3) sprouting spores
+        of <em>Equisetum</em>. (After Macallum.)</caption>
+        <image source="ch6-figure-2" width="90%">
+            <description>
+                <p>
+                    Three drawings, numbered 1 to 3 from left to right. 1: a long, slightly
+                    curved cylindrical cell, drawn with a double outer wall, whose granular
+                    contents are dotted with dark specks and a few small open circles; a large
+                    black mass lies against one side of the cell, near its upper end, where the
+                    wall begins to bulge. 2: four rectangular cells of two adjacent filaments,
+                    in two columns, with mottled dark contents; the cells of the two columns are
+                    joined by short outgrowths across the gap between them, and black masses lie
+                    where the outgrowths meet. 3: two rounded spores, one above the other, each
+                    divided by a curved partition into a larger and a smaller cell; in the upper
+                    spore the smaller cell's outer wall is black, and in the lower spore the
+                    smaller cell has grown out into a long, thin, densely dotted root-hair.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        In a spore of Equisetum (<xref ref="ch6-figure-potassium" text="custom">Fig. 98</xref>, 3), while it is still a single cell,
+        no localised concentration of potassium is to be discerned; but as
+        soon as the spore has divided, by an internal partition, into two
+        cells, the potassium salt is found to be concentrated in the smaller
+        one, and especially towards its outer wall, which is marked by a
+        pronounced convexity. And as this convexity (which corresponds
+        to one pole of the now asymmetrical, or quasi-ellipsoidal spore)
+        grows out into the root-hair, the potassium salt accompanies its
+        growth, and is concentrated under its wall. The concentration is,
+        <!-- page 291 (PDF 311) -->
+        accordingly, a concomitant of the diminished surface tension which
+        is manifested in the altered configuration of the system.
+    </p>
+
+    <p>
+        In the case of ciliate or flagellate cells, there is to be found a
+        characteristic accumulation of potassium at and near the base of<!-- The f of "of" is broken on the page (PDF 311). -->
+        the cilia. The relation of ciliary movement to surface tension
+        lies beyond our range, but the fact which we have just mentioned
+        throws light upon the frequent or general presence of a little
+        protuberance of the cell-surface just where a flagellum is given
+        off (cf. p. 247<!-- XREF: ch5, page 247 (PDF 267), the passage on the base of the flagellum and the salient point or ridge from which cilia arise (near Fig. 73, Fig. 75) -->), and of a little projecting ridge or fillet at the base
+        of an isolated row of cilia, such as we find in Vorticella.
+    </p>
+
+    <p>
+        Yet another of Professor Macallum's demonstrations, though
+        its interest is mainly physiological, will help us somewhat further
+        to comprehend what is implied in our phenomenon. In a normal
+        cell of Spirogyra, a concentration of potassium is revealed along
+        the whole surface of the spiral coil of chlorophyll-bearing, or
+        <q>chromatophoral,</q> protoplasm, the rest of the cell being wholly
+        destitute of the former substance: the indication being that, at
+        this particular boundary, between chromatophore and cell-sap,
+        the surface tension is small in comparison with any other interfacial
+        surface within the system.
+    </p>
+
+    <p>
+        Now as Macallum points out, the presence of potassium is
+        known to be a factor, in connection with the chlorophyll-bearing
+        protoplasm, in the synthetic production of starch from <m>\mathrm{CO}_2</m> under
+        the influence of sunlight. But we are left in some doubt as to
+        the consecutive order of the phenomena. For the lowered surface
+        tension, indicated by the presence of the potassium, may be
+        itself a cause of the carbohydrate synthesis: while on the other
+        hand, this synthesis may be attended by the production of substances
+        (e.g. formaldehyde) which lower the surface tension, and
+        so conduce to the concentration of potassium. All we know for
+        certain is that the several phenomena are associated with one
+        another, as apparently inseparable parts or inevitable concomitants
+        of a certain complex action.
+    </p>
+
+    <p>
+        And now to return, for a moment, to the question of cell-form.
+        When we assert that the form of a cell (in the absence of mechanical
+        pressure) is essentially dependent on surface tension, and even when
+        we make the preliminary assumption that protoplasm is essentially
+        <!-- page 292 (PDF 312) -->
+        a fluid, we are resting our belief on a general consensus of evidence,
+        rather than on compliance with any one crucial definition. The
+        simple fact is that the agreement of cell-forms with the forms
+        which physical experiment and mathematical theory assign to
+        liquids under the influence of surface tension, is so frequently and
+        often so typically manifested, that we are led, or driven, to accept
+        the surface tension hypothesis as generally applicable and as
+        equivalent to a universal law. The occasional difficulties or
+        apparent exceptions are such as call for further enquiry, but fall
+        short of throwing doubt upon our hypothesis. Macallum's
+        researches introduce a new element of certainty, a <q>nail in a sure
+        place,</q> when they demonstrate that, in certain movements or
+        changes of form which we should naturally attribute to weakened
+        surface tension, a chemical concentration which would naturally
+        accompany such weakening actually takes place. They further
+        teach us that in the cell a chemical heterogeneity may exist of
+        a very marked kind, certain substances being accumulated here
+        and absent there, within the narrow bounds of the system.
+    </p>
+
+    <p>
+        Such localised accumulations can as yet only be demonstrated
+        in the case of a very few substances, and of a single one in particular;
+        and these are substances whose presence does not produce,
+        but whose concentration tends to follow, a weakening of surface
+        tension. The physical cause of the localised inequalities of surface
+        tension remains unknown. We may assume, if we please, that it
+        is due to the prior accumulation, or local production, of chemical
+        bodies which would have this direct effect; though we are by
+        no means limited to this hypothesis.
+    </p>
+
+    <p>
+        But in spite of some remaining difficulties and uncertainties,
+        we have arrived at the conclusion, as regards unicellular organisms,
+        that not only their general configuration but also <em>their departures
+        from symmetry</em> may be correlated with the molecular forces
+        manifested in their fluid or semi-fluid surfaces.
     </p>
 </chapter>
