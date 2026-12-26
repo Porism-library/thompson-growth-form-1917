@@ -2,7 +2,1106 @@
 <!-- Original: XVII. On the theory of transformations, or the comparison of related forms -->
 <chapter xml:id="ch17" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On the theory of transformations, or the comparison of related forms</title>
+
+    <!-- page 719 (PDF 739) -->
+    <!-- The heading's footnote (*) is hung on the first words of the chapter: PreTeXt allows no footnote in a title. -->
     <p>
-        Not yet transcribed (printed pages 719-777).
+        In the foregoing chapters<!-- Original: footnote * (on the chapter heading) --><fn xml:id="ch17-fn-reprinted">Reprinted, with some changes and additions, from a paper in the <pubtitle>Trans. Roy. Soc. Edin.</pubtitle> l, pp. 857<ndash/>95, 1915.</fn> of this book we have attempted to study the inter-relations of growth and form, and the part which certain of the physical forces play in this complex interaction; and, as part of the same enquiry, we have tried in comparatively simple cases to use mathematical methods and mathematical terminology in order to describe and define the forms of organisms. We have learned in so doing that our own study of organic form, which we call by Goethe's name of Morphology, is but a portion of that wider Science of Form which deals with the forms assumed by matter under all aspects and conditions, and, in a still wider sense, with forms which are theoretically imaginable.
+    </p>
+    <p>
+        The study of form may be descriptive merely, or it may become analytical. We begin by describing the shape of an object in the simple words of common speech: we end by defining it in the precise language of mathematics; and the one method tends to follow the other in strict scientific order and historical continuity. Thus, for instance, the form of the earth, of a raindrop or a rainbow, the shape of the hanging chain, or the path of a stone thrown up into the air, may all be described, however inadequately, in common words; but when we have learned to comprehend and to define the sphere, the catenary, or the parabola, we have made a wonderful and perhaps a manifold advance. The mathematical definition of a <q>form</q> has a quality of precision which was quite lacking in our earlier stage of mere description; it is expressed in few words, or in still briefer symbols, and these
+        <!-- page 720 (PDF 740) -->
+        words or symbols are so pregnant with meaning that thought itself is economised; we are brought by means of it in touch with Galileo's aphorism (as old as Plato, as old as Pythagoras, as old perhaps as the wisdom of the Egyptians), that <q>the Book of Nature is written in characters of Geometry.</q>
+    </p>
+    <p>
+        Next, we soon reach through mathematical analysis to mathematical synthesis; we discover homologies or identities which were not obvious before, and which our descriptions obscured rather than revealed: as for instance, when we learn that, however we hold our chain, or however we fire our bullet, the contour of the one or the path of the other is always mathematically homologous. Lastly, and this is the greatest gain of all, we pass quickly and easily from the mathematical conception of form in its statical aspect to form in its dynamical relations: we pass from the conception of form to an understanding of the forces which gave rise to it; and in the representation of form and in the comparison of kindred forms, we see in the one case a diagram of forces in equilibrium, and in the other case we discern the magnitude and the direction of the forces which have sufficed to convert the one form into the other. Here, since a change of material form is only effected by the movement of matter, we have once again the support of the schoolman's and the philosopher's axiom, <em>Ignorato motu, ignoratur Natura.</em><!-- As printed: a closing double quotation mark with no opening one. --><rq/>
+    </p>
+    <!-- A wider space separates the paragraphs here in the original. -->
+    <p>
+        In the morphology of living things the use of mathematical methods and symbols has made slow progress; and there are various reasons for this failure to employ a method whose advantages are so obvious in the investigation of other physical forms. To begin with, there would seem to be a psychological reason lying in the fact that the student of living things is by nature and training an observer of concrete objects and phenomena, and the habit of mind which he possesses and cultivates is alien to that of the theoretical mathematician. But this is by no means the only reason; for in the kindred subject of mineralogy, for instance, crystals were still treated in the days of Linnaeus as wholly within the province of the naturalist, and were described by him after the simple methods in use for animals and plants: but as soon as Haüy showed the application of mathematics to
+        <!-- page 721 (PDF 741) -->
+        the description and classification of crystals, his methods were immediately adopted and a new science came into being.
+    </p>
+    <p>
+        A large part of the neglect and suspicion of mathematical methods in organic morphology is due (as we have partly seen in <xref ref="ch1" text="custom">our opening chapter</xref>) to an ingrained and deep-seated belief that even when we seem to discern a regular mathematical figure in an organism, the sphere, the hexagon, or the spiral which we so recognise merely resembles, but is never entirely explained by, its mathematical analogue; in short, that the details in which the figure differs from its mathematical prototype are more important and more interesting than the features in which it agrees, and even that the peculiar aesthetic pleasure with which we regard a living thing is somehow bound up with the departure from mathematical regularity which it manifests as a peculiar attribute of life. This view seems to me to involve a misapprehension. There is no such essential difference between these phenomena of organic form and those which are manifested in portions of inanimate matter<!-- Original: footnote * --><fn xml:id="ch17-fn-bergson">M. Bergson repudiates, with peculiar confidence, the application of mathematics to biology. (Cf. <pubtitle>Creative Evolution</pubtitle>, p. 21, <q>Calculation touches, at most, certain phenomena of organic destruction. Organic creation, on the contrary, the evolutionary phenomena which properly constitute life, we cannot in any way subject to a mathematical treatment.</q><!-- As printed: the parenthesis is not closed. --></fn>. No chain hangs in a perfect catenary and no raindrop is a perfect sphere: and this for the simple reason that forces and resistances other than the main one are inevitably at work. The same is true of organic form, but it is for the mathematician to unravel the conflicting forces which are at work together. And this process of investigation may lead us on step by step to new phenomena, as it has done in physics, where sometimes a knowledge of form leads us to the interpretation of forces, and at other times a knowledge of the forces at work guides us towards a better insight into form. I would illustrate this by the case of the earth itself. After the fundamental advance had been made which taught us that the world was round, Newton showed that the forces at work upon it must lead to its being imperfectly spherical, and in the course of time its oblate spheroidal shape was actually verified. But now, in turn, it has been shown that its form is still more complicated, and the next step will be to seek for the forces that have deformed the oblate spheroid.
+    </p>
+    <!-- page 722 (PDF 742) -->
+    <p>
+        The organic forms which we can define, more or less precisely, in mathematical terms, and afterwards proceed to explain and to account for in terms of force, are of many kinds, as we have seen: but nevertheless they are few in number compared with Nature's all but infinite variety. The reason for this is not far to seek. The living organism represents, or occupies, a field of force which is never simple, and which as a rule is of immense complexity. And just as in the very simplest of actual cases we meet with a departure from such symmetry as could only exist under conditions of <em>ideal</em> simplicity, so do we pass quickly to cases where the interference of numerous, though still perhaps very simple, causes leads to a resultant which lies far beyond our powers of analysis. Nor must we forget that the biologist is much more exacting in his requirements, as regards form, than the physicist; for the latter is usually content with either an ideal or a general description of form, while the student of living things must needs be specific. The physicist or mathematician can give us perfectly satisfying expressions for the form of a wave, or even of a heap of sand; but we never ask him to define the form of any particular wave of the sea, nor the actual form of any mountain-peak or hill<!-- Original: footnote *, running on to p. 723 --><fn xml:id="ch17-fn-minot">In this there lies a certain justification for a saying of Minot's, of the greater part of which, nevertheless, I am heartily inclined to disapprove. <q>We biologists,</q> he says, <q>cannot deplore too frequently or too emphatically the great mathematical delusion by which men often of great if limited ability have been misled into becoming advocates of an erroneous conception of accuracy. The delusion is that no science is accurate until its results can be expressed mathematically. The error comes from the assumption that mathematics can express complex relations. Unfortunately mathematics have a very limited scope, and are based upon a few extremely rudimentary experiences, which we make as very little children and of which no adult has any recollection. The fact that from this basis men of genius have evolved wonderful methods of dealing with numerical relations should not blind us to another fact, namely, that the observational basis of mathematics is, psychologically speaking, very minute compared with the observational basis of even a single minor branch of biology....While therefore here and there the mathematical methods may aid us, <em>we need a kind and degree of accuracy of which mathematics is absolutely incapable</em>....With human minds constituted as they actually are, we cannot anticipate that there will ever be a mathematical expression for any organ or even a single cell, although formulae will continue to be useful for dealing now and then with isolated details...</q> (<em>op. cit.</em>, p. 19, 1911). It were easy to discuss and criticise these sweeping assertions, which perhaps had their origin and parentage in an <em>obiter dictum</em> of Huxley's, to the effect that <q>Mathematics is that study which knows nothing of observation, nothing of experiment, <!-- the footnote continues on page 723 (PDF 743) --> nothing of induction, nothing of causation</q> (<em>cit.</em> Cajori, <pubtitle>Hist of Elem. Mathematics</pubtitle>, p. 283). But Gauss called mathematics <q>a science of the eye</q>; and Sylvester assures us that <q>most, if not all, of the great ideas of modern mathematics have had their origin in observation</q> (<pubtitle>Brit. Ass. Address</pubtitle>, 1869, and <pubtitle>Laws of Verse</pubtitle>, p. 120, 1870).</fn>.
+    </p>
+    <!-- page 723 (PDF 743) -->
+    <p>
+        For various reasons, then, there are a vast multitude of organic forms which we are unable to account for, or to define, in mathematical terms; and this is not seldom the case even in forms which are apparently of great simplicity and regularity. The curved outline of a leaf, for instance, is such a case; its ovate, lanceolate, or cordate shape is apparently very simple, but the difficulty of finding for it a mathematical expression is very great indeed. To define the complicated outline of a fish, for instance, or of a vertebrate skull, we never even seek for a mathematical formula.
+    </p>
+    <p>
+        But in a very large part of morphology, our essential task lies in the comparison of related forms rather than in the precise definition of each; and the <em>deformation</em> of a complicated figure may be a phenomenon easy of comprehension, though the figure itself have to be left unanalysed and undefined. This process of comparison, of recognising in one form a definite permutation or <em>deformation</em> of another, apart altogether from a precise and adequate understanding of the original <q>type</q> or standard of comparison, lies within the immediate province of mathematics, and finds its solution in the elementary use of a certain method of the mathematician. This method is the Method of Co-ordinates, on which is based the Theory of Transformations.
+    </p>
+    <p>
+        I imagine that when Descartes conceived the method of co-ordinates, as a generalisation from the proportional diagrams of the artist and the architect, and long before the immense possibilities of this analysis could be foreseen, he had in mind a very simple purpose; it was perhaps no more than to find a way of translating the <em>form</em> of a curve into <em>numbers</em> and into <em>words</em>. This is precisely what we do, by the method of co-ordinates, every time we study a statistical curve; and conversely, we translate numbers into form whenever we <q>plot a curve</q> to illustrate a table of mortality, a rate of growth, or the daily variation of temperature or barometric pressure. In precisely the same way it is possible to inscribe in a net of rectangular co-ordinates the outline, for instance, of a fish, and so to translate
+        <!-- page 724 (PDF 744) -->
+        it into a table of numbers, from which again we may at pleasure reconstruct the curve.
+    </p>
+    <p>
+        But it is the next step in the employment of co-ordinates which is of special interest and use to the morphologist; and this step consists in the alteration, or <q>transformation,</q> of our system of co-ordinates and in the study of the corresponding transformation of the curve or figure inscribed in the co-ordinate network.
+    </p>
+    <p>
+        Let us inscribe in a system of Cartesian co-ordinates the outline of an organism, however complicated, or a part thereof: such as a fish, a crab, or a mammalian skull. We may now treat this complicated figure, in general terms, as a function of <m>x</m>, <m>y</m>. If we submit our rectangular system to <q>deformation,</q> on simple and recognised lines, altering, for instance, the direction of the axes, the ratio of <m>x/y</m>, or substituting for <m>x</m> and <m>y</m> some more complicated expressions, then we shall obtain a new system of co-ordinates, whose deformation from the original type the inscribed figure will precisely follow. In other words, we obtain a new figure, which represents the old figure <em>under strain</em>, and is a function of the new co-ordinates in precisely the same way as the old figure was of the original co-ordinates <m>x</m> and <m>y</m>.
+    </p>
+    <p>
+        The problem is closely akin to that of the cartographer who transfers identical data to one projection or another; and whose object is to secure (if it be possible) a complete correspondence, <em>in each small unit of area</em>, between the one representation and the other. The morphologist will not seek to draw his organic forms in a new and artificial projection; but, in the converse aspect of the problem, he will inquire whether two different but more or less obviously related forms can be so analysed and interpreted that each may be shown to be a transformed representation of the other. This once demonstrated, it will be a comparatively easy task (in all probability) to postulate the direction and magnitude of the force capable of effecting the required transformation. Again, if such a simple alteration of the system of forces can be proved adequate to meet the case, we may find ourselves able to dispense with many widely current and more complicated hypotheses of biological causation. For it is a maxim in physics that an effect ought not to be ascribed to
+        <!-- page 725 (PDF 745) -->
+        the joint operation of many causes if few are adequate to the production of it: <em>Frustra fit per plura, quod fieri potest per pauciora.</em>
+    </p>
+    <!-- A wider space separates the paragraphs here in the original. -->
+    <p>
+        It is evident that by the combined action of appropriate forces any material form can be transformed into any other: just as out of a <q>shapeless</q> mass of clay the potter or the sculptor models his artistic product; or just as we attribute to Nature herself the power to effect the gradual and successive transformation of the simplest into the most complex organism. In like manner it is possible, at least theoretically, to cause the outline of any closed curve to appear as a projection of any other whatsoever. But we need not let these theoretical considerations deter us from our method of comparison of <em>related</em> forms. We shall strictly limit ourselves to cases where the transformation necessary to effect a comparison shall be of a simple kind, and where the transformed, as well as the original, co-ordinates shall constitute an harmonious and more or less symmetrical system. We should fall into deserved and inevitable confusion if, whether by the mathematical or any other method, we attempted to compare organisms separated far apart in Nature and in zoological classification. We are limited, not by the nature of our method, but by the whole nature of the case, to the comparison of organisms such as are manifestly related to one another and belong to the same zoological class.
+    </p>
+    <p>
+        Our inquiry lies, in short, just within the limits which Aristotle himself laid down when, in defining a <q>genus,</q> he showed that (apart from those superficial characters, such as colour, which he called <q>accidents</q>) the essential differences between one <q>species</q> and another are merely differences of proportion, of relative magnitude, or (as he phrased it) of <q>excess and defect.</q> <q>Save only for a difference in the way of excess or defect, the parts are identical in the case of such animals as are of one and the same genus; and by <sq>genus</sq> I mean, for instance, Bird or Fish.</q> And again: <q>Within the limits of the same genus, as a general rule, most of the parts exhibit differences...in the way of multitude or fewness, magnitude or parvitude, in short, in the way of excess or defect. For <sq>the more</sq> and <sq>the less</sq> may be represented as
+        <!-- page 726 (PDF 746) -->
+        <sq>excess</sq> and <sq>defect.</sq></q><!-- Original: footnote *, its mark printed inside the quotation marks, before the full stop ("defect*.'"); PreTeXt allows no fn in q --><fn xml:id="ch17-fn-historia"><pubtitle>Historia Animalium</pubtitle> i, 1.</fn> It is precisely this difference of relative magnitudes, this Aristotelian <q>excess and defect</q> in the case of form, which our co-ordinate method is especially adapted to analyse, and to reveal and demonstrate as the main cause of what (again in the Aristotelian sense) we term <q>specific</q> differences.
+    </p>
+    <p>
+        The applicability of our method to particular cases will depend upon, or be further limited by, certain practical considerations or qualifications. Of these the chief, and indeed the essential, condition is, that the form of the entire structure under investigation should be found to vary in a more or less uniform manner, after the fashion of an approximately homogeneous and isotropic body. But an imperfect isotropy, provided always that some <q>principle of continuity</q> run through its variations, will not seriously interfere with our method; it will only cause our transformed co-ordinates to be somewhat less regular and harmonious than are those, for instance, by which the physicist depicts the motions of a perfect fluid or a theoretic field of force in a uniform medium.
+    </p>
+    <p>
+        Again, it is essential that our structure vary in its entirety, or at least that <q>independent variants</q> should be relatively few. That independent variations occur, that localised centres of diminished or exaggerated growth will now and then be found, is not only probable but manifest; and they may even be so pronounced as to appear to constitute new formations altogether. Such independent variants as these Aristotle himself clearly recognised: <q>It happens further that some have parts that others have not; for instance, some [birds] have spurs and others not, some have crests, or combs, and others not; but, as a general rule, most parts and those that go to make up the bulk of the body are either identical with one another, or differ from one another in the way of contrast and of excess and defect. For <sq>the more</sq> and <sq>the less</sq> may be represented as <sq>excess</sq> or <sq>defect.</sq></q>
+    </p>
+    <p>
+        If, in the evolution of a fish, for instance, it be the case that its several and constituent parts<mdash/>head, body, and tail, or this fin and that fin<mdash/>represent so many independent variants, then our co-ordinate system will at once become too complex to be intelligible; we shall be making not one comparison but several
+        <!-- page 727 (PDF 747) -->
+        separate comparisons, and our general method will be found inapplicable. Now precisely this independent variability of parts and organs<mdash/>here, there, and everywhere within the organism<mdash/>would appear to be implicit in our ordinary accepted notions regarding variation; and, unless I am greatly mistaken, it is precisely on such a conception of the easy, frequent, and normal independent variability of parts that our conception of the process of natural selection is fundamentally based. For the morphologist, when comparing one organism with another, describes the differences between them point by point, and <q>character</q> by <q>character.</q><!-- Original: footnote *, its mark printed inside the quotation marks, before the full stop; PreTeXt allows no fn in q --><fn xml:id="ch17-fn-supra714">Cf. <em>supra</em>, p. 714<!-- XREF: ch16, page 714 (PDF 734) -->.</fn> If he is from time to time constrained to admit the existence of <q>correlation</q> between characters (as a hundred years ago Cuvier first showed the way), yet all the while he recognises this fact of correlation somewhat vaguely, as a phenomenon due to causes which, except in rare instances, he can hardly hope to trace; and he falls readily into the habit of thinking and talking of evolution as though it had proceeded on the lines of his own descriptions, point by point, and character by character<!-- Original: footnote † --><fn xml:id="ch17-fn-osborn">Cf. Osborn, H. F., On the Origin of Single Characters, as observed in fossil and living Animals and Plants, <pubtitle>Amer. Nat.</pubtitle> xlix, pp. 193<ndash/>239, 1915 (and other papers); <em>ibid.</em> p. 194, <q>Each individual is composed of a vast number of somewhat similar new or old characters, each character has its independent and separate history, each character is in a certain stage of evolution, each character is correlated with the other characters of the individual....The real problem has always been that of the origin and development of characters. Since the <pubtitle>Origin of Species</pubtitle> appeared, the terms variation and variability have always referred to single characters; if a species is said to be variable, we mean that a considerable number of the single characters or groups of characters of which it is composed are variable,</q> etc.</fn>.
+    </p>
+    <p>
+        But if, on the other hand, diverse and dissimilar fishes can be referred as a whole to identical functions of very different co-ordinate systems, this fact will of itself constitute a proof that variation has proceeded on definite and orderly lines, that a comprehensive <q>law of growth</q> has pervaded the whole structure in its integrity, and that some more or less simple and recognisable system of forces has been at work. It will not only show how real and deep-seated is the phenomenon of <q>correlation,</q> in regard to form, but it will also demonstrate the fact that a correlation which had seemed too complex for analysis or
+        <!-- page 728 (PDF 748) -->
+        comprehension is, in many cases, capable of very simple graphic expression. This, after many trials, I believe to be in general the case, bearing always in mind that the occurrence of independent or localised variations must often be considered.
+    </p>
+    <!-- Original: the next paragraph is set in small type. -->
+    <p>
+        We are dealing in this chapter with the forms of related organisms, in order to shew that the differences between them are as a general rule simple and symmetrical, and just such as might have been brought about by a slight and simple change in the system of forces to which the living and growing organism was exposed. Mathematically speaking, the phenomenon is identical with one met with by the geologist, when he finds a bed of fossils squeezed flat or otherwise symmetrically deformed by the pressures to which they, and the strata which contain them, have been subjected. In the first step towards fossilisation, when the body of a fish or shellfish is silted over and buried, we may take it that the wet sand or mud exercises, approximately, a hydrostatic pressure<mdash/>that is to say a pressure which is uniform in all directions, and by which the form of the buried object will not be appreciably changed. As the strata consolidate and accumulate, the fossil organisms which they contain will tend to be flattened by the vast superincumbent load, just as the stratum which contains them will also be compressed and will have its molecular arrangement more or less modified<!-- Original: footnote * --><fn xml:id="ch17-fn-sorby">Cf. Sorby, <pubtitle>Quart. Journ. Geol. Soc.</pubtitle> (<em>Proc.</em>), 1879, p. 88.</fn>. But the deformation due to direct vertical pressure in a horizontal stratum is not nearly so striking as are the deformations produced by the oblique or shearing stresses to which inclined and folded strata have been exposed, and by which their various <q>dislocations</q> have been brought about. And especially in mountain regions, where these dislocations are especially numerous and complicated, the contained fossils are apt to be so curiously and yet so symmetrically deformed (usually by a simple shear) that they may easily be interpreted as so many distinct and separate <q>species.</q><!-- Original: footnote †, its mark printed inside the quotation marks, before the full stop; PreTeXt allows no fn in q --><fn xml:id="ch17-fn-dorbigny">Cf. D'Orbigny, Alc., <pubtitle>Cours élém. de Paléontologie</pubtitle>, etc., i, pp. 144<ndash/>148, 1849; see also Sharpe, Daniel, On Slaty Cleavage, <pubtitle>Q.J.G.S.</pubtitle> iii, p. 74, 1847.</fn> A great number of described species, and here and there a new genus (as the genus Ellipsolithes for an obliquely deformed Goniatite or Nautilus) are said to rest on no other foundation<!-- Original: footnote ‡ --><fn xml:id="ch17-fn-ammonites">Thus <em>Ammonites erugatus</em>, when compressed, has been described as <em>A. planorbis</em>: cf. Blake, J. F., <pubtitle>Phil. Mag.</pubtitle> (5), vi, p. 260, 1878. Wettstein has shewn that several species of the fish-genus <em>Lepidopus</em> have been based on specimens artificially deformed in various ways: Ueber die Fischfauna des Tertiären Glarnerschiefers, <pubtitle>Abh. Schw. Palaeont. Gesellsch.</pubtitle> xiii, 1886 (see especially pp. 23<ndash/>38, pl. i). The whole subject, interesting as it is, has been little studied: both Blake and Wettstein deal with it mathematically.</fn>.
+    </p>
+    <!-- A wider space separates the paragraphs here in the original. -->
+    <p>
+        If we begin by drawing a net of rectangular equidistant co-ordinates (about the axes <m>x</m> and <m>y</m>), we may alter or <em>deform</em> this
+        <!-- page 729 (PDF 749) -->
+        network in various ways, several of which are very simple indeed. Thus (1) we may alter the dimensions of our system, extending it along one or other axis, and so converting each little square into a corresponding and directly proportionate oblong (<xref ref="ch17-figure-353"/>). It follows that any figure which we may have inscribed in the original net, and which we transfer to the new, will thereby be <em>deformed</em> in strict proportion to the deformation of the entire configuration, being still defined by corresponding points in the network and being throughout in conformity with the original figure. For instance, a circle inscribed in the original <q>Cartesian</q> net will now, after extension in the <m>y</m>-direction, be found elongated
+        <!-- page 730 (PDF 750) -->
+        into an ellipse. In elementary mathematical language, for the original <m>x</m> and <m>y</m> we have substituted <m>x_1</m> and <m>cy_1</m>, and the equation to our original circle, <m>x^2 + y^2 = a^2</m>, becomes that of the ellipse, <m>x_1^2 + c^2 y_1^2 = a^2</m>.
+    </p>
+
+    <!-- Figures of p. 729 (PDF 749) -->
+    <!-- Original: Fig. 352 -->
+    <figure xml:id="ch17-figure-352">
+        <caption/>
+        <image source="ch17-figure-352" width="49%">
+            <description>
+                <p>A square network of rectangular co-ordinates, five squares by five, with axes labelled O, X and Y, in which a circle is inscribed, touching the four sides of the net.</p>
+            </description>
+        </image>
+    </figure>
+    <!-- Original: Fig. 353 -->
+    <figure xml:id="ch17-figure-353">
+        <caption/>
+        <image source="ch17-figure-353" width="35%">
+            <description>
+                <p>The same network extended vertically, so that each square becomes an upright oblong; the axes are labelled O, <m>\mathrm{X}_1</m> and <m>\mathrm{Y}_1</m>, and the inscribed circle has become an upright ellipse.</p>
+            </description>
+        </image>
+    </figure>
+    <!-- Original: Fig. 354 -->
+    <figure xml:id="ch17-figure-354">
+        <caption/>
+        <image source="ch17-figure-354" width="52%">
+            <description>
+                <p>Three cannon-bones, lettered A, B and C, each drawn in a rectangular network with axes O, X and Y. A, the broadest, is the ox's; B, narrower, the sheep's; C, narrowest and most slender, the giraffe's. Each network has the same number of rows, its columns narrowed in proportion to the bone.</p>
+            </description>
+        </image>
+    </figure>
+    <!-- Original: Fig. 355 -->
+    <figure xml:id="ch17-figure-355">
+        <caption/>
+        <image source="ch17-figure-355" width="26%">
+            <description>
+                <p>A rectangular network whose rows grow taller from the bottom upwards, the ordinates increasing logarithmically.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        If I draw the cannon-bone of an ox (<xref ref="ch17-figure-354"/>, A), for instance, within a system of rectangular co-ordinates, and then transfer the same drawing, point for point, to a system in which for the <m>x</m> of the original diagram we substitute <m>x' = 2x/3</m>, we obtain a drawing (B) which is a very close approximation to the cannon-bone of the sheep. In other words, the main (and perhaps the only) difference between the two bones is simply that that of the sheep is elongated, along the vertical axis, as compared with that of the ox in the relation of <m>3/2</m>. And similarly, the long slender cannon-bone of the giraffe (C) is referable to the same identical type, subject to a reduction of breadth, or increase of length, corresponding to <m>x'' = x/3</m>.
+    </p>
+    <p>
+        (2) The second type is that where extension is not equal or uniform at all distances from the origin: but grows greater or less, as, for instance, when we stretch a <em>tapering</em> elastic band. In such cases, as I have represented it in <xref ref="ch17-figure-355"/>, the ordinate increases logarithmically, and for <m>y</m> we substitute <m>\epsilon^y</m>. It is obvious that this logarithmic extension may involve both abscissae and ordinates, <m>x</m> becoming <m>\epsilon^x</m>, while <m>y</m> becomes <m>\epsilon^y</m>. The circle in our original figure is now deformed into some such shape as that of <xref ref="ch17-figure-356"/>. This method of deformation is a common one, and will often be of use to us in our comparison of organic forms.
+    </p>
+    <p>
+        (3) Our third type is the <q>simple shear,</q> where the rectangular co-ordinates become <q>oblique,</q> their axes being inclined to one another at a certain angle <m>\omega</m>. Our original rectangle now becomes such a figure as that of <xref ref="ch17-figure-357"/>. The system may now be described in terms of the oblique axes <m>X</m>, <m>Y</m>; or may be directly referred to new rectangular co-ordinates <m>\xi</m>, <m>\eta</m> by the simple transposition <m>x = \xi - \eta \cot\omega</m>, <m>y = \eta \operatorname{cosec}\omega</m>.
+    </p>
+    <p>
+        (4) Yet another important class of deformations may be represented by the use of radial co-ordinates, in which one set of lines are represented as radiating from a point or <q>focus,</q> while the other set are transformed into circular arcs cutting the radii orthogonally. These radial co-ordinates are especially applicable
+        <!-- page 731 (PDF 751) -->
+        to cases where there exists (either within or without the figure) some part which is supposed to suffer no deformation; a simple illustration is afforded by the diagrams which illustrate the flexure of a beam (<xref ref="ch17-figure-358"/>). In biology these co-ordinates will be especially applicable in cases where the growing structure includes a <q>node,</q> or point where growth is absent or at a minimum; and about which node the rate of growth may be assumed to increase symmetrically. Precisely such a case is furnished us in a leaf of an ordinary dicotyledon. The leaf of a
+        <!-- page 732 (PDF 752) -->
+        typical monocotyledon<mdash/>such as a grass or a hyacinth, for instance<mdash/>grows continuously from its base, and exhibits no node or <q>point of arrest.</q> Its sides taper off gradually from its broad base to its slender tip, according to some law of decrement specific to the plant; and any alteration in the relative velocities of longitudinal and transverse growth will merely make the leaf a little broader or narrower, and will effect no other conspicuous alteration in its contour. But if there once come into existence a node, or <q>locus of no growth,</q> about which we may assume the growth<mdash/>which in the hyacinth leaf was longitudinal and transverse<mdash/>to take place radially and transversely to the radii, then we shall at once see, in the first place, that the sloping and slightly curved sides of the hyacinth leaf suffer a transformation into what we consider a more typical and <q>leaf-like</q> shape, the sides of the figure broadening out to a zone of maximum breadth and then drawing inwards to the pointed apex. If we now alter the ratio between the radial and tangential velocities of growth<mdash/>in other words, if we increase the angles between corresponding radii<mdash/>we pass successively through the various configurations which the botanist describes as the lanceolate, the ovate, and finally the cordate leaf. These successive changes may to some extent, and in appropriate cases, be traced as the individual leaf grows
+        <!-- page 733 (PDF 753) -->
+        to maturity; but as a much more general rule, the balance of forces, the ratio between radial and tangential velocities of growth, remains so nicely and constantly balanced that the leaf increases in size without conspicuous modification of form. It is rather what we may call a long-period variation, a tendency for the relative velocities to alter from one generation to another, whose result is brought into view by this method of illustration.
+    </p>
+
+    <!-- Figures of p. 731 (PDF 751) -->
+    <!-- Original: Fig. 356 -->
+    <figure xml:id="ch17-figure-356">
+        <caption/>
+        <image source="ch17-figure-356" width="50%">
+            <description>
+                <p>The circle of <xref ref="ch17-figure-352"/> transferred to a network whose lines are spaced logarithmically: the columns are widest at the sides and crowd together near the middle, and the rows grow taller upwards. The circle has become a lopsided oval, broadest above.</p>
+            </description>
+        </image>
+    </figure>
+    <!-- Original: Fig. 357 -->
+    <figure xml:id="ch17-figure-357">
+        <caption/>
+        <image source="ch17-figure-357" width="68%">
+            <description>
+                <p>The network sheared into a parallelogram of oblique co-ordinates, its vertical lines inclined to the right; the inscribed circle has become a long oblique ellipse.</p>
+            </description>
+        </image>
+    </figure>
+    <!-- Original: Fig. 358 -->
+    <figure xml:id="ch17-figure-358">
+        <caption/>
+        <image source="ch17-figure-358" width="47%">
+            <description>
+                <p>Above, a straight strip of rectangular network, six squares long and two deep; below, the same strip bent into an arch, its long lines become concentric circular arcs and its cross lines radii converging downwards.</p>
+            </description>
+        </image>
+    </figure>
+    <!-- Figure of p. 732 (PDF 752) -->
+    <!-- Original: Fig. 359 -->
+    <figure xml:id="ch17-figure-359">
+        <caption/>
+        <image source="ch17-figure-359" width="84%">
+            <description>
+                <p>Three half-outlines of leaves, side by side, each drawn from a node O at its base with radii running from O to points lettered <m>a</m> to <m>f</m> on the margin. On the left the margin is a narrow, nearly straight lanceolate curve; in the middle it bulges further out; on the right the radii are spread over wide angles and the margin swells into a broad, cordate outline that curves round below O.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        There are various corollaries to this method of describing the form of a leaf which may be here alluded to, for we shall not return again to the subject of radial co-ordinates. For instance, the so-called unsymmetrical leaf<!-- Original: footnote * --><fn xml:id="ch17-fn-browne">Cf. Sir Thomas Browne, in <pubtitle>The Garden of Cyrus</pubtitle>: <q>But why ofttimes one side of the leaf is unequall unto the other, as in Hazell and Oaks, why on either side the master vein the lesser and derivative channels stand not directly opposite, nor at equall angles, respectively unto the adverse side, but those of one side do often exceed the other, as the Wallnut and many more, deserves another enquiry.</q></fn> of a begonia, in which one side of the leaf may be merely ovate while the other has a cordate outline, is seen to be really a case of <em>unequal</em>, and not truly asymmetrical, growth on either side of the midrib. There is nothing more mysterious in its conformation than, for instance, in that of a forked twig in which one limb of the fork has grown longer than the other. The case of the begonia leaf is of sufficient interest to deserve illustration, and in <xref ref="ch17-figure-360"/> I have outlined a leaf of the large <em>Begonia daedalea</em>. On the smaller left-hand side of the leaf I have taken at random three points, <m>a</m>, <m>b</m>, <m>c</m>, and have measured the angles, <m>AOa</m>, etc., which the radii from the hilus of the leaf to these points make with the median axis. On the other side of the leaf I have marked the points <m>a'</m>, <m>b'</m>, <m>c'</m>, such that the radii drawn to this margin of the leaf are equal to the former, <m>Oa'</m> to <m>Oa</m>, etc. Now if the two sides of the leaf are
+        <!-- page 734 (PDF 754) -->
+        mathematically similar to one another, it is obvious that the respective angles should be in continued proportion, i.e. as <m>AOa</m> is to <m>AOa'</m>, so should <m>AOb</m> be to <m>AOb'</m>. This proves to be very nearly the case. For I have measured the three angles on one side, and one on the other, and have then compared, as follows, the calculated with the observed values of the other two:
+    </p>
+
+    <!-- Original: Fig. 360, with its caption, p. 733 (PDF 753) -->
+    <figure xml:id="ch17-figure-360">
+        <caption><em>Begonia daedalea</em>.</caption>
+        <image source="ch17-figure-360" width="50%">
+            <description>
+                <p>Outline of an unequal-sided begonia leaf, with its midrib running up to A at the apex and its veins radiating from the hilus O near the base. Radii from O run to points <m>a</m>, <m>b</m>, <m>c</m> on the smaller left-hand margin and to <m>a'</m>, <m>b'</m>, <m>c'</m> on the larger right-hand margin, which spreads out below into a broad cordate lobe.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: unnumbered table, p. 734 (PDF 754).  Decimal points are raised in the original (see conventions, not settled). -->
+    <table xml:id="ch17-table-begonia-angles">
+        <title/>
+        <tabular halign="center">
+            <col halign="left"/>
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <row>
+                <cell/>
+                <cell><m>AOa</m></cell>
+                <cell><m>AOb</m></cell>
+                <cell><m>AOc</m></cell>
+                <cell><m>AOa'</m></cell>
+                <cell><m>AOb'</m></cell>
+                <cell><m>AOc'</m></cell>
+            </row>
+            <row>
+                <cell>Observed values</cell>
+                <cell><m>12^\circ</m></cell>
+                <cell><m>28{\cdot}5^\circ</m></cell>
+                <cell><m>88^\circ</m></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><m>157^\circ</m></cell>
+            </row>
+            <row>
+                <cell>Calculated ,,</cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><m>21{\cdot}5^\circ</m></cell>
+                <cell><m>51{\cdot}1^\circ</m></cell>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell>Observed ,,</cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><m>20</m></cell>
+                <cell><m>52</m></cell>
+                <cell><mdash/></cell>
+            </row>
+        </tabular>
+    </table>
+
+    <p>
+        The agreement is very close, and what discrepancy there is may be amply accounted for, firstly, by the slight irregularity of the sinuous margin of the leaf; and secondly, by the fact that the true axis or midrib of the leaf is not straight but slightly curved, and therefore that it is curvilinear and not rectilinear triangles which we ought to have measured. When we understand these few points regarding the peripheral curvature of the leaf, it is easy to see that its principal veins approximate closely to a beautiful system of isogonal co-ordinates. It is also obvious that we can easily pass, by a process of shearing, from those cases where the principal veins start from the base of the leaf to those, as in most dicotyledons, where they arise successively from the midrib.
+    </p>
+    <p>
+        It may sometimes happen that the node, or <q>point of arrest,</q> is at the upper instead of the lower end of the leaf-blade; and occasionally there may be a node at both ends. In the former case, as we have it in the daisy, the form of the leaf will be, as it were, inverted, the broad, more or less heart-shaped, outline appearing at the upper end, while below the leaf tapers gradually downwards to an ill-defined base. In the latter case, as in <em>Dionaea</em>, we obtain a leaf equally expanded, and similarly ovate or cordate, at both ends. We may notice, lastly, that the shape of a solid fruit, such as an apple or a cherry, is a solid of revolution, developed from similar curves and to be explained on the same principle. In the cherry we have a <q>point of arrest</q> at the base of the berry, where it joins its peduncle, and about this point the fruit (in imaginary section) swells out into a cordate outline; while in the
+        <!-- page 735 (PDF 755) -->
+        apple we have two such well-marked points of arrest, above and below, and about both of them the same conformation tends to arise. The bean and the human kidney owe their <q>reniform</q> shape to precisely the same phenomenon, namely, to the existence of a node or <q>hilus,</q> about which the forces of growth are radially and symmetrically arranged.
+    </p>
+    <!-- A wider space separates the paragraphs here in the original. -->
+    <p>
+        Most of the transformations which we have hitherto considered (other than that of the simple shear) are particular cases of a general transformation, obtainable by the method of conjugate functions and equivalent to the projection of the original figure on a new plane. Appropriate transformations, on these general lines, provide for the cases of a coaxial system where the Cartesian co-ordinates are replaced by coaxial circles, or a confocal system in which they are replaced by confocal ellipses and hyperbolas.
+    </p>
+    <p>
+        Yet another curious and important transformation, belonging to the same class, is that by which a system of straight lines becomes transformed into a conformal system of logarithmic spirals: the straight line <m>Y - AX = c</m> corresponding to the logarithmic spiral <m>\theta - A \log r = c</m> (<xref ref="ch17-figure-361"/>). This beautiful and simple transformation lets us at once convert, for instance, the straight conical shell of the Pteropod or the <em>Orthoceras</em> into the logarithmic spiral of the Nautiloid; it involves a mathematical symbolism which is but a slight extension of that which we have employed in our elementary treatment of the logarithmic spiral.
+    </p>
+
+    <!-- Original: Fig. 361, p. 735 (PDF 755) -->
+    <figure xml:id="ch17-figure-361">
+        <caption/>
+        <image source="ch17-figure-361" width="40%">
+            <description>
+                <p>A network of two families of logarithmic spirals crossing each other, all winding in towards a common pole, where the lines crowd into a dense knot; straight radial strokes cross the outer turns.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        These various systems of co-ordinates, which we have now briefly considered, are sometimes called <q>isothermal co-ordinates,</q> from the fact that, when employed in this particular branch of physics, they perfectly represent the phenomena of the conduction of heat, the contour lines of equal temperature appearing, under appropriate conditions, as the orthogonal lines of the co-ordinate system. And it follows that
+        <!-- page 736 (PDF 756) -->
+        the <q>law of growth</q> which our biological analysis by means of orthogonal co-ordinate systems presupposes, or at least foreshadows, is one according to which the organism grows or develops along <em>stream lines</em>, which may be defined by a suitable mathematical transformation.
+    </p>
+    <p>
+        When the system becomes no longer orthogonal, as in many of the following illustrations<mdash/>for instance, that of <em>Orthagoriscus</em> (<xref ref="ch17-figure-382"/>),<mdash/>then the transformation is no longer within the reach of comparatively simple mathematical analysis. Such departure from the typical symmetry of a <q>stream-line</q> system is, in the first instance, sufficiently accounted for by the simple fact that the developing organism is very far from being homogeneous and isotropic, or, in other words, does not behave like a perfect fluid. But though under such circumstances our co-ordinate systems may be no longer capable of strict mathematical analysis, they will still indicate <em>graphically</em> the relation of the new co-ordinate system to the old, and conversely will furnish us with some guidance as to the <q>law of growth,</q> or play of forces, by which the transformation has been effected.
+    </p>
+    <!-- A wider space separates the paragraphs here in the original. -->
+    <p>
+        Before we pass from this brief discussion of transformations in general, let us glance at one or two cases in which the forces applied are more or less intelligible, but the resulting transformations are, from the mathematical point of view, exceedingly complicated.
+    </p>
+    <p>
+        The <q>marbled papers</q> of the bookbinder are a beautiful illustration of visible <q>stream lines.</q> On a dishful of a sort of semi-liquid gum the workman dusts a few simple lines or patches of colouring matter; and then, by passing a comb through the liquid, he draws the colour-bands into the streaks, waves, and spirals which constitute the marbled pattern, and which he then transfers to sheets of paper laid down upon the gum. By some such system of shears, by the effect of unequal traction or unequal growth in various directions and superposed on an originally simple pattern, we may account for the not dissimilar marbled patterns which we recognise, for instance, on a large serpent's skin. But it must be remarked, in the case of the marbled paper, that though the method of application of the forces is simple, yet in the aggregate the system of forces set up by the many
+        <!-- page 737 (PDF 757) -->
+        teeth of the comb is exceedingly complex, and its complexity is revealed in the complicated <q>diagram of forces</q> which constitutes the pattern.
+    </p>
+    <p>
+        To take another and still more instructive illustration. To turn one circle (or sphere) into two circles would be, from the point of view of the mathematician, an extraordinarily difficult transformation; but, physically speaking, its achievement may be extremely simple. The little round gourd grows naturally, by its symmetrical forces of expansive growth, into a big, round, or somewhat oval pumpkin or melon. But the Moorish husbandman ties a rag round its middle, and the same forces of growth, unaltered save for the presence of this trammel, now expand the globular structure into two superposed and connected globes. And again, by varying the position of the encircling band, or by applying several such ligatures instead of one, a great variety of artificial forms of <q>gourd</q> may be, and actually are, produced. It is clear, I think, that we may account for many ordinary biological processes of development or transformation of form by the existence of trammels or lines of constraint, which limit and determine the action of the expansive forces of growth that would otherwise be uniform and symmetrical. This case has a close parallel in the operations of the glassblower, to which we have already, more than once, referred in passing<!-- Original: footnote * --><fn xml:id="ch17-fn-gourds">Where gourds are common, the glass-blower is still apt to take them for a prototype, as the prehistoric potter also did. For instance, a tall, annulated Florence oil-flask is an exact but no longer a conscious imitation of a gourd which has been converted into a bottle in the manner described.</fn>. The glassblower starts his operations with a <em>tube</em>, which he first closes at one end so as to form a hollow vesicle, within which his blast of air exercises a uniform pressure on all sides: but the spherical conformation which this uniform expansive force would naturally tend to produce is modified into all kinds of forms by the trammels or resistances set up as the workman lets one part or another of his bubble be unequally heated or cooled. It was Oliver Wendell Holmes who first shewed this curious parallel between the operations of the glassblower and those of Nature, when she starts, as she so often does, with a simple tube<!-- Original: footnote † --><fn xml:id="ch17-fn-elsie">Cf. <pubtitle>Elsie Venner</pubtitle>, chap. ii.</fn>. The alimentary canal,<!-- The page shows a point with no visible tail after "canal" (a broken comma, or a full stop misprinted); kept at the sensible reading, a comma. -->
+        <!-- page 738 (PDF 758) -->
+        the arterial system including the heart, the central nervous system of the vertebrate, including the brain itself, all begin as simple tubular structures. And with them Nature does just what the glassblower does, and, we might even say, no more than he. For she can expand the tube here and narrow it there; thicken its walls or thin them; blow off a lateral offshoot or caecal diverticulum; bend the tube, or twist and coil it; and infold or crimp its walls as, so to speak, she pleases. Such a form as that of the human stomach is easily explained when it is regarded from this point of view; it is simply an ill-blown bubble, a bubble that has been rendered lopsided by a trammel or restraint along one side, such as to prevent its symmetrical expansion<mdash/>such a trammel as is produced if the glassblower lets one side of his bubble get cold, and such as is actually present in the stomach itself in the form of a muscular band.
+    </p>
+    <!-- A wider space separates the paragraphs here in the original. -->
+    <p>
+        We may now proceed to consider and illustrate a few permutations or transformations of organic form, out of the vast multitude which are equally open to this method of inquiry.
+    </p>
+    <p>
+        We have already compared in a preliminary fashion the metacarpal or cannon-bone of the ox, the sheep, and the giraffe (<xref ref="ch17-figure-354"/>); and we have seen that the essential difference in form between these three bones is a matter of relative length and breadth, such that, if we reduce the figures to an identical standard of length (or identical values of <m>y</m>), the breadth (or value of <m>x</m>) will be approximately two-thirds that of the ox in the case of the sheep and one-third that of the ox in the case of the giraffe. We may easily, for the sake of closer comparison, determine these ratios more accurately, for instance, if it be our purpose to compare the different racial varieties within the limits of a single species. And in such cases, by the way, as when we compare with one another various breeds or races of cattle or of horses, the ratios
+        <!-- page 739 (PDF 759) -->
+        of length and breadth in this particular bone are extremely significant<!-- Original: footnote * --><fn xml:id="ch17-fn-eclipse">This significance is particularly remarkable in connection with the development of speed, for the metacarpal region is the seat of very important leverage in the propulsion of the body. In the Museum of the Royal College of Surgeons in Edinburgh, there stand side by side the skeleton of an immense carthorse (celebrated for having drawn all the stones of the Bell Rock Lighthouse to the shore), and a beautiful skeleton of a racehorse, which (though the fact is disputed) there is good reason to believe is the actual skeleton of Eclipse. When I was a boy my grandfather used to point out to me that the cannon-bone of the little racer is not only relatively, but actually, longer than that of the great Clydesdale.</fn>.
+    </p>
+
+    <!-- Original: Fig. 362, p. 738 (PDF 758) -->
+    <figure xml:id="ch17-figure-362">
+        <caption/>
+        <image source="ch17-figure-362" width="42%">
+            <description>
+                <p>The feet of the ox, the sheep and the giraffe, labelled Ox, Sheep and Giraffe, side by side, each drawn within a rectangle with axes <m>o</m>, <m>x</m> (or <m>x''</m>) and <m>y</m>. The cannon-bone occupies the upper part of each, and the joints between the lower bones are marked <m>c</m>, <m>b</m>, <m>a</m> on the ox, <m>c'</m>, <m>b'</m>, <m>a'</m> on the sheep and <m>c''</m>, <m>b''</m>, <m>a''</m> on the giraffe; these marks stand progressively lower in the longer and narrower feet.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        If, instead of limiting ourselves to the cannon-bone, we inscribe the entire foot of our several Ungulates in a co-ordinate system, the same ratios of <m>x</m> that served us for the cannon-bones still give us a first approximation to the required comparison; but even in the case of such closely allied forms as the ox and the sheep there is evidently something wanting in the comparison. The reason is that the relative elongation of the several parts, or individual bones, has not proceeded equally or proportionately in all cases; in other words, that the equations for <m>x</m> will not suffice without some simultaneous modification of the values of <m>y</m> (<xref ref="ch17-figure-362"/>). In such a case it may be found possible to satisfy the varying values of <m>y</m> by some logarithmic or other formula; but, even if that be possible, it will probably be somewhat difficult of discovery or verification in such a case as the present, owing to the fact that we have too few well-marked points of correspondence between the one object and the other, and that especially along the shaft of such long bones as the cannon-bone of the ox, the deer, the llama, or the giraffe there is a complete lack of easily recognisable corresponding points. In such a case a brief tabular statement of apparently corresponding values of <m>y</m>, or of those obviously corresponding values which coincide with the boundaries of the several bones of the foot, will, as in the following example, enable us to dispense with a fresh equation.
+    </p>
+
+    <!-- Original: unnumbered table, p. 739 (PDF 759) -->
+    <table xml:id="ch17-table-feet-ordinates">
+        <title/>
+        <tabular halign="center">
+            <col halign="left"/>
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <row>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell><m>a</m></cell>
+                <cell><m>b</m></cell>
+                <cell><m>c</m></cell>
+                <cell><m>d</m></cell>
+            </row>
+            <row>
+                <cell><m>y</m> (Ox)</cell>
+                <cell>...</cell>
+                <cell>0</cell>
+                <cell>18</cell>
+                <cell>27</cell>
+                <cell>42</cell>
+                <cell>100</cell>
+            </row>
+            <row>
+                <cell><m>y'</m> (Sheep)</cell>
+                <cell>...</cell>
+                <cell>0</cell>
+                <cell>10</cell>
+                <cell>19</cell>
+                <cell>36</cell>
+                <cell>100</cell>
+            </row>
+            <row>
+                <cell><m>y''</m> (Giraffe)</cell>
+                <cell>...</cell>
+                <cell>0</cell>
+                <cell>5</cell>
+                <cell>10</cell>
+                <cell>24</cell>
+                <cell>100</cell>
+            </row>
+        </tabular>
+    </table>
+
+    <p>
+        This summary of values of <m>y'</m>, coupled with the equations for the
+        <!-- page 740 (PDF 760) -->
+        value of <m>x</m>, will enable us, from any drawing of the ox's foot, to construct a figure of that of the sheep or of the giraffe with remarkable accuracy.
+    </p>
+    <p>
+        That underlying the varying amounts of extension to which the parts or segments of the limb have been subject there is a law, or principle of continuity, may be discerned from such a diagram as the above (<xref ref="ch17-figure-363"/>), where the values of <m>y</m> in the case of the ox are plotted as a straight line, and the corresponding values for the sheep (extracted from the above table) are seen to form a more or less regular and even curve. This simple graphic result implies the existence of a comparatively simple equation between <m>y</m> and <m>y'</m>.
+    </p>
+
+    <!-- Original: Fig. 363, p. 740 (PDF 760) -->
+    <figure xml:id="ch17-figure-363">
+        <caption/>
+        <image source="ch17-figure-363" width="52%">
+            <description>
+                <p>A square graph, both axes running from 0 to 100. A straight diagonal line labelled Ox runs from the lower left corner to the upper right; below it two curves, labelled Sheep and Giraffe, run between the same corners, sagging below the diagonal, the giraffe's curve the lower.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        An elementary application of the principle of co-ordinates to the study of proportion, as we have here used it to illustrate the varying proportions of a bone, was in common use in the sixteenth and seventeenth centuries by artists in their study of the human form. The method is probably much more ancient, and may even be classical<!-- Original: footnote * --><fn xml:id="ch17-fn-vitruvius">Cf. Vitruvius, iii, 1.</fn>; it is fully described and put in practice by Albert Dürer in his <pubtitle>Geometry</pubtitle>, and especially in his <pubtitle>Treatise on Proportion</pubtitle><!-- Original: footnote † --><fn xml:id="ch17-fn-durer"><pubtitle>Les quatres livres d'Albert Dürer de la proportion des parties et pourtraicts des corps humains</pubtitle>, Arnheim, 1613, folio (and earlier editions). Cf. also Lavater, <pubtitle>Essays on Physiognomy</pubtitle>, iii, p. 271, 1799.</fn>. In this latter work, the manner in which the
+        <!-- page 741 (PDF 761) -->
+        human figure, features, and facial expression are all transformed and modified by slight variations in the relative magnitude of the parts is admirably and copiously illustrated (<xref ref="ch17-figure-364"/>).
+    </p>
+
+    <!-- Original: Fig. 364, with its caption, p. 740 (PDF 760) -->
+    <figure xml:id="ch17-figure-364">
+        <caption>(After Albert Dürer.)</caption>
+        <image source="ch17-figure-364" width="90%">
+            <description>
+                <p>Three human heads in profile, facing right, each drawn within a framework of horizontal and vertical guide lines. The proportions differ from head to head: the first has a long face with a high forehead, the second a rounder, fuller skull, the third a short face with a prominent jaw and a receding brow.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        In a tapir's foot there is a striking difference, and yet at the same time there is an obvious underlying resemblance, between the middle toe and either of its unsymmetrical lateral neighbours. Let us take the median terminal phalanx and inscribe its outline in a net of rectangular equidistant co-ordinates (<xref ref="ch17-figure-365"/>, <em>a</em>). Let us then make a similar network about axes which are no longer at right angles, but inclined to one another at an angle of about <m>50^\circ</m> (<em>b</em>). If into this new network we fill in, point for point, an outline precisely corresponding to our original drawing of the middle toe, we shall find that we have already represented the main features of the adjacent lateral one. We shall, however, perceive that our new diagram looks a little too bulky on one side, the inner side, of the lateral toe. If now we substitute for our equidistant ordinates, ordinates which get gradually closer and closer together as we pass towards the median side of the toe, then we shall obtain a diagram which differs in no essential respect from an actual outline copy of the lateral toe (<em>c</em>). In short, the difference between the outline of the middle toe of the tapir and the next lateral toe may be almost completely expressed by saying that if the one be represented by rectangular equidistant co-ordinates, the other will be represented by oblique co-ordinates, whose axes make an angle of <m>50^\circ</m>, and in which the abscissal interspaces decrease in a certain logarithmic ratio. We treated our original complex curve or projection of the tapir's toe as a function of the form <m>F(x, y) = 0</m>. The figure of the tapir's lateral
+        <!-- page 742 (PDF 762) -->
+        toe is a precisely identical function of the form <m>F(e^x, y_1) = 0</m>, where <m>x_1</m>, <m>y_1</m> are oblique co-ordinate axes inclined to one another at an angle of <m>50^\circ</m>.
+    </p>
+
+    <!-- Original: Fig. 365, p. 741 (PDF 761) -->
+    <figure xml:id="ch17-figure-365">
+        <caption/>
+        <image source="ch17-figure-365" width="100%">
+            <description>
+                <p>Three outlines of a tapir's toe, lettered <m>a</m>, <m>b</m>, <m>c</m>. In <m>a</m> the symmetrical middle toe is drawn in a rectangular net whose vertical lines are numbered 1 to 5 and whose horizontal lines are lettered a to e. In <m>b</m> the same outline is transferred, point for point, to a net with the same numbering and lettering whose axes are inclined at about 50 degrees, giving a lopsided toe. In <m>c</m> the oblique net has its vertical lines drawn closer together towards one side, and the outline matches the lateral toe.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Dürer was acquainted with these oblique co-ordinates also, and I have copied two illustrative figures from his book<!-- Original: footnote * --><fn xml:id="ch17-fn-camper">It was these very drawings of Dürer's that gave to Peter Camper his notion of the <q>facial angle.</q> Camper's method of comparison was the very same as ours, save that he only drew the axes, without filling in the network, of his coordinate system; he saw clearly the essential fact, that the skull <em>varies as a whole</em>, and that the <q>facial angle</q> is the index to a general deformation. <q>The great object was to shew that natural differences might be reduced to rules, of which the direction of the facial line forms the <em>norma</em> or canon; and that these directions and inclinations are always accompanied by correspondent form, size and position of the other parts of the cranium,</q> etc.; from Dr T. Cogan's preface to Camper's work <pubtitle>On the Connexion between the Science of Anatomy and the Arts of Drawing, Painting and Sculpture</pubtitle> (1768?), quoted in Dr R. Hamilton's Memoir of Camper, in <pubtitle>Lives of Eminent Naturalists</pubtitle> (<em>Nat. Libr.</em>), Edin. 1840.</fn>.
+    </p>
+
+    <!-- Original: Fig. 366, with its caption, p. 742 (PDF 762) -->
+    <figure xml:id="ch17-figure-366">
+        <caption>(After Albert Dürer.)</caption>
+        <image source="ch17-figure-366" width="58%">
+            <description>
+                <p>Two human heads in profile, facing right, each drawn in a network of oblique co-ordinates: the vertical lines are inclined, forward in the first head and backward in the second, so that the faces are sheared in opposite directions.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        In <xref ref="ch17-figure-367"/> I have sketched the common Copepod <em>Oithona nana</em>,
+        <!-- page 743 (PDF 763) -->
+        and have inscribed it in a rectangular net, with abscissae three-fifths the length of the ordinates. Side by side (<xref ref="ch17-figure-368"/>) is drawn a very different Copepod, of the genus <em>Sapphirina</em>; and about it is drawn a network such that each co-ordinate passes (as nearly as possible) through points corresponding to those of the former figure. It will be seen that two differences are apparent. (1) The values of <m>y</m> in <xref ref="ch17-figure-368"/> are large in the upper part of the figure, and diminish rapidly towards its base. (2) The values of <m>x</m> are very large in the neighbourhood of the origin, but diminish rapidly as we pass towards either side, away from the median vertical axis; and it is probable that they do so according to a definite, but somewhat complicated, ratio. If, instead of seeking for an actual equation, we simply tabulate our values of <m>x</m> and <m>y</m> in the second figure as compared with the first (just as we did in comparing the feet of the Ungulates), we get the dimensions of a net in which, by simply projecting the figure of <em>Oithona</em>, we obtain that of <em>Sapphirina</em> without further trouble, e.g.:
+    </p>
+
+    <!-- Original: Figs. 367 and 368, with their captions, p. 742 (PDF 762) -->
+    <figure xml:id="ch17-figure-367">
+        <caption><em>Oithona nana</em>.</caption>
+        <image source="ch17-figure-367" width="47%">
+            <description>
+                <p>The copepod <em>Oithona nana</em>, seen from above: a slender, oval, segmented body with long, bristled antennae spread sideways, a pair of egg-clusters beside the narrow tail, and tail bristles below. A rectangular network covers the right half of the body, its columns narrower than its rows are tall.</p>
+            </description>
+        </image>
+    </figure>
+    <figure xml:id="ch17-figure-368">
+        <caption><em>Sapphirina</em>.</caption>
+        <image source="ch17-figure-368" width="39%">
+            <description>
+                <p>The copepod <em>Sapphirina</em>, seen from above: a broad, flattened, segmented body tapering to a short tail, with an egg-cluster at one side. A network covers its right half; its columns are widest beside the median axis and narrow towards the edge, and its rows are tall above and shallow towards the base.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: unnumbered table, p. 743 (PDF 763).  The fourth y' value is printed 3 (see notes). -->
+    <table xml:id="ch17-table-copepods">
+        <title/>
+        <tabular halign="center">
+            <col halign="left"/>
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <col/>
+            <row>
+                <cell><m>x</m> (<em>Oithona</em>)</cell>
+                <cell>0</cell>
+                <cell>3</cell>
+                <cell>6</cell>
+                <cell>9</cell>
+                <cell>12</cell>
+                <cell>15</cell>
+                <cell><mdash/></cell>
+            </row>
+            <row bottom="minor">
+                <cell><m>x'</m> (<em>Sapphirina</em>)</cell>
+                <cell>0</cell>
+                <cell>8</cell>
+                <cell>10</cell>
+                <cell>12</cell>
+                <cell>13</cell>
+                <cell>14</cell>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell><m>y</m> (<em>Oithona</em>)</cell>
+                <cell>0</cell>
+                <cell>5</cell>
+                <cell>10</cell>
+                <cell>15</cell>
+                <cell>20</cell>
+                <cell>25</cell>
+                <cell>30</cell>
+            </row>
+            <row>
+                <cell><m>y'</m> (<em>Sapphirina</em>)</cell>
+                <cell>0</cell>
+                <cell>2</cell>
+                <cell>7</cell>
+                <cell>3<!-- As printed (read at 600 dpi): 3, between 7 and 23. --></cell>
+                <cell>23</cell>
+                <cell>32</cell>
+                <cell>40</cell>
+            </row>
+        </tabular>
+    </table>
+
+    <p>
+        In this manner, with a single model or type to copy from, we may record in very brief space the data requisite for the production of approximate outlines of a great number of forms. For instance the difference, at first sight immense, between the attenuated body of a <em>Caprella</em> and the thick-set body of a <em>Cyamus</em> is obviously little, and is probably nothing, more than a difference of relative magnitudes, capable of tabulation by numbers and of complete expression by means of rectilinear co-ordinates.
+    </p>
+    <p>
+        The Crustacea afford innumerable instances of more complex deformations. Thus we may compare various higher Crustacea with one another, even in the case of such dissimilar forms as a lobster and a crab. It is obvious that the whole body of the former is elongated as compared with the latter, and that the crab is relatively broad in the region of the carapace, while it tapers off rapidly towards its attenuated and abbreviated tail. In a general way, the elongated rectangular system of co-ordinates
+        <!-- page 744 (PDF 764) -->
+        in which we may inscribe the outline of the lobster becomes a shortened triangle in the case of the crab. In a little more detail we may compare the outline of the carapace in various crabs one with another: and the comparison will be found easy and significant, even, in many cases, down to minute details, such as the number and situation of the marginal spines, though these are in other cases subject to independent variability.
+    </p>
+
+    <!-- Original: Fig. 369, with its caption, p. 744 (PDF 764) -->
+    <figure xml:id="ch17-figure-369">
+        <caption>Carapaces of various crabs. 1, <em>Geryon</em>; 2, <em>Corystes</em>; 3, <em>Scyramathia</em>; 4, <em>Paralomis</em>; 5, <em>Lupa</em>; 6, <em>Chorinus</em>.</caption>
+        <image source="ch17-figure-369" width="95%">
+            <description>
+                <p>Six crab carapaces in outline, numbered 1 to 6, each inscribed in a co-ordinate network. 1, <em>Geryon</em>, is drawn in a rectangular net of equal squares. 2, <em>Corystes</em>, is a narrow, upright carapace in a net compressed from side to side. 5, <em>Lupa</em>, is very wide, with a long spine at each side, in a net stretched transversely with slightly converging ordinates. 4, <em>Paralomis</em>, is a rounded triangle broadest behind, in a net of curved ordinates converging forwards and arched abscissae. 3, <em>Scyramathia</em>, and 6, <em>Chorinus</em>, are spider-crabs with long frontal horns, in fan-shaped nets whose curved ordinates converge behind and spread widely in front.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        If we choose, to begin with, such a crab as <em>Geryon</em> (<xref ref="ch17-figure-369"/>, 1), and inscribe it in our equidistant rectangular co-ordinates, we shall see that we pass easily to forms more elongated in a transverse
+        <!-- page 745 (PDF 765) -->
+        direction, such as <em>Matuta</em> or <em>Lupa</em> (5), and conversely, by transverse compression, to such a form as <em>Corystes</em> (2). In certain other cases the carapace conforms to a triangular diagram, more or less curvilinear, as in <xref ref="ch17-figure-369" text="custom">Fig. 4</xref>, which represents the genus <em>Paralomis</em>. Here we can easily see that the posterior border is transversely elongated as compared with that of <em>Geryon</em>, while at the same time the anterior part is longitudinally extended as compared with the posterior. A system of slightly curved and converging ordinates, with orthogonal and logarithmically interspaced abscissal lines, as shown in the figure, appears to satisfy the conditions.
+    </p>
+    <p>
+        In an interesting series of cases, such as the genus <em>Chorinus</em>, or <em>Scyramathia</em>, and in the spider-crabs generally, we appear to have just the converse of this. While the carapace of these crabs presents a somewhat triangular form, which seems at first sight more or less similar to those just described, we soon see that the actual posterior border is now narrow instead of broad, the broadest part of the carapace corresponding precisely, not to that which is broadest in <em>Paralomis</em>, but to that which was broadest in <em>Geryon</em>; while the most striking difference from the latter lies in an antero-posterior lengthening of the forepart of the carapace, culminating in a great elongation of the frontal region, with its two spines or <q>horns.</q> The curved ordinates here converge posteriorly and diverge widely in front (<xref ref="ch17-figure-369" text="custom">Figs. 3 and 6</xref>), while the decremental interspacing of the abscissae is very marked indeed.
+    </p>
+    <p>
+        We put our method to a severer test when we attempt to sketch an entire and complicated animal than when we simply compare corresponding parts such as the carapaces of various Malacostraca, or related bones as in the case of the tapir's toes. Nevertheless, up to a certain point, the method stands the test very well. In other words, one particular mode and direction of variation is often (or even usually) so prominent and so paramount throughout the entire organism, that one comprehensive system of co-ordinates suffices to give a fair picture of the actual phenomenon. To take another illustration from the Crustacea, I have drawn roughly in <xref ref="ch17-figure-370"/>, 1 a little amphipod of the family Phoxocephalidae (<em>Harpinia</em> sp.). Deforming the co-ordinates of the figure into the
+        <!-- page 746 (PDF 766) -->
+        curved orthogonal system in <xref ref="ch17-figure-370" text="custom">Fig. 2</xref>, we at once obtain a very fair representation of an allied genus, belonging to a different family of amphipods, namely <em>Stegocephalus</em>. As we proceed further from our type our co-ordinates will require greater deformation, and the resultant figure will usually be somewhat less accurate. In <xref ref="ch17-figure-370" text="custom">Fig. 3</xref> I show a network, to which, if we transfer our diagram of <em>Harpinia</em> or of <em>Stegocephalus</em>, we shall obtain a tolerable representation of the aberrant genus <em>Hyperia</em>, with its narrow abdomen, its reduced pleural lappets, its great eyes, and its inflated head.
+    </p>
+
+    <!-- Original: Fig. 370, with its caption, p. 746 (PDF 766) -->
+    <figure xml:id="ch17-figure-370">
+        <caption>1. <em>Harpinia plumosa</em> Kr. 2. <em>Stegocephalus inflatus</em> Kr. 3. <em>Hyperia galba</em>.</caption>
+        <image source="ch17-figure-370" width="58%">
+            <description>
+                <p>Three amphipods in side view, numbered 1 to 3, one above another. 1, <em>Harpinia</em>, a long, low, segmented body, is drawn in a rectangular network. 2, <em>Stegocephalus</em>, a deep, humped body, is drawn in a curved orthogonal network whose lines arch over the back. 3, <em>Hyperia</em>, with a large dark eye, an inflated head and a narrow abdomen, is drawn in a more strongly curved network.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- A wider space separates the paragraphs here in the original. -->
+    <p>
+        The hydroid zoophytes constitute a <q>polymorphic</q> group, within which a vast number of species have already been distinguished; and the labours of the systematic naturalist are constantly adding to the number. The specific distinctions are for the most part based, not upon characters directly presented
+        <!-- page 747 (PDF 767) -->
+        by the living animal, but upon the form, size and arrangement of the little cups, or <q>calycles,</q> secreted and inhabited by the little individual polypes which compose the compound organism. The variations, which are apparently infinite, of these conformations are easily seen to be a question of relative magnitudes, and are capable of complete expression, sometimes by very simple, sometimes by somewhat more complex, co-ordinate networks.
+    </p>
+    <p>
+        For instance, the varying shapes of the simple wineglass-shaped cups of the Campanularidae are at once sufficiently represented and compared by means of simple Cartesian co-ordinates (<xref ref="ch17-figure-371"/>). In the two allied families of Plumulariidae and Aglaopheniidae the calycles are set unilaterally upon a jointed stem, and small cup-like structures (holding rudimentary polypes) are associated with the large calycles in definite number and position. These small calyculi are variable in number, but in the great majority of cases they accompany the large calycle in groups of three<mdash/>two standing by its upper border, and one, which is especially variable in form and magnitude, lying at its base. The stem is liable to flexure and, in a high degree, to extension or compression; and these variations extend, often on an exaggerated scale, to the related calycles. As a result we find that we can draw various systems of curved or sinuous co-ordinates, which express, all but completely, the configuration of the various
+        <!-- page 748 (PDF 768) -->
+        hydroids which we inscribe therein (<xref ref="ch17-figure-372"/>). The comparative smoothness or denticulation of the margin of the calycle, and the number of its denticles, constitutes an independent variation, and requires separate description; we have already seen (p. 236<!-- XREF: ch5, page 236 (PDF 256), probably the denticulate margins of campanularian calycles -->) that this denticulation is in all probability due to a particular physical cause.
+    </p>
+
+    <!-- Original: Fig. 371, with its caption, p. 747 (PDF 767) -->
+    <figure xml:id="ch17-figure-371">
+        <caption><em>a</em>, <em>Campanularia macroscyphus</em>, Allm.; <em>b</em>, <em>Gonothyraea hyalina</em>, Hincks; <em>c</em>, <em>Clytia Johnstoni</em>, Alder.</caption>
+        <image source="ch17-figure-371" width="98%">
+            <description>
+                <p>Three wineglass-shaped calycles, lettered <m>a</m>, <m>b</m>, <m>c</m>, each with a scalloped rim and a short stalk, inscribed in rectangular networks of four columns and six rows. The networks differ only in their proportions: <m>a</m> is narrowest, <m>b</m> a little broader, <m>c</m> broadest, and the outline of each cup follows its net.</p>
+            </description>
+        </image>
+    </figure>
+    <!-- Original: Fig. 372, with its caption, p. 748 (PDF 768) -->
+    <figure xml:id="ch17-figure-372">
+        <caption><em>a</em>, <em>Cladocarpus crenatus</em>, F.; <em>b</em>, <em>Aglaophenia pluma</em>, L.; <em>c</em>, <em>A. rhynchocarpa</em>, A.; <em>d</em>, <em>A. cornuta</em>, K.; <em>e</em>, <em>A. ramulosa</em>, K.</caption>
+        <image source="ch17-figure-372" width="100%">
+            <description>
+                <p>Five short pieces of hydroid stem, lettered <m>a</m> to <m>e</m> (the letters under <m>a</m>, <m>c</m> and <m>e</m> faint), each bearing two calycles set one above the other on one side, with a small calyculus by the rim and a spur at the base of each. Faint co-ordinate lines are drawn through each; from <m>a</m> to <m>e</m> the lines become more curved and sinuous, the calycles more oblique and their rims more deeply toothed, and in <m>e</m> the stem is strongly bent.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- A wider space separates the paragraphs here in the original. -->
+    <p>
+        Among the fishes we discover a great variety of deformations, some of them of a very simple kind, while others are more striking and more unexpected. A comparatively simple case, involving a simple shear, is illustrated by <xref ref="ch17-figure-373"/> and <xref ref="ch17-figure-374" text="global"/>. <xref ref="ch17-figure-373"/> represents, within Cartesian co-ordinates, a certain little oceanic fish known as <em>Argyropelecus Olfersi</em>. <xref ref="ch17-figure-374" text="custom">Fig. 474</xref><!-- As printed: "Fig. 474", a misprint for Fig. 374. --> represents precisely the same outline, transferred to a system of oblique co-ordinates whose
+        <!-- page 749 (PDF 769) -->
+        axes are inclined at an angle of <m>70^\circ</m>; but this is now (as far as can be seen on the scale of the drawing) a very good figure of an allied fish, assigned to a different genus, under the name of <em>Sternoptyx diaphana</em>. The deformation illustrated by this case of <em>Argyropelecus</em> is precisely analogous to the simplest and commonest kind of deformation to which fossils are subject (as we have seen on p. 553<!-- XREF: ch11, page 553 (PDF 573), Blake on the symmetrical distortion of fossil shells under pressure -->) as the result of shearing-stresses in the solid rock.
+    </p>
+
+    <!-- Original: Figs. 373 and 374, with their captions, p. 748 (PDF 768) -->
+    <figure xml:id="ch17-figure-373">
+        <caption><em>Argyropelecus Olfersi</em>.</caption>
+        <image source="ch17-figure-373" width="50%">
+            <description>
+                <p>The deep-bodied little fish <em>Argyropelecus</em>, with a large round eye and a row of light-organs along its belly, facing left, drawn in a rectangular network.</p>
+            </description>
+        </image>
+    </figure>
+    <figure xml:id="ch17-figure-374">
+        <caption><em>Sternoptyx diaphana</em>.</caption>
+        <image source="ch17-figure-374" width="51%">
+            <description>
+                <p>The same outline transferred to a network of oblique co-ordinates, its vertical lines leaning to the right at about 70 degrees to the horizontal: the fish, now <em>Sternoptyx</em>, is sheared into a taller, more upright shape.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        <xref ref="ch17-figure-375"/> is an outline diagram of a typical Scaroid fish. Let us deform its rectilinear co-ordinates into a system of (approximately) coaxial circles, as in <xref ref="ch17-figure-376"/>, and then filling into the new system, space by space and point by point, our former diagram of <em>Scarus</em>, we obtain a very good outline of an allied fish, belonging to a neighbouring family, of the genus <em>Pomacanthus</em>. This case is all the more interesting, because upon the body of our <em>Pomacanthus</em> there are striking colour bands, which correspond in direction very closely to the lines of our new curved ordinates. In like manner, the still more bizarre outlines of other fishes of the same family of Chaetodonts will be found to correspond to very slight modifications of similar co-ordinates; in other words, to small variations in the values of the constants of the coaxial curves.
+    </p>
+
+    <!-- Original: Figs. 375 and 376, with their captions, p. 749 (PDF 769) -->
+    <figure xml:id="ch17-figure-375">
+        <caption><em>Scarus</em> sp.</caption>
+        <image source="ch17-figure-375" width="42%">
+            <description>
+                <p>Outline of a parrot-fish, <em>Scarus</em>, long and moderately deep, facing left, inscribed in a rectangular network.</p>
+            </description>
+        </image>
+    </figure>
+    <figure xml:id="ch17-figure-376">
+        <caption><em>Pomacanthus</em>.</caption>
+        <image source="ch17-figure-376" width="57%">
+            <description>
+                <p>Outline of the deep, almost disc-shaped angel-fish <em>Pomacanthus</em>, facing left, inscribed in a network of approximately coaxial circles: the former horizontal lines curve round the body and the former vertical lines are bowed arcs.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        In <xref ref="ch17-figure-377"/><ndash/><xref ref="ch17-figure-380" text="global"/> I have represented another series of Acanthopterygian fishes, not very distantly related to the foregoing. If we start this series with the figure of <em>Polyprion</em>, in <xref ref="ch17-figure-377"/>, we see that the outlines of <em>Pseudopriacanthus</em> (<xref ref="ch17-figure-378"/>) and of <em>Sebastes</em> or <em>Scorpaena</em> (<xref ref="ch17-figure-379"/>) are easily derived by substituting a system of triangular, or radial, co-ordinates for the rectangular ones in
+        <!-- page 750 (PDF 770) -->
+        which we had inscribed <em>Polyprion</em>. The very curious fish <em>Antigonia capros</em>, an oceanic relative of our own <q>boar-fish,</q> conforms closely to the peculiar deformation represented in <xref ref="ch17-figure-380"/>.
+    </p>
+
+    <!-- Original: Figs. 377 to 380, with their captions, p. 750 (PDF 770) -->
+    <figure xml:id="ch17-figure-377">
+        <caption><em>Polyprion</em>.</caption>
+        <image source="ch17-figure-377" width="56%">
+            <description>
+                <p>The fish <em>Polyprion</em>, oblong and spiny-finned, facing left, drawn and shaded within a rectangular network.</p>
+            </description>
+        </image>
+    </figure>
+    <figure xml:id="ch17-figure-378">
+        <caption><em>Pseudopriacanthus altus</em>.</caption>
+        <image source="ch17-figure-378" width="44%">
+            <description>
+                <p>The fish <em>Pseudopriacanthus</em>, deep-bodied with a large eye, facing left, in a network whose horizontal lines converge towards the tail, so that the squares taper from front to back.</p>
+            </description>
+        </image>
+    </figure>
+    <figure xml:id="ch17-figure-379">
+        <caption><em>Scorpaena</em> sp.</caption>
+        <image source="ch17-figure-379" width="64%">
+            <description>
+                <p>The fish <em>Scorpaena</em>, facing left, in a network whose horizontal lines diverge towards the tail, so that the squares widen from front to back.</p>
+            </description>
+        </image>
+    </figure>
+    <figure xml:id="ch17-figure-380">
+        <caption><em>Antigonia capros</em>.</caption>
+        <image source="ch17-figure-380" width="40%">
+            <description>
+                <p>The deep, lozenge-shaped fish <em>Antigonia capros</em>, facing left, in a network whose horizontal lines are bent into wave-like curves, rising steeply over the back and dipping under the belly, while the vertical lines are gently curved.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        <xref ref="ch17-figure-381"/> is a common, typical <em>Diodon</em> or porcupine-fish, and in <xref ref="ch17-figure-382"/> I have deformed its vertical co-ordinates into a system of concentric circles, and its horizontal co-ordinates into a system of curves which, approximately and provisionally, are made to resemble a system of hyperbolas<!-- Original: footnote * --><fn xml:id="ch17-fn-former-paper">The co-ordinate system of <xref ref="ch17-figure-382"/> is somewhat different from that which I drew and published in my former paper. It is not unlikely that further investigation will further simplify the comparison, and shew it to involve a still more symmetrical system.</fn>. The old outline, transferred
+        <!-- page 751 (PDF 771) -->
+        in its integrity to the new network, appears as a manifest representation of the closely allied, but very different looking, sunfish, <em>Orthagoriscus mola</em>. This is a particularly instructive case of deformation or transformation. It is true that, in a mathematical sense, it is not a perfectly satisfactory or perfectly regular deformation, for the system is no longer isogonal; but nevertheless, it is symmetrical to the eye, and obviously approaches to an isogonal system under certain conditions of friction or constraint. And as such it accounts, by one single integral transformation, for all the apparently separate and distinct external differences between the two fishes. It leaves the parts near to the origin of the system, the whole region of the head, the opercular orifice and the pectoral fin, practically unchanged
+        <!-- page 752 (PDF 772) -->
+        in form, size and position: and it shews a greater and greater apparent modification of size and form as we pass from the origin towards the periphery of the system.
+    </p>
+
+    <!-- Original: Figs. 381 and 382, with their captions, p. 751 (PDF 771) -->
+    <figure xml:id="ch17-figure-381">
+        <caption><em>Diodon</em>.</caption>
+        <image source="ch17-figure-381" width="49%">
+            <description>
+                <p>Outline of the porcupine-fish <em>Diodon</em>, long and spindle-shaped, facing left, in a rectangular network whose vertical lines are numbered 0 to 6 from the head and whose horizontal lines are lettered a to e from below.</p>
+            </description>
+        </image>
+    </figure>
+    <figure xml:id="ch17-figure-382">
+        <caption><em>Orthagoriscus</em>.</caption>
+        <image source="ch17-figure-382" width="55%">
+            <description>
+                <p>The sunfish <em>Orthagoriscus</em>, a deep, rounded body with a tall dorsal fin, a tall ventral fin and a truncated tail, facing left. Its network keeps the numbering 0 to 6 and the lettering a to e of <xref ref="ch17-figure-381"/>, but the former vertical lines have become concentric circular arcs centred near the head and the former horizontal lines curves that fan out from the head towards the right, so that the meshes grow larger away from the origin.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        In a word, it is sufficient to account for the new and striking contour in all its essential details, of rounded body, exaggerated dorsal and ventral fins, and truncated tail. In like manner, and using precisely the same co-ordinate networks, it appears to me possible to shew the relations, almost bone for bone, of the skeletons of the two fishes; in other words, to reconstruct the skeleton of the one from our knowledge of the skeleton of the other, under the guidance of the same correspondence as is indicated in their external configuration.
+    </p>
+    <!-- A wider space separates the paragraphs here in the original. -->
+    <p>
+        The family of the crocodiles has had a special interest for the evolutionist ever since Huxley pointed out that, in a degree only second to the horse and its ancestors, it furnishes us with a close and almost unbroken series of transitional forms, running down in continuous succession from one geological formation to another. I should be inclined to transpose this general statement into other terms, and to say that the Crocodilia constitute a case in which, with unusually little complication from the presence of independent variants, the trend of one particular mode of transformation is visibly manifested. If we exclude meanwhile from our comparison a few of the oldest of the crocodiles, such as <em>Belodon</em>, which differ more fundamentally from the rest, we shall find a long series of genera in which we can refer not only the changing contours of the skull, but even the shape and size of the many constituent bones and their intervening spaces or <q>vacuities,</q> to one and the same simple system of transformed co-ordinates. The manner in which the skulls of various Crocodilians differ from one another may be sufficiently illustrated by three or four examples.
+    </p>
+    <p>
+        Let us take one of the typical modern crocodiles as our standard of form, e.g. <em>C. porosus</em>, and inscribe it, as in <xref ref="ch17-figure-383"/>, <em>a</em>, in the usual Cartesian co-ordinates. By deforming the rectangular network into a triangular system, with the apex of the triangle a little way in front of the snout, as in <em>b</em>, we pass to such a form as <em>C. americanus</em>. By an exaggeration of the same process we at once get an approximation to the form of one of the sharp-snouted,<!-- The page shows a point with no visible tail at the line end (as after "the arched" on the next page, where no stop belongs); kept at the sensible reading, a comma. -->
+        <!-- page 753 (PDF 773) -->
+        or longirostrine, crocodiles, such as the genus <em>Tomistoma</em>; and, in the species figured, the oblique position of the orbits, the arched<!-- A speck like a full stop follows "arched" at the line end; not transcribed. -->
+        contour of the occipital border, and certain other characters suggest a certain amount of curvature, such as I have represented in the diagram (<xref ref="ch17-figure-383"/>, <em>b</em>), on the part of the horizontal co-ordinates. In the still more elongated skull of such a form as the Indian Gavial, the whole skull has undergone a great longitudinal extension, or, in other words, the ratio of <m>x/y</m> is greatly diminished; and this extension is not uniform, but is at a maximum in the region of the nasal and maxillary bones. This especially elongated region is at the same time narrowed in an exceptional degree, and its excessive narrowing is represented by a curvature, convex towards the median axis, on the part of the vertical ordinates. Let us take as a last illustration one of the Mesozoic crocodiles, the little <em>Notosuchus</em>, from the Cretaceous formation. This little crocodile is very different from our type in the proportions of its skull. The region of the snout, in front of and including the frontal bones, is greatly shortened; from constituting fully two-thirds of the whole length of the skull in <em>Crocodilus</em>, it now constitutes less than half, or, say, three-sevenths of the whole; and the whole skull, and especially its posterior part, is curiously compact, broad, and squat. The orbit is unusually large. If in the diagram of this skull we select a number of points obviously corresponding
+        <!-- page 754 (PDF 774) -->
+        to points where our rectangular co-ordinates intersect particular bones or other recognisable features in our typical crocodile, we shall easily discover that the lines joining these points in <em>Notosuchus</em> fall into such a co-ordinate network as that which is represented in <xref ref="ch17-figure-383"/>, <em>c</em>. To all intents and purposes, then, this not very complex system, representing one harmonious <q>deformation,</q> accounts for <em>all</em> the differences between the two figures, and is sufficient to enable one at any time to reconstruct a detailed drawing, bone for bone, of the skull of <em>Notosuchus</em> from the model furnished by the common crocodile.
+    </p>
+
+    <!-- Original: Fig. 383, with its caption, p. 753 (PDF 773) -->
+    <figure xml:id="ch17-figure-383">
+        <caption>A, <em>Crocodilus porosus</em>. B, <em>C. americanus</em>. C, <em>Notosuchus terrestris</em>.</caption>
+        <image source="ch17-figure-383" width="84%">
+            <description>
+                <p>Three crocodile skulls seen from above, snout upwards, lettered A, B, C, with their bones and openings outlined. A, <em>Crocodilus porosus</em>, long and narrow, is inscribed in a rectangular network. B, <em>C. americanus</em>, is inscribed in a network tapering towards the snout, its vertical lines converging upwards. C, <em>Notosuchus</em>, short and broad behind with large orbits, is inscribed in a curved network that spreads widely at the back and narrows sharply towards the short snout.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The many diverse forms of Dinosaurian reptiles, all of which manifest a strong family likeness underlying much superficial diversity, furnish us with plentiful material for comparison by the method of transformations. As an instance, I have figured the pelvic bones of <em>Stegosaurus</em> and of <em>Camptosaurus</em> (<xref ref="ch17-figure-384"/>, <em>a</em>, <em>b</em>) to show that, when the former is taken as our Cartesian type, a slight curvature and an approximately logarithmic extension of the <m>x</m>-axis brings us easily to the configuration of the other. In the original specimen of <em>Camptosaurus</em> described by Marsh<!-- Original: footnote * --><fn xml:id="ch17-fn-marsh"><pubtitle>Dinosaurs of North America</pubtitle>, pl. lxxxi, etc. 1896.</fn>, the anterior portion of the iliac bone is missing; and in Marsh's restoration this part of the bone is drawn as though it came somewhat abruptly to a sharp point. In my figure I
+        <!-- page 755 (PDF 775) -->
+        have completed this missing part of the bone in harmony with the general co-ordinate network which is suggested by our comparison of the two entire pelves; and I venture to think that the result is more natural in appearance, and more likely to be correct than was Marsh's conjectural restoration. It would seem, in fact, that there is an obvious field for the employment of the method of co-ordinates in this task of reproducing missing portions of a structure to the proper scale and in harmony with related types. To this subject we shall presently return.
+    </p>
+
+    <!-- Original: Fig. 384, with its caption, p. 754 (PDF 774) -->
+    <figure xml:id="ch17-figure-384">
+        <caption>Pelvis of (A) <em>Stegosaurus</em>; (B) <em>Camptosaurus</em>.</caption>
+        <image source="ch17-figure-384" width="61%">
+            <description>
+                <p>Two dinosaur pelves in side view, lettered A and B. A, <em>Stegosaurus</em>, is inscribed in a rectangular network. B, <em>Camptosaurus</em>, is inscribed in a network whose lines are slightly curved and whose columns lengthen towards the right, so that the bone is drawn out into a long, tapering anterior process.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        In <xref ref="ch17-figure-385"/>, <em>a</em>, <em>b</em>, I have drawn the shoulder-girdle of <em>Cryptocleidus</em>, a Plesiosaurian reptile, half-grown in the one case and full-grown in the other. The change of form during growth in this region of the body is very considerable, and its nature is well brought out by the two co-ordinate systems. In <xref ref="ch17-figure-386"/> I have drawn the shoulder-girdle of an Ichthyosaur, referring it to <em>Cryptocleidus</em> as a standard of comparison. The interclavicle, which is present in <em>Ichthyosaurus</em>, is minute and hidden in <em>Cryptocleidus</em>; but the numerous other differences between the two
+        <!-- page 756 (PDF 776) -->
+        forms, chief among which is the great elongation in <em>Ichthyosaurus</em> of the two clavicles, are all seen by our diagrams to be part and parcel of one general and systematic deformation.
+    </p>
+
+    <!-- Original: Fig. 385, with its caption, p. 755 (PDF 775).  A library stamp beside the figure is not part of the book and is left out of the crop. -->
+    <figure xml:id="ch17-figure-385">
+        <caption>Shoulder-girdle of <em>Cryptocleidus</em>. <em>a</em>, young; <em>b</em>, adult.</caption>
+        <image source="ch17-figure-385" width="67%">
+            <description>
+                <p>Two shoulder-girdles of the plesiosaur <em>Cryptocleidus</em> seen from below, lettered <m>a</m> and <m>b</m>. In <m>a</m>, the young animal's, the whole girdle is drawn in a rectangular network with vertical lines numbered 2, 1, 0, 1, 2 and horizontal lines lettered a to d. In <m>b</m>, the adult's, only one half is covered by a network with the same numbering and lettering; its lines are curved and spread outwards, and the girdle is correspondingly longer and broader behind.</p>
+            </description>
+        </image>
+    </figure>
+    <!-- Original: Fig. 386, with its caption, p. 755 (PDF 775) -->
+    <figure xml:id="ch17-figure-386">
+        <caption>Shoulder-girdle of <em>Ichthyosaurus</em>.</caption>
+        <image source="ch17-figure-386" width="67%">
+            <description>
+                <p>The shoulder-girdle of <em>Ichthyosaurus</em>, very wide and shallow, in a network with vertical lines numbered 2, 1, 0, 1, 2 and horizontal lines lettered a to d; the lines are arched and spread far out to each side, following the long clavicles.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Before we leave the group of reptiles we may glance at the very strangely modified skull of <em>Pteranodon</em>, one of the extinct flying reptiles, or Pterosauria. In this very curious skull the region of the jaws, or beak, is greatly elongated and pointed; the occipital bone is drawn out into an enormous backwardly-directed crest; the posterior part of the lower jaw is similarly produced backwards; the orbit is small; and the quadrate bone is strongly inclined downwards and forwards. The whole skull has a configuration which stands, apparently, in the strongest possible contrast to that of a more normal Ornithosaurian such as <em>Dimorphodon</em>. But if we inscribe the latter in Cartesian co-ordinates (<xref ref="ch17-figure-387"/>, <em>a</em>), and refer our <em>Pteranodon</em> to a system of oblique co-ordinates (<em>b</em>), in which the two co-ordinate systems of parallel lines become each a pencil of diverging rays, we make manifest a correspondence which extends uniformly throughout all parts of these very different-looking skulls.
+    </p>
+
+    <!-- Original: Fig. 387, with its caption, p. 756 (PDF 776) -->
+    <figure xml:id="ch17-figure-387">
+        <caption><em>a</em>, Skull of <em>Dimorphodon</em>. <em>b</em>, Skull of <em>Pteranodon</em>.</caption>
+        <image source="ch17-figure-387" width="69%">
+            <description>
+                <p>Two pterosaur skulls in side view, lettered <m>a</m> and <m>b</m>. In <m>a</m> the short, deep, toothed skull of <em>Dimorphodon</em> is inscribed in a rectangular network. In <m>b</m> the long, low skull of <em>Pteranodon</em>, with its pointed beak and backward crest, is inscribed in a network of oblique lines that diverge as pencils of rays, flattening and drawing out the outline.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- A wider space separates the paragraphs here in the original. -->
+    <p>
+        We have dealt so far, and for the most part we shall continue to deal, with our co-ordinate method as a means of comparing one known structure with another. But it is obvious, as I have said,
+        <!-- page 757 (PDF 777) -->
+        that it may also be employed for drawing hypothetical structures, on the assumption that they have varied from a known form in some definite way. And this process may be especially useful, and will be most obviously legitimate, when we apply it to the particular case of representing intermediate stages between two forms which are actually known to exist, in other words, of reconstructing the transitional stages through which the course of evolution must have successively travelled if it has brought about the change from some ancestral type to its presumed descendant. Some little time ago I sent to my friend, Mr Gerhard Heilmann of Copenhagen, a few of my own rough co-ordinate diagrams, including some in which the pelves of certain ancient and primitive birds were compared one with another. Mr Heilmann, who is both a skilled draughtsman and an able morphologist, returned me a set of diagrams which are a vast improvement on my own,
+        <!-- page 758 (PDF 778) -->
+        and which are reproduced in <xref ref="ch17-figure-388"/><ndash/><xref ref="ch17-figure-393" text="global"/>.,<!-- As printed: a full stop before the comma ("393.,"), clearly inked. --> Here we have, as extreme cases, the pelvis of <em>Archaeopteryx</em>, the most ancient of known birds, and that of <em>Apatornis</em>, one of the fossil <q>toothed</q> birds from the North American Cretaceous formations<mdash/>a bird shewing some resemblance to the modern terns. The pelvis of <em>Archaeopteryx</em> is taken as our type, and referred accordingly to
+        <!-- page 759 (PDF 779) -->
+        Cartesian co-ordinates (<xref ref="ch17-figure-388"/>); while the corresponding co-ordinates of the very different pelvis of <em>Apatornis</em> are represented in <xref ref="ch17-figure-389"/>. In <xref ref="ch17-figure-390"/> the outlines of these two co-ordinate systems are superposed upon one another, and those of three intermediate and equidistant co-ordinate systems are interpolated between them. From each of these latter systems, so determined by direct interpolation, a complete co-ordinate diagram is drawn, and the corresponding outline of a pelvis is found from each of these systems of co-ordinates, as in <xref ref="ch17-figure-391"/>, <xref ref="ch17-figure-392" text="global"/>. Finally, in <xref ref="ch17-figure-393"/> the complete series is represented, beginning with the known pelvis of <em>Archaeopteryx</em>, and leading up by our three intermediate hypothetical types to the known pelvis of <em>Apatornis</em>.
+    </p>
+
+    <!-- Original: Figs. 388 and 389, with their captions, p. 757 (PDF 777) -->
+    <figure xml:id="ch17-figure-388">
+        <caption>Pelvis of <em>Archaeopteryx</em>.</caption>
+        <image source="ch17-figure-388" width="50%">
+            <description>
+                <p>Outline of the pelvis of <em>Archaeopteryx</em> in side view, inscribed in a rectangular network whose vertical lines are numbered 1 to 9 above and below and whose horizontal lines are lettered a to h at both sides. The ilium lies along the top, the acetabulum is a small circle near the middle, and the long, slender pubis runs obliquely down to the lower left corner.</p>
+            </description>
+        </image>
+    </figure>
+    <figure xml:id="ch17-figure-389">
+        <caption>Pelvis of <em>Apatornis</em>.</caption>
+        <image source="ch17-figure-389" width="80%">
+            <description>
+                <p>Outline of the pelvis of <em>Apatornis</em> in a deformed network with the same numbering (1 to 9) and lettering (a to h): the network is a long, oblique, curved quadrilateral, very wide at the right and pinched to a narrow point at the lower left, and the pelvis within it is long and low.</p>
+            </description>
+        </image>
+    </figure>
+    <!-- Original: Figs. 390 and 391, with their captions, p. 758 (PDF 778) -->
+    <figure xml:id="ch17-figure-390">
+        <caption>The co-ordinate systems of Figs. 388 and 389, with three intermediate systems interpolated.</caption>
+        <image source="ch17-figure-390" width="100%">
+            <description>
+                <p>The rectangular network of <xref ref="ch17-figure-388"/> and the curved network of <xref ref="ch17-figure-389"/> superposed, with the corresponding numbered and lettered points of the two joined by lines. Along each joining line three intermediate positions are marked, giving the outlines of three interpolated co-ordinate systems between the two.</p>
+            </description>
+        </image>
+    </figure>
+    <figure xml:id="ch17-figure-391">
+        <caption>The first intermediate co-ordinate network, with its corresponding inscribed pelvis.</caption>
+        <image source="ch17-figure-391" width="55%">
+            <description>
+                <p>A network slightly deformed from the rectangular one, its numbered lines 1 to 9 and lettered lines a to h a little curved and inclined, with a pelvis inscribed in it whose shape lies between those of <em>Archaeopteryx</em> and <em>Apatornis</em>, nearer the former.</p>
+            </description>
+        </image>
+    </figure>
+    <!-- Original: Fig. 392, with its caption, p. 759 (PDF 779) -->
+    <figure xml:id="ch17-figure-392">
+        <caption>The second and third intermediate co-ordinate networks, with their corresponding inscribed pelves.</caption>
+        <image source="ch17-figure-392" width="73%">
+            <description>
+                <p>Two further networks, one above the other, each more oblique and curved than the last, approaching the network of <xref ref="ch17-figure-389"/>; each has the numbering 1 to 9 and lettering a to h and an inscribed pelvis that is progressively longer and lower.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- A wider space separates the paragraphs here in the original. -->
+    <p>
+        Among mammalian skulls I will take two illustrations only, one drawn from a comparison of the human skull with that of the higher apes, and another from the group of Perissodactyle
+        <!-- page 760 (PDF 780) -->
+        Ungulates, the group which includes the rhinoceros, the tapir,<!-- The page shows a point with no visible tail at the line end; kept at the sensible reading, a comma. --> and the horse.
+    </p>
+    <p>
+        Let us begin by choosing as our type the skull of <em>Hyrachyus agrarius</em>, Cope, from the Middle Eocene of North America, as figured by Osborn in his Monograph of the Extinct Rhinoceroses<!-- Original: footnote * --><fn xml:id="ch17-fn-osborn-mem"><pubtitle>Mem. Amer. Mus. of Nat. Hist.</pubtitle> i, iii, 1898.</fn> (<xref ref="ch17-figure-394"/>).
+    </p>
+
+    <!-- Original: Fig. 393, with its caption, p. 760 (PDF 780) -->
+    <figure xml:id="ch17-figure-393">
+        <caption>The pelves of <em>Archaeopteryx</em> and of <em>Apatornis</em>, with three transitional types interpolated between them.</caption>
+        <image source="ch17-figure-393" width="55%">
+            <description>
+                <p>Five shaded pelves in side view arranged one below another, from the pelvis of <em>Archaeopteryx</em> at the top, through the three interpolated forms, to that of <em>Apatornis</em> at the bottom; from top to bottom the bones become longer and lower and the pubis lies closer along the ischium. The drawing is initialled and dated 1915 at the lower right.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The many other forms of primitive rhinoceros described in the monograph differ from <em>Hyrachyus</em> in various details<mdash/>in the characters of the teeth, sometimes in the number of the toes, and so forth: and they also differ very considerably in the general
+        <!-- page 761 (PDF 781) -->
+        appearance of the skull. But these differences in the conformation of the skull, conspicuous as they are at first sight, will be found easy to bring under the conception of a simple and homogeneous transformation, such as would result from the application of some not very complicated stress. For instance, the corresponding co-ordinates of <em>Aceratherium tridactylum</em>, as shown in <xref ref="ch17-figure-395"/>, indicate that the essential difference between this skull and the former one may be summed up by saying that the long axis of the skull of <em>Aceratherium</em> has undergone a slight double curvature,<!-- The page shows a point with no visible tail at the line end; kept at the sensible reading, a comma. --> while the upper parts of the skull have at the same time been
+        <!-- page 762 (PDF 782) -->
+        subject to a vertical expansion, or to growth in somewhat greater proportion than the lower parts. Precisely the same changes, on a somewhat greater scale, give us the skull of an existing rhinoceros.
+    </p>
+
+    <!-- Original: Figs. 394 and 395, with their captions, p. 761 (PDF 781) -->
+    <figure xml:id="ch17-figure-394">
+        <caption>Skull of <em>Hyrachyus agrarius</em>. (After Osborn.)</caption>
+        <image source="ch17-figure-394" width="80%">
+            <description>
+                <p>Shaded drawing of the skull and lower jaw of the primitive rhinoceros <em>Hyrachyus</em> in side view, facing left, with the teeth in place, inscribed in a faint rectangular network.</p>
+            </description>
+        </image>
+    </figure>
+    <figure xml:id="ch17-figure-395">
+        <caption>Skull of <em>Aceratherium tridactylum</em>. (After Osborn.)</caption>
+        <image source="ch17-figure-395" width="79%">
+            <description>
+                <p>Shaded drawing of the skull of <em>Aceratherium</em> in side view, facing left, inscribed in the corresponding network: the horizontal lines curve gently in a double curve, and the rows of the upper part of the skull are taller than those of the lower.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Among the species of <em>Aceratherium</em>, the posterior, or occipital, view of the skull presents specific differences which are perhaps more conspicuous than those furnished by the side view; and these differences are very strikingly brought out by the series of conformal transformations which I have represented in <xref ref="ch17-figure-396"/>. In this case it will perhaps be noticed that the correspondence is not always quite accurate in small details. It could easily have been made much more accurate by giving a slightly sinuous curvature to certain of the co-ordinates. But as they stand, the correspondence indicated is very close, and the simplicity of the figures illustrates all the better the general character of the transformation.
+    </p>
+
+    <!-- Original: Fig. 396, with its caption, p. 762 (PDF 782) -->
+    <figure xml:id="ch17-figure-396">
+        <caption>Occipital view of the skulls of various extinct rhinoceroses (<em>Aceratherium</em> spp.). (After Osborn.)</caption>
+        <image source="ch17-figure-396" width="63%">
+            <description>
+                <p>Three shaded drawings of rhinoceros skulls seen from behind, two above and one below, each of a different shape: one broad and low, one tall and narrow, one intermediate. The co-ordinate lines the text speaks of are scarcely visible in the scan.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        By similar and not more violent changes we pass easily to such allied forms as the Titanotheres (<xref ref="ch17-figure-397"/>); and the well-known series of species of <em>Titanotherium</em>, by which Professor Osborn has
+        <!-- page 763 (PDF 783) -->
+        illustrated the evolution of this genus, constitutes a simple and suitable case for the application of our method.
+    </p>
+    <p>
+        But our method enables us to pass over greater gaps than these,<!-- The page shows a point with no visible tail at the line end; kept at the sensible reading, a comma. --> and to discern the general, and to a very large extent even the detailed, resemblances between the skull of the rhinoceros and those of the tapir or the horse. From the Cartesian co-ordinates in which we have begun by inscribing the skull of a primitive rhinoceros, we pass to the tapir's skull (<xref ref="ch17-figure-398"/>), firstly, by converting the rectangular into a triangular network, by which we represent the depression of the anterior and the progressively increasing elevation of the posterior part of the skull; and secondly, by giving to the vertical ordinates a curvature such as to bring about a certain longitudinal compression, or condensation, in the forepart of the skull, especially in the nasal and orbital regions.
+    </p>
+
+    <!-- Original: Figs. 397 and 398, with their captions, p. 763 (PDF 783) -->
+    <figure xml:id="ch17-figure-397">
+        <caption><em>Titanotherium robustum</em>.</caption>
+        <image source="ch17-figure-397" width="45%">
+            <description>
+                <p>Outline of the skull of <em>Titanotherium</em> in side view, facing left, inscribed in a network whose horizontal lines curve upwards at both ends, concave upwards, and whose vertical lines are slightly curved.</p>
+            </description>
+        </image>
+    </figure>
+    <figure xml:id="ch17-figure-398">
+        <caption>Tapir's skull.</caption>
+        <image source="ch17-figure-398" width="55%">
+            <description>
+                <p>Outline of a tapir's skull in side view, facing left, inscribed in a network that is low in front and rises steeply behind, like a triangle opening to the right; its vertical lines are curved and crowded together towards the front.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The conformation of the horse's skull departs from that of our primitive Perissodactyle (that is to say our early type of rhinoceros,<!-- The page shows a point with no visible tail; kept at the sensible reading, a comma. --> <em>Hyrachyus</em>) in a direction that is nearly the opposite of that taken by <em>Titanotherium</em> and by the recent species of rhinoceros. For we perceive, by <xref ref="ch17-figure-399"/>, that the horizontal co-ordinates, which in these latter cases became transformed into curves with the concavity upwards, are curved, in the case of the horse, in the opposite direction. And the vertical ordinates, which are also curved, somewhat in the same fashion as in the tapir, are very nearly equidistant, instead of being, as in that animal, crowded together anteriorly. Ordinates and abscissae form an oblique
+        <!-- page 764 (PDF 784) -->
+        system, as is shown in the figure. In this case I have attempted to produce the network beyond the region which is actually required to include the diagram of the horse's skull, in order to show better the form of the general transformation, with a part only of which we have actually to deal.
+    </p>
+    <p>
+        It is at first sight not a little surprising to find that we can pass, by a cognate and even simpler transformation, from our Perissodactyle skulls to that of the rabbit: but the fact that we can easily do so is a simple illustration of the undoubted affinity which exists between the Rodentia, especially the family of the Leporidae, and the more primitive Ungulates. For my part, I would go further; for I think there is strong reason to believe that the Perissodactyles are more closely related to the Leporidae than the former are to the other Ungulates, or than the Leporidae are to the rest of the Rodentia. Be that as it may, it is obvious from <xref ref="ch17-figure-400"/> that the rabbit's skull conforms to a system of
+        <!-- page 765 (PDF 785) -->
+        co-ordinates corresponding to the Cartesian co-ordinates in which we have inscribed the skull of <em>Hyrachyus</em>, with the difference,<!-- The page shows a point with no visible tail; kept at the sensible reading, a comma. --> firstly, that the horizontal ordinates of the latter are transformed into equidistant curved lines, approximately arcs of circles, with their concavity directed downwards; and secondly, that the vertical ordinates are transformed into a pencil of rays approximately orthogonal to the circular arcs. In short, the configuration of the rabbit's skull is derived from that of our primitive rhinoceros by the unexpectedly simple process of submitting the latter to a strong and uniform flexure in the downward direction (cf. <xref ref="ch17-figure-358" text="custom">Fig. 358, p. 731</xref><!-- As printed: "Fig. 358." with a full stop before "p. 731"; written with a comma, the sensible reading. -->). In the case of the rabbit the configuration of the individual bones does not conform quite so well to the general transformation as it does when we are comparing the several Perissodactyles one with another: and the chief departures from conformity will be found in the size of the orbit and in the outline of the immediately surrounding bones. The simple fact is that the relatively enormous eye of the rabbit constitutes an independent variation, which cannot be brought into the general and fundamental transformation, but must be dealt with
+        <!-- pages 766 and 767 (PDF 786 and 787) carry Fig. 402 and its caption only -->
+        <!-- page 768 (PDF 788) -->
+        separately. The enlargement of the eye, like the modification in form and number of the teeth, is a separate phenomenon, which supplements but in no way contradicts our general comparison of the skulls taken in their entirety.
+    </p>
+
+    <!-- Original: Figs. 399 and 400, with their captions, p. 764 (PDF 784) -->
+    <figure xml:id="ch17-figure-399">
+        <caption>Horse's skull.</caption>
+        <image source="ch17-figure-399" width="65%">
+            <description>
+                <p>Outline of a horse's skull in side view, facing left, inside an oblique network that is drawn well beyond the skull: its horizontal lines curve with the concavity downwards and its curved vertical lines are nearly equidistant, the whole net slanting like a sheared and bent sheet.</p>
+            </description>
+        </image>
+    </figure>
+    <figure xml:id="ch17-figure-400">
+        <caption>Rabbit's skull.</caption>
+        <image source="ch17-figure-400" width="49%">
+            <description>
+                <p>Outline of a rabbit's skull in side view, with its very large orbit, inscribed in a network of concentric circular arcs, concave downwards, crossed by a pencil of rays converging below, as if a rectangular net had been bent strongly downwards.</p>
+            </description>
+        </image>
+    </figure>
+    <!-- Original: Fig. 401, with its caption, p. 765 (PDF 785) -->
+    <figure xml:id="ch17-figure-401">
+        <caption><em>A</em>, outline diagram of the Cartesian co-ordinates of the skull of <em>Hyracotherium</em> or <em>Eohippus</em>, as shewn in <xref ref="ch17-figure-402" text="custom">Fig. 402, A</xref>. <em>H</em>, outline of the corresponding projection of the horse's skull. <em>B</em><ndash/><em>G</em>, intermediate, or interpolated, outlines.</caption>
+        <image source="ch17-figure-401" width="100%">
+            <description>
+                <p>A small rectangle, A, with vertical lines numbered 1 to 11 and horizontal lines lettered a to f, lies inside a much larger curved quadrilateral, H, with the same numbering and lettering; lines join the corresponding points of the two. Along the left side, the outlines of the interpolated networks are marked by the letters G, F, E, D, C, B between H and A. The drawing is initialled and dated 1915 at the lower right.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- A wider space separates the paragraphs here in the original. -->
+    <p>
+        Before we leave the Perissodactyla and their allies, let us look a little more closely into the case of the horse and its immediate relations or ancestors, doing so with the help of a set of diagrams which I again owe to Mr Gerard Heilmann<!-- Original: footnote * --><fn xml:id="ch17-fn-heilmann">These and also other coordinate diagrams will be found in Mr G. Heilmann's book <pubtitle>Fuglenes Afstamning</pubtitle>, 398 pp., Copenhagen, 1916; see especially pp. 368<ndash/>380.</fn>. Here we start afresh, with the skull (<xref ref="ch17-figure-402"/>, <em>A</em>) of <em>Hyracotherium</em> (or <em>Eohippus</em>), inscribed in a simple Cartesian network. At the other end of the series (<em>H</em>) is a skull of Equus, in its own corresponding network; and the intermediate stages (<em>B</em><mdash/><em>G</em>) are all drawn by direct and simple interpolation, as in Mr Heilmann's former series of drawings of <em>Archaeopteryx</em><!-- The t is missing or broken in the print ("Archaeop eryx"). --> and <em>Apatornis</em>. In this present case, the relative magnitudes are shewn, as well as the forms, of the several skulls. Alongside of these reconstructed diagrams, are set figures of certain extinct <q>horses</q> (Equidae or Palaeotheriidae)<!-- Original: footnote †.  The page prints no † in the text; the footnote is hung here as its probable place (see notes). --><fn xml:id="ch17-fn-zittel">Cf. Zittel, <pubtitle>Grundzüge d. Palaeontologie</pubtitle>, p. 463, 1911.</fn>, and in two cases, viz. <em>Mesohippus</em> and <em>Protohippus</em> (<em>M</em>, <em>P</em>), it will be seen that the actual fossil skull coincides in the most perfect fashion with one of the hypothetical forms or stages which our method shews to be implicitly involved in the transition from <em>Hyracotherium</em> to <em>Equus</em>. In a third case, that of <em>Parahippus</em> (<em>Pa</em>), the correspondence (as Mr Heilmann points out) is by no means exact. The outline of this skull comes nearest to that of the hypothetical transition stage <em>D</em>, but the <q>fit</q> is now a bad one; for the skull of <em>Parahippus</em> is evidently a longer, straighter and narrower skull, and differs in other minor characters besides. In short, though some writers have placed <em>Parahippus</em> in the direct line of descent between <em>Equus</em> and <em>Eohippus</em>, we see at once that there is no place for it there, and that it must, accordingly, represent a somewhat divergent branch or offshoot of the Equidae<!-- Original: footnote ‡, running on to p. 769 --><fn xml:id="ch17-fn-scott">Cf. W. B. Scott (<pubtitle>Amer. Journ. of Science</pubtitle>, xlviii, pp. 335<ndash/>374, 1894), <q>We find that any mammalian series at all complete, such as that of the horses, is remarkably continuous, and that the progress of discovery is steadily filling up <!-- the footnote continues on page 769 (PDF 789) --> what few gaps remain. So closely do successive stages follow upon one another that it is sometimes extremely difficult to arrange them all in order, and to distinguish clearly those members which belong in the main line of descent, and those which represent incipient branches. Some phylogenies actually suffer from an embarrassment of riches.</q></fn>. It may be noticed, especially in the case of <em>Protohippus</em><!-- The second t is missing or broken in the print ("Pro ohippus"). -->
+        <!-- page 769 (PDF 789) -->
+        (<em>P</em>), that the configuration of the angle of the jaw does not tally quite so accurately with that of our hypothetical diagrams as do other parts of the skull. As a matter of fact, this region is somewhat variable, in different species of a genus, and even in different individuals of the same species; in the small figure (<em>Pp</em>) of <em>Protohippus placidus</em> the correspondence is more exact.
+    </p>
+
+    <!-- Original: Fig. 402, a full-page figure on p. 766 (PDF 786), continued with the end of its caption on p. 767 (PDF 787) -->
+    <figure xml:id="ch17-figure-402">
+        <caption><em>A</em>, skull of <em>Hyracotherium</em>, from the Eocene, after W. B. Scott; <em>H</em>, skull of horse, represented as a co-ordinate transformation of that of <em>Hyracotherium</em>, and to the same scale of magnitude; <em>B</em><ndash/><em>G</em>, various artificial or imaginary types, reconstructed as intermediate stages between <em>A</em> and <em>H</em>; <em>M</em>, skull of <em>Mesohippus</em>, from the Oligocene, after Scott, for comparison with <em>C</em>; <em>P</em>, skull of <em>Protohippus</em>, from the Miocene, after Cope,<!-- The page shows a point with no visible tail; kept at the sensible reading, a comma. --> for comparison with <em>E</em>; <em>Pp</em>,<!-- likewise --> lower jaw of <em>Protohippus placidus</em> (after Matthew and Gidley), for comparison with <em>F</em>; <em>Mi</em>, <em>Miohippus</em> (after Osborn), <em>Pa</em>, <em>Parahippus</em> (after Peterson), shewing resemblance, but less perfect agreement, with <em>C</em> and <em>D</em>.</caption>
+        <sidebyside widths="49% 49%" valign="top">
+            <image source="ch17-figure-402">
+                <description>
+                    <p>The first page of the figure: three horse skulls in side view, facing left, one below another, lettered H (largest, the modern horse), G and F, each inscribed in a dotted network whose vertical lines are numbered 1 to 11 and whose horizontal lines are lettered a to f. At the lower right is a small lower jaw lettered Pp.</p>
+                </description>
+            </image>
+            <image source="ch17-figure-402b">
+                <description>
+                    <p>The second page of the figure. On the left, four smaller skulls in their networks, lettered E, D, C and B from top to bottom, each smaller than the last. On the right, the skulls of fossil horses drawn without networks, lettered P, Pa, Mi and M, and at the bottom right the smallest skull, A (<em>Hyracotherium</em>), in a rectangular network with lines numbered 1 to 11 and lettered a to f.</p>
+                </description>
+            </image>
+        </sidebyside>
+    </figure>
+
+    <p>
+        In considering this series of figures we cannot but be struck, not only with the regularity of the succession of <q>transformations,</q> but also with the slight and inconsiderable differences which separate the known and recorded stages, and even the two extremes of the whole series. These differences are no greater (save in regard to actual magnitude) than those between one human skull and another, at least if we take into account the older or remoter races; and they are again no greater, but if anything less, than the range of variation, racial and individual, in certain other human bones, for instance the scapula<!-- Original: footnote * --><fn xml:id="ch17-fn-dwight">Cf. Dwight, T., The Range of Variation of the Human Scapula, <pubtitle>Amer. Nat.</pubtitle> xxi, pp. 627<ndash/>638, 1887. Cf. also Turner, <pubtitle>Challenger Rep.</pubtitle> xlvii, on Human Skeletons, p. 86, 1886: <q>I gather both from my own measurements, and those of other observers, that the range of variation in the relative length and breadth of the scapula is very considerable in the same race, so that it needs a large number of bones to enable one to obtain an accurate idea of the mean of the race.</q></fn>.
+    </p>
+
+    <!-- Original: Fig. 403, with its caption, p. 769 (PDF 789) -->
+    <figure xml:id="ch17-figure-403">
+        <caption>Human scapulae (after Dwight). <em>A</em>, Caucasian; <em>B</em>, Negro; <em>C</em>, North American Indian (from Kentucky Mountains).</caption>
+        <image source="ch17-figure-403" width="100%">
+            <description>
+                <p>Three outlines of human shoulder-blades, lettered A, B, C, each inscribed in a co-ordinate network. A is in a rectangular net; B is in a net whose vertical lines are slightly curved and spread; C is in an oblique, distorted net, its lines inclined and converging, and the bone correspondingly skewed.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The variability of this latter bone is great, but it is neither
+        <!-- page 770 (PDF 790) -->
+        surprising nor peculiar; for it is linked with all the considerations of mechanical efficiency and functional modification which we dealt with in <xref ref="ch16" text="custom">our last chapter</xref>. The scapula occupies, as it were, a focus in a very important<!-- A raised dot between "very" and "important" (a speck, or a stray hyphen); not transcribed. --> field of force; and the lines of force converging on it will be very greatly modified by the varying development of the muscles over a large area of the body and of the uses to which they are habitually put.
+    </p>
+
+    <!-- Original: Figs. 404 and 405, with their captions, p. 770 (PDF 790) -->
+    <figure xml:id="ch17-figure-404">
+        <caption>Human skull.</caption>
+        <image source="ch17-figure-404" width="53%">
+            <description>
+                <p>Outline of a human skull in side view, facing right, inscribed in a rectangular network whose vertical lines are numbered 0 to 5 and whose horizontal lines are lettered a to d.</p>
+            </description>
+        </image>
+    </figure>
+    <figure xml:id="ch17-figure-405">
+        <caption>Co-ordinates of chimpanzee's skull, as a projection of the Cartesian co-ordinates of <xref ref="ch17-figure-404" text="custom">Fig. 404</xref>.</caption>
+        <image source="ch17-figure-405" width="55%">
+            <description>
+                <p>The network of <xref ref="ch17-figure-404"/> transformed: the lines lettered a to d are crowded together at the upper left and curve away to the right, and the lines numbered 0 to 5 fan out downwards and to the right, so that the meshes grow larger from top to bottom and from back to front.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        Let us now inscribe in our Cartesian co-ordinates the outline of a human skull (<xref ref="ch17-figure-404"/>), for the purpose of comparing it with the skulls of some of the higher apes. We know beforehand that the main differences between the human and the simian types depend upon the enlargement or expansion of the brain and braincase in man, and the relative diminution or enfeeblement of his jaws. Together with these changes, the <q>facial angle</q> increases from an oblique angle to nearly a right angle in man,
+        <!-- page 771 (PDF 791) -->
+        and the configuration of every constituent bone of the face and skull undergoes an alteration. We do not know to begin with, and we are not shewn by the ordinary methods of comparison, how far these various changes form part of one harmonious and congruent transformation, or whether we are to look, for instance, upon the changes undergone by the frontal, the occipital, the maxillary, and the mandibular regions as a congeries of separate modifications or independent variants. But as soon as we have marked out a number of points in the gorilla's or chimpanzee's skull, corresponding with those which our co-ordinate network intersected in the human skull, we find that these corresponding points may be at once linked up by smoothly curved lines of intersection, which form a new system of co-ordinates and constitute a simple <q>projection</q> of our human skull. The network represented in <xref ref="ch17-figure-405"/> constitutes such a projection of the human skull on what we may call, figuratively speaking, the <q>plane</q> of the chimpanzee; and the full diagram in <xref ref="ch17-figure-406"/> demonstrates the correspondence. In <xref ref="ch17-figure-407"/> I have shewn the similar deformation in the case of a baboon, and it is obvious that the transformation is of precisely the same order, and differs only in an increased intensity or degree of deformation.
+    </p>
+
+    <!-- Original: Figs. 406 and 407, with their captions, p. 771 (PDF 791) -->
+    <figure xml:id="ch17-figure-406">
+        <caption>Skull of chimpanzee.</caption>
+        <image source="ch17-figure-406" width="51%">
+            <description>
+                <p>Outline of a chimpanzee's skull in side view, facing right, with its projecting jaws and teeth, inscribed in the curved network of <xref ref="ch17-figure-405"/>.</p>
+            </description>
+        </image>
+    </figure>
+    <figure xml:id="ch17-figure-407">
+        <caption>Skull of baboon.</caption>
+        <image source="ch17-figure-407" width="44%">
+            <description>
+                <p>Outline of a baboon's skull in side view, facing right, with its long muzzle, inscribed in a network of the same kind, still more strongly deformed, the meshes growing much larger towards the jaws.</p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        In both dimensions, as we pass from above downwards and from behind forwards, the corresponding areas of the network are seen to increase in a gradual and approximately logarithmic order in the lower as compared with the higher type of skull; and, in short, it becomes at once manifest that the modifications of jaws, braincase, and the regions between are all portions of one continuous and integral process. It is of course easy to draw the
+        <!-- page 772 (PDF 792) -->
+        inverse diagrams, by which the Cartesian co-ordinates of the ape are transformed into curvilinear and non-equidistant co-ordinates in man.
+    </p>
+    <p>
+        From this comparison of the gorilla's or chimpanzee's with the human skull we realise that an inherent weakness underlies the anthropologist's method of comparing skulls by reference to a small number of axes. The most important of these are the <q>facial</q> and <q>basicranial</q> axes, which include between them the <q>facial angle.</q> But it is, in the first place, evident that these axes are merely the principal axes of a system of co-ordinates, and that their restricted and isolated use neglects all that can be learned from the filling in of the rest of the co-ordinate network. And, in the second place, the <q>facial axis,</q> for instance, as ordinarily used in the anthropological comparison of one human skull with another, or of the human skull with the gorilla's, is in all cases treated as a straight line; but our investigation has shewn that rectilinear axes only meet the case in the simplest and most closely related transformations; and that, for instance, in the anthropoid skull no rectilinear axis is homologous with a rectilinear axis in a man's skull, but what is a straight line in the one has become a certain definite curve in the other.
+    </p>
+    <p>
+        Mr Heilmann tells me that he has tried, but without success, to obtain a transitional series between the human skull and some prehuman, anthropoid type, which series (as in the case of the Equidae) should be found to contain other known types in direct linear sequence. It appears impossible, however, to obtain such a series, or to pass by successive and continuous gradations through such forms as Mesopithecus, Pithecanthropus, <em>Homo neanderthalensis</em>, and the lower or higher races of modern man. The failure is not the fault of our method. It merely indicates that no one straight line of descent, or of consecutive transformation, exists; but on the contrary, that among human and anthropoid types, recent and extinct, we have to do with a complex problem of divergent, rather than of continuous, variation. And in like manner, easy as it is to correlate the baboon's and chimpanzee's skulls severally with that of man, and easy as it is to see that the chimpanzee's skull is much nearer to the human type than is the baboon's, it is also not difficult to perceive that the series is not,
+        <!-- page 773 (PDF 793) -->
+        strictly speaking, continuous, and that neither of our two apes lies <em>precisely</em> on the same direct line or sequence of deformation by which we may hypothetically connect the other with man.
+    </p>
+    <p>
+        As a final illustration I have drawn the outline of a dog's skull (<xref ref="ch17-figure-408"/>), and inscribed it in a network comparable with the Cartesian network of the human skull in <xref ref="ch17-figure-404"/>. Here we attempt to bridge over a wider gulf than we have crossed in any of our former comparisons. But, nevertheless, it is obvious that our method still holds good, in spite of the fact that there are various specific differences, such as the open or closed orbit, etc., which have to be separately described and accounted for. We see that the chief essential differences in plan between the dog's skull and the man's lie in the fact that, relatively speaking, the former tapers away in front, a triangular taking the place of a rectangular conformation; secondly, that, coincident with the tapering off, there is a progressive elongation, or pulling out, of the whole forepart of the skull; and lastly, as a minor difference, that the straight vertical ordinates of the human skull become curved, with their convexity directed forwards, in the dog. While the net result is that in the dog, just as in the chimpanzee, the brain-pan is smaller and the jaws are larger than in man, it is now conspicuously evident that the co-ordinate network of the ape is by no means intermediate between those which fit the other two. The mode of deformation is on different lines; and, while it may be correct to say that the chimpanzee and the baboon are more brute-like, it would be by no means accurate to assert that they are more dog-like, than man.
+    </p>
+
+    <!-- Original: Fig. 408, with its caption, p. 773 (PDF 793) -->
+    <figure xml:id="ch17-figure-408">
+        <caption>Skull of dog, compared with the human skull of <xref ref="ch17-figure-404" text="custom">Fig. 404</xref>.</caption>
+        <image source="ch17-figure-408" width="62%">
+            <description>
+                <p>Outline of a dog's skull in side view, facing right, inscribed in a network that tapers to a point in front like a triangle, its horizontal lines converging forwards and its vertical lines curved with their convexity forwards, spaced more and more widely along the muzzle.</p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page 774 (PDF 794) -->
+    <p>
+        In this brief account of co-ordinate transformations and of their morphological utility I have dealt with plane co-ordinates only, and have made no mention of the less elementary subject of co-ordinates in three-dimensional space. In theory there is no difficulty whatsoever in such an extension of our method; it is just as easy to refer the form of our fish or of our skull to the rectangular co-ordinates <m>x</m>, <m>y</m>, <m>z</m>, or to the polar co-ordinates <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>, as it is to refer their plane projections to the two axes to which our investigation has been confined. And that it would be advantageous to do so goes without saying; for it is the shape of the solid object, not that of the mere drawing of the object, that we want to understand; and already we have found some of our easy problems in solid geometry leading us (as in the case of the form of the bivalve and even of the univalve shell) quickly in the direction of co-ordinate analysis and the theory of conformal transformations. But this extended theme I have not attempted to pursue, and it must be left to other times, and to other hands. Nevertheless, let us glance for a moment at the sort of simple cases, the simplest possible cases, with which such an investigation might begin; and we have found our plane co-ordinate systems so easily and effectively applicable to certain fishes that we may seek among them for our first and tentative introduction to the three-dimensional field.
+    </p>
+    <p>
+        It is obvious enough that the same method of description and analysis which we have applied to one plane, we may apply to another: drawing by observation, and by a process of trial and error, our various cross-sections and the co-ordinate systems which seem best to correspond. But the new and important problem which now emerges is to <em>correlate</em> the deformation or transformation which we discover in one plane with that which we have observed in another: and at length, perhaps, after grasping the general principles of such correlation, to forecast approximately what is likely to take place in the other two planes of reference when we are acquainted with one, that is to say, to determine the values along one axis in terms of the other two.
+    </p>
+    <p>
+        Let us imagine a common <q>round</q> fish, and a common <q>flat</q> fish, such as a haddock and a plaice. These two fishes are not as nicely adapted for comparison by means of plane co-ordinates as
+        <!-- page 775 (PDF 795) -->
+        some which we have studied, owing to the presence of essentially unimportant, but yet conspicuous differences in the position of the eyes, or in the number of the fins,<mdash/>that is to say in the manner in which the continuous dorsal fin of the plaice appears in the haddock to be cut or scolloped into a number of separate fins. But speaking broadly, and apart from such minor differences as these, it is manifest that the chief factor in the case (so far as we at present see) is simply the broadening out of the plaice's body, as compared with the haddock's, in the dorso-ventral direction, that is to say, along the <m>y</m> axis; in other words, the ratio <m>x/y</m> is much less, (and indeed little more than half as great), in the haddock than in the plaice. But we also recognise at once that while the plaice (as compared with the haddock) is expanded in one direction, it is also flattened, or thinned out, in the other: <m>y</m> increases, but <m>z</m> diminishes, relatively to <m>x</m>. And furthermore, we soon see that this is a common or even a general phenomenon. The high, expanded body in our Antigonia or in our sun-fish is at the same time flattened or <em>compressed</em> from side to side, in comparison with the related fishes which we have chosen as standards of reference or comparison; and conversely, such a fish as the skate, while it is expanded from side to side in comparison with a shark or dogfish, is at the same time flattened or <em>depressed</em> in its vertical section. We proceed then, to enquire whether there be any simple relation of <em>magnitude</em> discernible between these twin factors of expansion and compression; and the very fact that the two dimensions tend to vary <em>inversely</em> already assures us that, in the general process of deformation, the <em>volume</em> is less affected than are the <em>linear dimensions</em>. Some years ago, when I was studying the length-weight co-efficient in fishes (of which we have already spoken in <xref ref="ch3" text="custom">Chap. III</xref>, p. 98<!-- XREF: ch3, page 98 (PDF 118), the weight-length coefficient of fishes -->), that is to say the coefficient <m>k</m> in the formula <m>W = kL^3</m>, or <m>k = W/L^3</m>, I was not a little surprised to find that <m>k</m> was all but identical in two such different looking fishes as our haddock and our plaice: thus indicating that these two fishes, little as they resemble one another externally (though they belong to two closely related families), have approximately the same <em>volume</em> when they are equal in <em>length</em>; or, in other words, that the extent to which the plaice's body has become expanded or broadened is <em>just about
+        <!-- page 776 (PDF 796) -->
+        compensated for</em> by the extent to which it has also got flattened or thinned. In short, if we could permit ourselves to conceive of a haddock being directly transformed into a plaice, a very large part of the change would be simply accounted for by supposing the former fish to be <q>rolled out,</q> as a baker rolls a piece of dough. This is, as it were, an extreme case of the <em>balancement des organes</em>, or <q>compensation of parts.</q>
+    </p>
+    <p>
+        Simple Cartesian co-ordinates will not suffice very well to compare the haddock with the plaice, for the deformation undergone by the former in comparison with the latter is more on the lines of that by which we have compared our Antigonia with our Polyprion: that is to say, the expansion is greater towards the middle of the fish's length, and dwindles away towards either end. But again simplifying our illustration to the utmost, and being content with a rough comparison, we may assert that, when haddock and plaice are brought to the same standard of length, we can inscribe them both (approximately) in rectangular co-ordinate networks, such that <m>Y</m> in the plaice is about twice as great as <m>y</m> in the haddock. But if the volumes of the two fishes be equal, this is as much as to say that <m>xyz</m> in the one case (or rather the summation of all these values) is equal to <m>XYZ</m> in the other; and therefore (since <m>X = x</m>, and <m>Y = 2y</m>), it follows that <m>Z = z/2</m>. When we have drawn our vertical transverse section of the haddock (or projected that fish in the <m>yz</m> plane), we have reason accordingly to anticipate that we can draw a similar projection (or section) of the plaice by simply doubling the <m>y</m>'s and halving the <m>z</m>'s: and, very approximately, this turns out to be the case. The plaice is (in round numbers) just about twice as broad and also just about half as thick as the haddock; and therefore the ratio of breadth to thickness (or <m>y</m> to <m>z</m>) is just about four times as great in the one case as in the other.
+    </p>
+    <p>
+        It is true that this simple, or simplified, illustration carries us but a very little way, and only half prepares us for much greater complications. For instance, we have no right or reason to presume that the equality of weights, or volumes, is a common, much less a general rule. And again, in all cases of more complex deformation, such as that by which we have compared Diodon with the sunfish, we must be prepared for very much more
+        <!-- page 777 (PDF 797) -->
+        recondite methods of comparison and analysis, leading doubtless to very much more complicated results. In this last case, of Diodon and the sunfish, we have seen that the vertical <em>expansion</em> of the latter as compared with the former fish, increases rapidly as we go backwards towards the tail: but we can by no means say that the lateral <em>compression</em> increases in like proportion. If anything, it would seem that the said expansion and compression tend to vary inversely; for the Diodon is very thick in front and greatly thinned away behind, while the flattened sunfish is more nearly of the same thickness all the way along. Interesting as the whole subject is we must meanwhile leave it alone; recognising, however, that if the difficulties of description and representation could be overcome, it is by means of such co-ordinates in space that we should at last obtain an adequate and satisfying picture of the processes of deformation and of the directions of growth<!-- Original: footnote *, of two paragraphs, joined into one since fn holds no p --><fn xml:id="ch17-fn-fechner">There is a paper on the mathematical study of organic forms and organic processes by the learned and celebrated Gustav Theodor Fechner, which I have only lately read, but which would have been of no little use and help to our argument had I known it before. (Ueber die mathematische Behandlung organischer Gestalten und Processe, <pubtitle>Berichte d. k. sächs. Gesellsch., Math.-phys. Cl.</pubtitle>, Leipzig, 1849, pp. 50<ndash/>64.) Fechner's treatment is more purely mathematical and less physical in its scope and bearing than ours, and his paper is but a short one; but the conclusions to which he is led differ little from our own. Let me quote a single sentence which, together with its context, runs precisely on the lines of the discussion with which this chapter of ours began. <q>So ist also die mathematische Bestimmbarkeit im Gebiete des Organischen ganz eben so gut vorhanden als in dem des Unorganischen, und in letzterem eben solchen oder äquivalenten Beschränkungen unterworfen als in ersterem; und nur sofern die unorganischen Formen und das unorganische Geschehen sich einer einfacheren Gesetzlichkeit mehr nähern als die organischen, kann die Approximation im unorganischen Gebiet leichter und weiter getrieben werden als im organischen. Dies wäre der ganze, sonach rein relative, Unterschied.</q> Here in a nutshell, in words written some seventy years ago, is the gist of the whole matter. <!-- A new paragraph of the footnote begins here in the original. --> An interesting little book of Schiaparelli's (which I ought to have known long ago)<mdash/><pubtitle>Forme organiche naturali e forme geometriche pure</pubtitle>, Milano, Hoepli, 1898<mdash/>has likewise come into my hands too late for discussion.</fn>.
     </p>
 </chapter>
