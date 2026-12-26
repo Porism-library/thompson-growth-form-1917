@@ -1,0 +1,10 @@
+entry: ch16
+decisions:
+  - pdf_page: 724
+    where: "(1), animals with comparatively small heads but large and heavy tails"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'small heads but large and heavy tails, such as the anteaters'; heads (set against tails) is right, not 'beads'."
+summary: "The Claude reviewer found nothing. The single automatic check ('heads' on PDF 724) is a false alarm: the page reads 'heads', which the contrast with 'tails' confirms. The transcription is unchanged."
