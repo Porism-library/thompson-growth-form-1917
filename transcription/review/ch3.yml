@@ -1,0 +1,67 @@
+entry: ch3
+decisions:
+  - pdf_page: 83
+    pdf_pages: [83]
+    where: "whole entry: raised decimal points (0·500, 1487{\\cdot}8, {\\cdot}0806) and product full stops"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "The full-size photograph settles what is printed. In Quetelet's table (zooms p83-decimal-0500 and p83-decimal-span: 0·500, 0·494, 98·8, 1·731, 97·2, 95·5) the decimal point is a round dot at the middle of the figures, level with the waist of the 8. The full stops in the footnote 'p. 86.' on the same page (zoom p83-fullstop-footnote) sit on the baseline. So the page prints a raised point, distinct from the full stop, and the entry's '·' / '{\\cdot}' matches the print. That is the evidence. What it cannot settle is the book-wide rule: whether to keep the raised point or change it to '.' is still marked not settled in conventions.md, and a person must decide it. Nothing changed here."
+  - pdf_page: 84
+    where: "footnote * (Fabre), the word 'bas'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The line is Provençal: 'Que te tirasso en bas de sa brutalo pougno'. The page prints 'bas', which is right ('down'). It is not OCR damage."
+  - pdf_page: 93
+    where: "§ The rate of growth in Man, display after 'you plot this against dx, you have'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\,.\\,", "\\cdot"]
+    note: "Zoomed: the dot between 1/y and dy/dx sits at the height of the fraction bars, not on the baseline like the dot in 'y . dx'. It is now written \\cdot. The dot in 'y . dx' stays a baseline full stop."
+  - pdf_page: 100
+    where: "whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page has prose and Fig. 11 only. It has no displayed formulas; the 'lines of their own' are the figure's axis labels."
+  - pdf_page: 128
+    where: "§ The effect of temperature, footnote * (Réaumur's title)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints 'foit' (italic f, like the f in 'faire' and 'fumier'). It is now kept as printed, with a sic comment."
+  - pdf_page: 128
+    where: "§ The effect of temperature, footnote † (de Vries)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page prints 'Arch. Néerl. v. 385–401', with a full stop after the volume number. The comma is now a full stop."
+  - pdf_page: 129
+    where: "whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page has prose, Fig. 25 and a footnote. Its only mathematics is inline (n, x^n); there are no displays."
+  - pdf_page: 158
+    where: "§ Regeneration, or growth and repair, footnote † (Morgan, Haller)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page prints 'epitomised by Haller. Elem. Physiologiae', with a full stop after 'Haller'. The comma is now a full stop."
+  - pdf_page: 160
+    where: "whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page has two lines of prose and Figs. 35 and 36. There are no displayed formulas."
+summary: "Four fixes: 'foit' kept as printed in Réaumur's title, two footnote commas made full stops as printed (p. 128, p. 158), and the raised product dot on p. 93 written as \\cdot. The four automatic checks were false alarms. The raised decimal point is left as a question: the full-size photograph of p. 83 confirms that the page prints a raised point, as transcribed, but whether to keep it is a book-wide rule that conventions.md has not settled."
