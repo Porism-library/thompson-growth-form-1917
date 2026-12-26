@@ -1,0 +1,10 @@
+entry: ch12
+decisions:
+  - pdf_page: 626
+    where: "footnote ‡ (ch12-fn-15, Doflein), German quotation, first line"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: ocr
+    note: "the page prints 'veranlässt' with a clear umlaut; the transcription had 'veranlasst'"
+summary: "The single finding was confirmed on the scan: the lost umlaut in 'veranlässt' in Doflein's quotation (footnote, p. 606) is restored. Nothing else was changed."
