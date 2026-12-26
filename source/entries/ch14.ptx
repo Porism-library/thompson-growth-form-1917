@@ -390,7 +390,7 @@
         count running in the opposite directions): 2/3, 3/5, 5/8, 8/13,
         13/21, 21/34, 34/55, 55/89, 89/144. Now these numbers form a
         very interesting series, which happens to have a number of curious
-        mathematical properties<!-- Original: footnote † --><fn xml:id="ch14-fn-7">This celebrated series, which appears in the continued fraction <m>1 + \cfrac{1}{1+}</m> etc. <!-- The page prints a further "1", with a small dot under it, set above the first "1" of "1 +" (600 dpi zoom); it has no fraction bar and its place in the formula is unclear, so it is left out here. See notes. -->
+        mathematical properties<!-- Original: footnote † --><fn xml:id="ch14-fn-7">This celebrated series, which appears in the continued fraction <m>\cfrac{1}{1 + \cfrac{1}{1+}}</m> etc. <!-- The outer fraction bar is printed only as wide as the digit "1" (seen in the 400 dpi photograph). -->
         and is closely connected with the <em>Sectio aurea</em> or Golden Mean, is commonly called
         the Fibonacci series, after a very learned twelfth century arithmetician (known also
         as Leonardo of Pisa), who has some claims to be considered the introducer of
