@@ -2,7 +2,1220 @@
 <!-- Original: XII. The spiral shells of the Foraminifera -->
 <chapter xml:id="ch12" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The spiral shells of the Foraminifera</title>
+
+    <!-- The chapter's text before the centred italic subheading "Conclusion." (PDF 627). -->
+    <introduction>
+    <!-- page 587 (PDF 607) -->
     <p>
-        Not yet transcribed (printed pages 587-611).
+        We have already dealt in a few simple cases with the shells of
+        the Foraminifera<fn xml:id="ch12-fn-1">Cf. pp. 255<!-- XREF: ch5, page 255 (PDF 275), the shells of the simple Foraminifera (Lagena), probably -->, 463<!-- XREF: ch9, page 463 (PDF 483), the foraminiferal shell built of foreign particles, probably -->, etc.</fn>; and we have seen that wherever the shell is
+        but a single unit or single chamber, its form may be explained
+        in general by the laws of surface tension: the assumption being
+        that the little mass of protoplasm which makes the simple shell
+        behaves as a <em>fluid drop</em>, the form of which is perpetuated when
+        the protoplasm acquires its solid covering. Thus the spherical
+        Orbulinae and the flask-shaped Lagenae represent drops in
+        equilibrium, under various conditions of freedom or constraint;
+        while the irregular, amoeboid body of Astrorhiza is a manifestation
+        not of equilibrium, but of a varying and fluctuating distribution
+        of surface energy. When the foraminiferal shell becomes multilocular,
+        the same general principles continue to hold; the growing
+        protoplasm increases drop by drop, and each successive drop has
+        its particular phenomena of surface energy, manifested at its fluid
+        surface, and tending to confer upon it a certain place in the system
+        and a certain shape of its own.
     </p>
+
+    <p>
+        It is characteristic and even diagnostic of this particular
+        group of Protozoa (1) that development proceeds by a well-marked
+        alternation of rest and of activity<mdash/>of activity during which the
+        protoplasm increases, and of rest during which the shell is formed;
+        (2) that the shell is formed at the outer surface of the protoplasmic
+        organism, and tends to constitute a continuous or all but continuous
+        covering; and it follows (3) from these two factors taken together
+        that each successive increment is added on outside of and distinct
+        from its predecessors, that the successive parts or chambers of
+        <!-- page 588 (PDF 608) -->
+        the shell are of different and successive ages, that one part of the
+        shell is always relatively new, and the rest old in various grades
+        of seniority.
+    </p>
+
+    <p>
+        The forms which we set together in the sister-group of Radiolaria
+        are very differently characterised. Here the cells or vesicles
+        of which each little composite organism is made up are but little
+        separated, and in no way walled off, from one another; the hard
+        skeletal matter tends to be deposited in the form of isolated
+        spicules or of little connected rods or plates, at the angles, the
+        edges or the interfaces of the vesicles; the cells or vesicles form
+        a coordinated and cotemporaneous rather than a successive series.
+        <!-- Fig. 308 stands here on the page; the paragraph runs on below it. -->
+        In a word, the whole quasi-fluid protoplasmic body may be
+        likened to a little mass of froth or foam: that is to say, to an
+        aggregation of simultaneously formed drops or bubbles, whose
+        physical properties and geometrical relations are very different
+        from those of a system of drops or bubbles which are formed one
+        after another, each solidifying before the next is formed.
+    </p>
+
+    <!-- Original: Fig. 308, set across the page in the middle of the paragraph above, PDF 608 -->
+    <figure xml:id="ch12-figure-hastigerina">
+        <caption><em>Hastigerina</em> sp.; to shew the <q>mouth.</q></caption>
+        <image source="ch12-figure-1" width="75%">
+            <description>
+                <p>
+                    Two photographs of a small rounded foraminiferal shell. On the left, the
+                    shell seen from one side: a compact cluster of four or five swollen, rounded
+                    chambers meeting along shallow grooves. On the right, the shell seen edge
+                    on, showing a large, broad, arched opening (the mouth) under the last and
+                    largest chamber, with the smaller earlier chambers visible inside and below
+                    it.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        With the actual origin or mode of development of the foraminiferal
+        shell we are now but little concerned. The main factor
+        is the adsorption, and subsequent precipitation at the surface of
+        the organism, of calcium carbonate,<mdash/>the shell so formed being
+        interrupted by pores or by some larger interspace or <q>mouth</q>
+        (<xref ref="ch12-figure-hastigerina" text="custom">Fig. 308</xref>), which interruptions we may doubtless interpret as
+        being due to unequal distributions of surface energy. In many
+        <!-- page 589 (PDF 609) -->
+        cases the fluid protoplasm <q>picks up</q> sand-grains and other
+        foreign particles, after a fashion which we have already described
+        (p. 463<!-- XREF: ch9, page 463 (PDF 483), the foraminiferal shell built of sand-grains and other foreign particles, probably -->); and it cements these together with more or less of
+        calcareous material. The calcareous shell is a crystalline structure,
+        and the micro-crystals of calcium carbonate are so set that their
+        little prisms radiate outwards in each chamber through the thickness
+        of the wall:<mdash/>which symmetry is subject to corresponding
+        modification when the spherical chambers are more or less symmetrically
+        deformed<fn xml:id="ch12-fn-2">In a few cases, according to Awerinzew and Rhumbler, where the chambers are
+        added on in concentric series, as in Orbitolites, <!-- The comma after "Orbitolites" prints as a dot. -->we have the crystalline structure
+        arranged radially in the radial walls but tangentially in the concentric ones:
+        whereby we tend to obtain, on a minute scale, a system of orthogonal trajectories,
+        comparable to that which we shall presently study in connection with the structure
+        of bone. Cf. S. Awerinzew, Kalkschale der Rhizopoden, <pubtitle>Z. f. w. Z.</pubtitle> lxxiv,
+        pp. 478<ndash/>490. 1903.</fn>.
+    </p>
+
+    <p>
+        In various ways the rounded, drop-like shells of the Foraminifera,
+        both simple and compound, have been artificially
+        imitated. Thus, if small globules of mercury be immersed in
+        water in which a little chromic acid is allowed to dissolve, as the
+        little beads of quicksilver become slowly covered with a crystalline
+        coat of mercuric chromate they assume various forms reminiscent
+        of the monothalamic Foraminifera. The mercuric chromate has
+        a higher atomic volume than the mercury which it replaces, and
+        therefore the fluid contents of the drop are under pressure, which
+        increases with the thickness of the pellicle; hence at some weak
+        spot in the latter the contents will presently burst forth, so forming
+        a mouth to the little shell. Sometimes a long thread is formed,
+        just as in <em>Rhabdammina linearis</em>; and sometimes unduloid
+        swellings make their appearance on such a thread, just as in
+        <em>R. discreta</em>. And again, by appropriate modifications of the
+        experimental conditions, it is possible (as Rhumbler has shewn)
+        to build up a chambered shell<fn xml:id="ch12-fn-3">Rhumbler, L., Die Doppelschalen von Orbitolites und anderer Foraminiferen,
+        etc., <pubtitle>Arch. f. Protistenkunde</pubtitle>, i, pp. 193<ndash/>296, 1902; and other papers. Also <pubtitle>Die
+        Foraminiferen der Planktonexpedition</pubtitle>, i, 1911, pp. 50<ndash/>56.</fn>.
+    </p>
+
+    <p>
+        In a few forms, such as Globigerina and its close allies, the
+        shell is beset during life with excessively long and delicate
+        calcareous spines or needles. It is only in oceanic forms that
+        these are present, because only when poised in water can such
+        <!-- page 590 (PDF 610) -->
+        delicate structures endure; in dead shells, such as we are much
+        more familiar with, every trace of them is broken and rubbed
+        away. The growth of these long needles is explained (as we have
+        already briefly mentioned, on p. 440<!-- XREF: ch9, page 440 (PDF 460), the growth of crystalline spicules by "orientirte Adsorption", probably -->) by the phenomenon which
+        Lehmann calls <em>orientirte Adsorption</em><mdash/>the tendency for a crystalline
+        structure to grow by accretion, not necessarily in the outward form
+        of a <q>crystal,</q> but continuing in any direction or orientation
+        which has once been impressed upon it: in this case the spicular
+        growth is simply in direct continuation of the radial symmetry
+        of the micro-crystalline elements of the shell-wall. Over the
+        surface of the shell the radiating spicules tend to occur in a
+        hexagonal pattern, symmetrically grouped around the pores which
+        perforate the shell. Rhumbler has suggested that this arrangement
+        is due to diffusion-currents, forming little eddies about the
+        base of the pseudopodia issuing from the pores: the idea being
+        borrowed from Bénard, to whom is due the discovery of this type
+        or order of vortices<fn xml:id="ch12-fn-4">Bénard, H., <!-- The page shows "H ," with no full stop printed. -->Les tourbillons cellulaires, <pubtitle>Ann. de Chimie</pubtitle> (8), xxiv, 1901. Cf. <!-- The page shows "xxiv. 1901" with a faint dot, and "Cf" with no full stop printed; the i of "Chimie" is broken. -->
+        also the pattern of cilia on an Infusorian, as figured by Bütschli in Bronn's
+        <pubtitle>Protozoa</pubtitle>, iii, p. 1281, 1887.</fn>. In one of Bénard's experiments a thin
+        layer of paraffin is strewn with particles of graphite, then warmed
+        to melting, whereupon each little solid granule becomes the centre
+        of a vortex; by the interaction of these vortices the particles tend
+        to be repelled to equal distances from one another, and in the
+        end they are found to be arranged in a hexagonal pattern<fn xml:id="ch12-fn-5">A similar hexagonal pattern is obtained by the mutual repulsion of floating
+        magnets in Mr R. W. Wood's experiments, <pubtitle>Phil. Mag.</pubtitle> xlvi, pp. 162<ndash/>164, 1898.</fn>. The
+        analogy is plain between this experiment and those diffusion
+        experiments by which Leduc produces his beautiful hexagonal
+        systems of artificial cells, with which we have dealt in a previous
+        chapter (p. 320<!-- XREF: ch7, page 320 (PDF 340), Leduc's artificial hexagonal cells made by diffusion, probably -->).
+    </p>
+
+    <p>
+        But let us come back to the shell itself, and consider particularly
+        its spiral form. That the shell in the Foraminifera should
+        tend towards a spiral form need not surprise us; for we have
+        learned that one of the fundamental conditions of the production
+        of a concrete spiral is just precisely what we have here, namely
+        the gradual development of a structure by means of successive
+        increments superadded to its exterior, which then form part,
+        successively, of a permanent and rigid structure. This condition
+        <!-- page 591 (PDF 611) -->
+        is obviously forthcoming in the foraminiferal, but not at all in
+        the radiolarian, shell. Our second fundamental condition of the
+        production of a logarithmic spiral is that each successive increment
+        shall be so posited and so conformed that its addition to the
+        system leaves the form of the whole system unchanged. We
+        have now to enquire into this latter condition; and to determine
+        whether the successive increments, or successive chambers, of the
+        foraminiferal shell actually constitute <em>gnomons</em> to the entire
+        structure.
+    </p>
+
+    <p>
+        It is obvious enough that the spiral shells of the Foraminifera
+        closely resemble true logarithmic spirals. Indeed so precisely do
+        the minute shells of many Foraminifera repeat or simulate the
+        spiral shells of Nautilus and its allies that to the naturalists of the
+        early nineteenth century they were known as the <em>Céphalopodes
+        microscopiques</em><fn xml:id="ch12-fn-6">Cf. D'Orbigny, Alc., Tableau méthodique de la classe des Céphalopodes, <pubtitle>Ann.
+        des Sci. Nat.</pubtitle> (1), vii, pp. 245<ndash/>315, 1826; Dujardin, Félix, Observations nouvelles
+        sur les prétendus Céphalopodes microscopiques, <em>ibid.</em> (2), iii, pp. 108, 109, 312<ndash/>315,
+        1835; Recherches sur les organismes inférieurs, <em>ibid.</em> iv, pp. 343<ndash/>377, 1835, etc.</fn>, until Dujardin shewed that their little bodies
+        comprised no complex anatomy of organs, but consisted merely
+        of that slime-like organic matter which he taught us to call
+        <q>sarcode,</q> and which we learned afterwards from Schwann to
+        speak of as <q>protoplasm.</q>
+    </p>
+
+    <!-- Original: Fig. 309, PDF 611 -->
+    <figure xml:id="ch12-figure-nummulina">
+        <caption><em>Nummulina antiquior</em>, R. and V. (After V. von Möller.)</caption>
+        <image source="ch12-figure-2" width="60%">
+            <description>
+                <p>
+                    A section through a flat, coiled foraminiferal shell, cut in the plane of the
+                    coil. Several whorls wind outwards round a small central chamber, each whorl
+                    wider than the one inside it, and each is divided by many narrow, curved,
+                    sloping septa into a row of small chambers. The outer edge of the section is
+                    broken and irregular.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        One striking difference, however, is apparent between the shell
+        of Nautilus and the little nautiloid or rotaline shells of the Foraminifera:
+        namely that the septa in these latter, and in all other
+        <!-- page 592 (PDF 612) -->
+        chambered Foraminifera, are convex outwards (<xref ref="ch12-figure-hastigerina" text="custom">Fig. 308</xref>), <!-- The comma prints as a dot. -->whereas
+        they are concave outwards in Nautilus (Fig. 304<!-- XREF: ch11, Fig. 304 -->) and in the rest
+        of the chambered molluscan shells. The reason is perfectly
+        simple. In both cases the curvature of the septum was determined
+        before it became rigid, and at a time when it had the
+        properties either of a fluid film or an elastic membrane. In both
+        cases the actual curvature is determined by the tensions of the
+        membrane and the pressures to which it was exposed. Now it
+        is obvious that the extrinsic pressure which the tension of the
+        membrane has to withstand is on opposite sides in the two cases.
+        In Nautilus, the pressure to be resisted is that produced by the
+        growing body of the animal, lying to the <em>outer side</em> of the septum,
+        in the outer, wider portion of the tubular shell. In the Foraminifer
+        the septum at the time of its formation was no septum at all;
+        it was but a portion of the convex surface of a drop<mdash/>that portion
+        namely which afterwards became overlapped and enclosed by the
+        succeeding drop; and the curvature of the septum is concave
+        towards the pressure to be resisted, which latter is <em>inside</em> the
+        septum, being simply the hydrostatic pressure of the fluid contents
+        of the drop. The one septum is, speaking generally, the reverse
+        of the other; the organism, so to speak, is outside the one and
+        inside the other; and in both cases alike, the septum tends to
+        assume the form of a surface of minimal area, as permitted, <!-- The comma prints as a dot. -->or as
+        defined, by all the circumstances of the case.
+    </p>
+
+    <p>
+        The logarithmic spiral is easily recognisable in typical cases<fn xml:id="ch12-fn-7">It is obvious that the actual <em>outline</em> of a foraminiferal, just as of a molluscan
+        shell, may depart widely from a logarithmic spiral. When we say here, for short,
+        that the shell <em>is</em> a logarithmic spiral, we merely mean that it is essentially related
+        to one: that it can be inscribed in such a spiral, or that corresponding points
+        (such, for instance, as the centres of gravity of successive chambers, <!-- The comma prints as a dot. -->or the
+        extremities of successive septa) will always be found to lie upon such a spiral.</fn>
+        (and especially where the spire makes more than one visible
+        revolution about the pole), by its fundamental property of continued
+        similarity: that is to say, by reason of the fact that the
+        big many-chambered shell is of just the same shape as the smaller
+        and younger shell<mdash/>which phenomenon is apparent and even
+        obvious in the nautiloid Foraminifera, as in Nautilus itself: but
+        nevertheless the nature of the curve must be verified by careful
+        measurement, just as Moseley determined or verified it in his
+        <!-- page 593 (PDF 613) -->
+        original study of nautilus (cf. p. 518<!-- XREF: ch11, page 518 (PDF 538), Moseley's measurements of the spiral of Nautilus -->). This has accordingly been
+        done, by various writers: and in the first instance by Valerian
+        von Möller, in an elaborate study of Fusulina<mdash/>a palaeozoic genus
+        whose little shells have built up vast tracts of carboniferous
+        limestone over great part of European Russia<fn xml:id="ch12-fn-8">von Möller, V., Die spiral-gewundenen Foraminifera des russischen <!-- The r of "russischen" is broken on the page. -->Kohlenkalks,
+        <pubtitle>Mém. de l'Acad. Imp. Sci., St Pétersbourg</pubtitle> (7), xxv, 1878.</fn>.
+    </p>
+
+    <p>
+        In this genus a growing surface of protoplasm may be conceived
+        as wrapping round and round a small initial chamber, in
+        such a way as to produce a fusiform or ellipsoidal shell<mdash/>a transverse
+        section of which reveals the close-wound spiral coil. The
+        following are examples of measurements of the successive whorls
+        in a couple of species of this genus.
+    </p>
+
+    <!-- Table, PDF 613: breadths of whorls in two species of Fusulina.  Decimals with raised points as printed. -->
+    <tabular halign="center">
+        <row>
+            <cell/>
+            <cell colspan="2"><em>F. cylindrica</em>, Fischer</cell>
+            <cell colspan="2"><em>F. Böcki</em>, v. Möller</cell>
+        </row>
+        <row>
+            <cell/>
+            <cell colspan="4">Breadth (in millimetres).</cell>
+        </row>
+        <row>
+            <cell>Whorl</cell>
+            <cell>Observed</cell>
+            <cell>Calculated</cell>
+            <cell>Observed</cell>
+            <cell>Calculated</cell>
+        </row>
+        <row>
+            <cell>I</cell>
+            <cell>·132</cell>
+            <cell><mdash/></cell>
+            <cell>·079</cell>
+            <cell><mdash/></cell>
+        </row>
+        <row>
+            <cell>II</cell>
+            <cell>·195</cell>
+            <cell>·198</cell>
+            <cell>·120</cell>
+            <cell>·119</cell>
+        </row>
+        <row>
+            <cell>III</cell>
+            <cell>·300</cell>
+            <cell>·297</cell>
+            <cell>·180</cell>
+            <cell>·179</cell>
+        </row>
+        <row>
+            <cell>IV</cell>
+            <cell>·449</cell>
+            <cell>·445</cell>
+            <cell>·264</cell>
+            <cell>·267</cell>
+        </row>
+        <row>
+            <cell>V</cell>
+            <cell><mdash/></cell>
+            <cell><mdash/></cell>
+            <cell>·396</cell>
+            <cell>·401</cell>
+        </row>
+    </tabular>
+
+    <p>
+        In both cases the successive whorls are very nearly in the
+        ratio of <m>1:1{\cdot}5</m>; and on this ratio the calculated values are
+        based.
+    </p>
+
+    <p>
+        Here is another of von Möller's series of measurements of
+        <em>F. cylindrica</em>, the measurements being those of opposite whorls<mdash/>that
+        is to say of whorls 180<degree/> apart:
+    </p>
+
+    <!-- Table, PDF 613: breadths of opposite whorls of F. cylindrica, with their logarithms (mantissae). -->
+    <tabular halign="center">
+        <col halign="left"/>
+        <col/><col/><col/><col/><col/><col/><col/><col/>
+        <row>
+            <cell>Breadth in mm.</cell>
+            <cell>·096</cell>
+            <cell>·117</cell>
+            <cell>·144</cell>
+            <cell>·176</cell>
+            <cell>·216</cell>
+            <cell>·264</cell>
+            <cell>·323</cell>
+            <cell>·395</cell>
+        </row>
+        <row>
+            <cell>Log. of mm.</cell>
+            <cell>·982</cell>
+            <cell>·068</cell>
+            <cell>·158</cell>
+            <cell>·246</cell>
+            <cell>·334</cell>
+            <cell>·422</cell>
+            <cell>·509</cell>
+            <cell>·597</cell>
+        </row>
+        <row>
+            <cell>Diff. of logs.</cell>
+            <cell><mdash/></cell>
+            <cell>·086</cell>
+            <cell>·090</cell>
+            <cell>·088</cell>
+            <cell>·088</cell>
+            <cell>·088</cell>
+            <cell>·087</cell>
+            <cell>·088</cell>
+        </row>
+    </tabular>
+
+    <p>
+        The mean logarithmic difference is here ·088, <m>= \log 1{\cdot}225</m>; or
+        the mean difference of alternate logs (corresponding to a vector
+        angle of <m>2\pi</m>, i.e. to consecutive measurements along the <em>same</em>
+        radius) is ·176, <m>= \log 1{\cdot}5</m>, the same value as before. And this
+        ratio of 1·5 between the breadths of successive whorls corresponds
+        (as we see by our table on p. 534<!-- XREF: ch11, page 534 (PDF 554), the table of constant angles against the ratio of breadths of successive whorls -->) to a constant angle of about
+        <!-- page 594 (PDF 614) -->
+        86<degree/>, or just such a spiral as we commonly meet with in the
+        Ammonites<fn xml:id="ch12-fn-9">As von Möller is careful to explain, Naumann's formula for the <q>cyclocentric
+        conchospiral</q> is appropriate to this and other spiral Foraminifera, since
+        we have in all these cases a central or initial chamber, approximately spherical,
+        about which the logarithmic spiral is coiled (cf. <xref ref="ch12-figure-nummulina" text="custom">Fig. 309</xref>). In species where the
+        central chamber is especially large, Naumann's formula is all the more advantageous.
+        But it is plain that it is only required when we are dealing with
+        diameters, or with radii; so long as we are merely comparing the breadths of
+        <em>successive whorls</em>, the two formulae come to the same thing.</fn> (cf. p. 539<!-- XREF: ch11, page 539 (PDF 559), the constant angle of the spiral in the Ammonites -->).
+    </p>
+
+    <p>
+        In Fusulina, and in some few other Foraminifera (cf. <xref ref="ch12-figure-cornuspira-operculina" text="custom">Fig. 310, A</xref>),
+        the spire seems to wind evenly on, with little or no
+        external sign of the successive periods of growth, or successive
+        chambers of the shell. The septa which mark off the chambers,
+        and correspond to retardations or cessations in the periodicity of
+        growth, are still to be found in sections of the shell of Fusulina;
+        but they are somewhat irregular and comparatively inconspicuous;
+        the measurements we have just spoken of are taken without
+        <!-- Fig. 310 stands here on the page; the paragraph runs on below it. -->
+        reference to the segments or chambers, but only with reference
+        to the whorls, or in other words with direct reference to the
+        vectorial angle.
+    </p>
+
+    <!-- Original: Fig. 310, set in the middle of the paragraph above, PDF 614 -->
+    <figure xml:id="ch12-figure-cornuspira-operculina">
+        <caption>A, <em>Cornuspira foliacea</em>, Phil.; B, <em>Operculina complanata</em>, Defr.</caption>
+        <image source="ch12-figure-3" width="75%">
+            <description>
+                <p>
+                    Two flat coiled shells side by side, labelled A and B. A, Cornuspira: a smooth
+                    disc in which a single undivided tube winds evenly round and round from a
+                    small centre, the whorls widening outwards, with no septa to be seen. B,
+                    Operculina: a flat spiral shell whose last whorl widens rapidly; each whorl is
+                    divided by many curved, closely set septa into narrow chambers, and the
+                    surface is dotted round the centre.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The linear dimensions of successive chambers have been
+        <!-- page 595 (PDF 615) -->
+        measured in a number of cases. Van Iterson<fn xml:id="ch12-fn-10">Van Iterson, G., <pubtitle>Mathem. u. mikrosk.-anat. Studien über Blattstellungen, nebst
+        Betrachtungen über den Schalenbau der Miliolinen</pubtitle>, 331 pp., Jena, 1907.</fn> has done so in
+        various Miliolinidae, with such results as the following:
+    </p>
+
+    <!-- Table, PDF 615: breadths of successive chambers of Triloculina rotunda, under a centred heading in italic. -->
+    <tabular halign="center">
+        <col halign="left"/>
+        <col/><col/><col/><col/><col/><col/><col/><col/><col/><col/>
+        <row>
+            <cell colspan="11" halign="center"><em>Triloculina rotunda</em>, d'Orb.</cell>
+        </row>
+        <row>
+            <cell>No. of chamber <ellipsis/> <ellipsis/></cell>
+            <cell>1</cell>
+            <cell>2</cell>
+            <cell>3</cell>
+            <cell>4</cell>
+            <cell>5</cell>
+            <cell>6</cell>
+            <cell>7</cell>
+            <cell>8</cell>
+            <cell>9</cell>
+            <cell>10</cell>
+        </row>
+        <row>
+            <cell>Breadth of chamber in <m>\mu</m></cell>
+            <cell><mdash/></cell>
+            <cell>34</cell>
+            <cell>45</cell>
+            <cell>61</cell>
+            <cell>84</cell>
+            <cell>114</cell>
+            <cell>142</cell>
+            <cell>182</cell>
+            <cell>246</cell>
+            <cell>319</cell>
+        </row>
+        <row>
+            <cell>Breadth of chamber in <m>\mu</m>, calculated <ellipsis/> <ellipsis/></cell>
+            <cell><mdash/></cell>
+            <cell>34</cell>
+            <cell>45</cell>
+            <cell>60</cell>
+            <cell>79</cell>
+            <cell>105</cell>
+            <cell>140</cell>
+            <cell>187</cell>
+            <cell>243</cell>
+            <cell>319</cell>
+        </row>
+    </tabular>
+
+    <p>
+        Here the mean ratio of breadth of consecutive chambers may
+        be taken as 1·323 (that is to say, the eighth root of 319/34); and
+        the calculated values, as given above, are based on this determination.
+    </p>
+
+    <p>
+        Again, Rhumbler has measured the linear dimensions of a
+        number of rotaline forms, for instance <em>Pulvinulina menardi</em>
+        (Fig. 259<!-- XREF: ch11, Fig. 259 -->): in which common species he finds the mean linear
+        ratio of consecutive chambers to be about 1·187. <!-- The final 7 of "1·187" stands a little above the line, a displaced type. -->In both cases,
+        and especially in the latter, the ratio is not strictly constant from
+        chamber to chamber, but is subject to a small secondary fluctuation<fn xml:id="ch12-fn-11">Hans Przibram asserts that the linear ratio of successive chambers tends in
+        many Foraminifera to approximate to 1·26, which <m>= \sqrt[3]{2}</m>; in other words, that
+        the volumes of successive chambers tend to double. This Przibram would bring
+        into relation with another law, viz. that insects and other arthropods tend to
+        moult, or to metamorphose, just when they double their weights, or increase their
+        linear dimensions in the ratio of <m>1 : \sqrt[3]{2}</m>. (Die Kammerprogression der Foraminiferen
+        als Parallele zur Häutungsprogression der Mantiden, <pubtitle>Arch. f. Entw. Mech.</pubtitle> xxxiv
+        p. 680, 1813.) <!-- "1813" as printed. -->Neither rule seems to me to be well grounded.</fn>.
+    </p>
+
+    <p>
+        When the linear dimensions of successive chambers are in
+        continued proportion, then, in order that the whole shell may
+        constitute a logarithmic spiral, it is necessary that the several
+        chambers should subtend equal angles of revolution at the pole.
+        In the case of the Miliolidae this is obviously the case (<xref ref="ch12-figure-miliolina" text="custom">Fig. 311</xref>);
+        for in this family the chambers lie in two rows (Biloculina), or
+        three rows (Triloculina), or in some other small number of series:
+        so that the angles subtended by them are large, simple fractions
+        of the circular arc, such as 180<degree/> or 120<degree/>. In many of the nautiloid
+        forms, such as Cyclammina (<xref ref="ch12-figure-cyclammina" text="custom">Fig. 312</xref>), the angles subtended,
+        though of less magnitude, are still remarkably constant, as we
+        <!-- page 596 (PDF 616): figures only, Figs. 311 and 312. -->
+        <!-- page 597 (PDF 617) -->
+        may see by <xref ref="ch12-figure-cyclammina-diagram" text="custom">Fig. 313</xref>; where the angle subtended by each chamber
+        is made equal to 20<degree/>, and this diagrammatic figure is not perceptibly
+        different from the other. In some cases the subtended
+        angle is less constant; and in these it would be necessary to equate
+        the several linear dimensions with the corresponding vector angles,
+        according to our equation <m>r = e^{\theta\cot\alpha}</m>. <!-- Base: italic e with a closed eye. Last letter of the exponent read as alpha (open, rounded, no straight stem; PDF 617, 600 dpi). -->It is probable that, by so
+        taking account of variations of <m>\theta</m>, such variations of <m>r</m> as (according
+        to Rhumbler's measurements) Pulvinulina and other genera
+        appear to shew, <!-- The comma prints as a dot. -->would be found to diminish or even to disappear.
+    </p>
+
+    <!-- Original: Fig. 311, PDF 616 (a page of figures only) -->
+    <figure xml:id="ch12-figure-miliolina">
+        <caption>1, 2, <em>Miliolina pulchella</em>, d'Orb.; 3<ndash/>5, <em>M. linnaeana</em>, d'Orb. (After Brady.)</caption>
+        <image source="ch12-figure-4" width="60%">
+            <description>
+                <p>
+                    Drawings of six small elongated, egg-shaped shells in two rows, numbered 1 to
+                    5, with 1 drawn in two views, a and b. Each shell is built of long chambers
+                    folded lengthwise round one another, so that the shell shows two or three
+                    long ridges side by side and a small rounded opening at one end. Figure 1a is
+                    a smooth oval shell; 1b is the same seen end on, showing the mouth; 2 shows
+                    the chambers wrapped round a central groove; 3, 4 and 5 are narrower shells
+                    whose chambers lie in several overlapping, rippled layers.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Fig. 312, PDF 616 (a page of figures only) -->
+    <figure xml:id="ch12-figure-cyclammina">
+        <caption><em>Cyclammina cancellata</em>, Brady.</caption>
+        <image source="ch12-figure-5" width="60%">
+            <description>
+                <p>
+                    Two views of a rounded, flat-sided nautiloid shell. On the left, the side
+                    view: a spiral in which the last whorl wraps round and hides the earlier
+                    ones, divided by many fine, slightly curved septal lines radiating from a
+                    small sunken centre, the surface sprinkled with fine dots. On the right, the
+                    shell seen edge on: a narrow, tall oval, with a field of pores at the top
+                    where the last chamber opens.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- Original: Fig. 313, PDF 617 -->
+    <figure xml:id="ch12-figure-cyclammina-diagram">
+        <caption><em>Cyclammina</em> sp. (Diagrammatic.)</caption>
+        <image source="ch12-figure-6" width="55%">
+            <description>
+                <p>
+                    A diagram of a spiral shell drawn as a rosette of about seventeen petal-like
+                    chambers all meeting at a single central point, the pole. Each chamber spans
+                    the same angle, twenty degrees, and each is a little larger than the one
+                    before, so that their rounded outer ends trace a spiral from the smallest
+                    chambers on the left, round by the bottom and the right, to the largest at the
+                    top. Dashed straight lines radiate
+                    from the pole outwards between the chambers, marking the equal angles.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The law of increase by which each chamber bears a constant
+        ratio of magnitude to the next may be looked upon as a simple
+        consequence of the structural uniformity or homogeneity of the
+        organism: we have merely to suppose (as this uniformity would
+        naturally lead us to do) that the rate of increase is at each instant
+        proportional to the whole existing mass. For if <m>V_0</m>, <m>V_1</m>, etc., be
+        the volumes of the successive chambers, let <m>V_1</m> bear a constant
+        proportion to <m>V_0</m>, so that <m>V_1 = qV_0</m>, and let <m>V_2</m> bear the same
+        proportion to the whole pre-existing volume: then
+        <md>
+            <mrow>V_2 = q(V_0 + V_1) = q(V_0 + qV_0) = qV_0(1 + q) \text{ and } V_2/V_1 = 1 + q.</mrow>
+        </md>
+    </p>
+
+    <!-- page 598 (PDF 618) -->
+    <p>
+        This ratio of <m>1/(1 + q)</m> is easily shewn to be the constant ratio
+        running through the whole series, from chamber to chamber;
+        and if this ratio of volumes be constant, so also are the ratios
+        of corresponding surfaces, and of corresponding linear dimensions,
+        provided always that the successive increments, or successive
+        chambers, are similar in form.
+    </p>
+
+    <p>
+        We have still to discuss the similarity of form and the symmetry
+        of position which characterise the successive chambers, and which,
+        together with the law of continued proportionality of size, are the
+        distinctive characters and the indispensable conditions of a series
+        of <q>gnomons.</q>
+    </p>
+
+    <p>
+        The minute size of the foraminiferal shell or at least of each
+        successive increment thereof, taken in connection with the fluid
+        <!-- Fig. 314 stands here on the page; the paragraph runs on below it. -->
+        or semi-fluid nature of the protoplasmic substance, is enough to
+        suggest that the molecular forces, and especially the force of
+        surface-tension, must exercise a controlling influence over the form
+        of the whole structure; and this suggestion, or belief, is already
+        implied in our statement that each successive increment of growing
+        protoplasm constitutes a separate <em>drop</em>. These <q>drops,</q> partially
+        concealed by their successors, but still shewing in part their
+        rounded outlines, are easily recognisable in the various foraminiferal
+        shells which are illustrated in this chapter.
+    </p>
+
+    <!-- Original: Fig. 314, set in the middle of the paragraph above, PDF 618 -->
+    <figure xml:id="ch12-figure-orbulina">
+        <caption><em>Orbulina universa</em>, d'Orb.</caption>
+        <image source="ch12-figure-7" width="45%">
+            <description>
+                <p>
+                    A photograph of a dark spherical shell, with a second, nearly spherical
+                    chamber of about the same size lying against it and overlapping it, its
+                    edge a pale crescent where it rests on the first sphere. The surface of the
+                    second chamber is finely speckled with pores.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        The accompanying figure represents, to begin with, the spherical
+        shell characteristic of the common, floating, oceanic Orbulina.
+        In the specimen illustrated, a second chamber, superadded to the
+        <!-- page 599 (PDF 619) -->
+        first, <!-- The comma prints as a dot. -->has arisen as a drop of protoplasm which exuded through the
+        pores of the first chamber, accumulated on its surface, and spread
+        over the latter till it came to rest in a position of equilibrium.
+        We may take it that this position of equilibrium is determined,
+        at least in the first instance, <!-- The comma prints as a dot. -->by the <q>law of the constant angle,</q>
+        which holds, or tends to hold, in all cases where the free surface
+        of a given liquid is in contact with a given solid, in presence of
+        another liquid or a gas. The corresponding equations are precisely
+        the same as those which we have used in discussing the
+        form of a drop (on p. 294<!-- XREF: ch7, page 294 (PDF 314), the equations of the angle of contact of a drop resting on a solid, probably -->); though some slight modification must
+        be made in our definitions, inasmuch as the consideration of
+        surface-<em>tension</em> is no longer appropriate at the solid surfaces, and
+        the concept of surface-<em>energy</em> must take its place. Be that as it
+        may, it is enough for us to observe that, in such a case as ours,
+        when a given fluid (namely protoplasm) is in surface contact with
+        a solid (viz. a calcareous shell), in presence of another fluid (sea-water),
+        then the angle of contact, or angle by which the common
+        surface (or interface) of the two liquids abuts against the solid wall,
+        tends to be constant: and that being so, the drop will have a
+        certain definite form, depending (<em>inter alia</em>) on the form of the
+        surface with which it is in contact. After a period of rest, during
+        which the surface of our second drop becomes rigid by calcification,
+        a new period of growth will recur and a new drop of protoplasm
+        be accumulated. Circumstances remaining the same, this new
+        drop will meet the solid surface of the shell at the same angle as
+        did the former one; and, the other forces at work on the system
+        remaining the same, the form of the whole drop, or chamber, will
+        be the same as before.
+    </p>
+
+    <p>
+        According to Rhumbler, this <q>law of the constant angle</q> is
+        the fundamental principle in the mechanical conformation of the
+        foraminiferal shell, and provides for the symmetry of form as
+        well as of position in each succeeding drop of protoplasm: which
+        form and position, once acquired, become rigid and fixed with the
+        onset of calcification. But Rhumbler's explanation brings with
+        it its own difficulties. It is by no means easy of verification, for
+        on the very complicated curved surfaces of the shell it seems to
+        me extraordinarily difficult to measure, or even to recognise, the
+        actual angle of contact: of which angle of contact, by the way,
+        <!-- page 600 (PDF 620) -->
+        but little is known, save only in the particular case where one of
+        the three bodies is air, as when a surface of water is exposed to
+        air and in contact with glass. It is easy moreover to see that in
+        many of our Foraminifera the angle of contact, though it may be
+        constant in homologous positions from chamber to chamber, is
+        by no means constant at all points along the boundary of each
+        chamber. In Cristellaria, for instance (<xref ref="ch12-figure-cristellaria" text="custom">Fig. 315</xref>), it would seem
+        to be (and Rhumbler asserts that it actually is) about 90<degree/> on the
+        outer side and only about 50<degree/> on the inner side of each septal
+        partition; in Pulvinulina (Fig. 259<!-- XREF: ch11, Fig. 259 -->), according to Rhumbler, the
+        angles adjacent to the mouth are of 90<degree/>, and the opposite angles
+        <!-- Fig. 315 stands here on the page; the paragraph runs on below it. -->
+        are of 60<degree/>, in each chamber. For these and other similar discrepancies
+        Rhumbler would account by simply invoking the heterogeneity
+        of the protoplasmic drop: that is to say, by assuming that
+        the protoplasm has a different composition and different properties
+        (including a very different distribution of surface-energy), at
+        points near to and remote from the mouth of the shell. Whether
+        the differences in angle of contact be as great as Rhumbler takes
+        them to be, whether marked heterogeneities of the protoplasm
+        occur, and whether these be enough to account for the differences
+        of angle, I cannot tell. But it seems to me that we had better
+        rest content with a general statement, and that Rhumbler has
+        taken too precise and narrow a view.
+    </p>
+
+    <!-- Original: Fig. 315, set in the middle of the paragraph above, PDF 620 -->
+    <figure xml:id="ch12-figure-cristellaria">
+        <caption><em>Cristellaria reniformis</em>, d'Orb.</caption>
+        <image source="ch12-figure-8" width="40%">
+            <description>
+                <p>
+                    Two views of a small kidney-shaped shell. On the left, the side view: a
+                    flattened shell coiled at its rounded lower end, with a few long, curved
+                    septal lines running from the coil up towards the narrow, pointed upper end.
+                    On the right, the shell seen edge on: a slender, spindle-shaped outline,
+                    pointed at the top and swollen near the bottom.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <!-- page 601 (PDF 621) -->
+    <p>
+        In the molecular growth of a crystal, although we must of
+        necessity assume that each molecule settles down in a position of
+        minimum potential energy, we find it very hard indeed to explain
+        precisely, even in simple cases and after all the labours of modern
+        crystallographers, why this or that position is actually a place of
+        minimum potential. In the case of our little Foraminifer (just
+        as in the case of the crystal), let us then be content to assert that
+        each drop or bead of protoplasm takes up a position of minimum
+        potential energy, in relation to all the circumstances of the case;
+        and let us not attempt, in the present state of our knowledge, to
+        define that position of minimum potential by reference to angle
+        of contact or any other particular condition of equilibrium. In
+        most cases the whole exposed surface, on some portion of which
+        the drop must come to rest, is an extremely complicated one, and
+        the forces involved constitute a system which, in its entirety, is
+        more complicated still: but from the symmetry of the case and
+        the continuity of the whole phenomenon, we are entitled to believe
+        that the conditions are just the same, or very nearly the same,
+        time after time, from one chamber to another: as the one chamber
+        is conformed so will the next tend to be, and as the one is situated
+        relatively to the system so will its successor tend to be situated in
+        turn. The physical law of minimum potential (including also the
+        law of minimal area) is all that we need in order to explain, <em>in
+        general terms</em>, the continued similarity of one chamber to another;
+        and the physiological law of growth, by which a continued proportionality
+        of size tends to run through the series of successive
+        chambers, impresses upon this series of similar increments the
+        form of a logarithmic spiral.
+    </p>
+
+    <p>
+        In each particular case the nature of the logarithmic spiral,
+        as defined by its constant angle, will be chiefly determined by
+        the rate of growth; that is to say by the particular ratio in which
+        each new chamber exceeds its predecessor in magnitude. But
+        shells having the same constant angle (<m>\alpha</m>) <!-- Read as alpha: open, rounded, no straight stem (PDF 621, 600 dpi). -->may still differ from one
+        another in many ways<mdash/>in the general form and relative position
+        of the chambers, in their extent of overlap, and hence in the actual
+        contour and appearance of the shell; and these variations must
+        correspond to particular distributions of energy within the system,
+        which is governed as a whole by the law of minimum potential.
+    </p>
+
+    <!-- page 602 (PDF 622) -->
+    <p>
+        Our problem, then, becomes reduced to that of investigating
+        the possible configurations which may be derived from the successive
+        symmetrical apposition of similar bodies whose magnitudes
+        are in continued proportion; and it is obvious, mathematically
+        speaking, that the various possible arrangements all come under
+        the head of the logarithmic spiral, together with the limiting cases
+        which it includes. Since the difference between one such form
+        and another depends upon the numerical value of certain
+        coefficients of magnitude, it is plain that any one must tend to
+        pass into any other by small and continuous gradations; in
+        other words, that a <em>classification</em> of these forms must (like any
+        classification whatsoever of logarithmic spirals or of any other
+        mathematical curves), be theoretic or <q>artificial.</q> But we may
+        easily make such an artificial classification, and shall probably
+        find it to agree, more or less, with the usual methods of classification
+        recognised by biological students of the Foraminifera.
+    </p>
+
+    <p>
+        Firstly we have the typically spiral shells, which occur in
+        great variety, and which (for our present purpose) we need hardly
+        describe further. We may merely notice how in certain cases,
+        for instance Globigerina, the individual chambers are little removed
+        from spheres; in other words, the area of contact between the
+        adjacent chambers is small. In such forms as Cyclammina and
+        Pulvinulina, on the other hand, each chamber is greatly overlapped
+        by its successor, and the spherical form of each is lost in
+        a marked asymmetry. Furthermore, in Globigerina and some
+        others we have a tendency to the development of a helicoid spiral
+        in space, as in so many of our univalve molluscan shells. The
+        mathematical problem of how a shell should grow, under the
+        assumptions which we have made, would probably find its most
+        general statement in such a case as that of Globigerina, where the
+        whole organism lives and grows freely poised in a medium whose
+        density is little different from its own.
+    </p>
+
+    <p>
+        The majority of spiral forms, on the other hand, are plane
+        or discoid spirals, <!-- The comma prints as a dot. -->and we may take it that in these cases some
+        force has exercised a controlling influence, so as to keep all the
+        chambers in a plane. This is especially the case in forms like
+        Rotalia or Discorbina (<xref ref="ch12-figure-discorbina" text="custom">Fig. 316</xref>), where the organism lives attached
+        to a rock or a frond of sea-weed; for here (just as in the case of
+        <!-- page 603 (PDF 623) -->
+        the coiled tubes which little worms such as Serpula and Spirorbis
+        make, under similar conditions) the spiral disc is itself asymmetrical,
+        its whorls being markedly flattened on their attached surfaces.
+    </p>
+
+    <!-- Original: Fig. 316, PDF 623 -->
+    <figure xml:id="ch12-figure-discorbina">
+        <caption><em>Discorbina bertheloti</em>, d'Orb.</caption>
+        <image source="ch12-figure-9" width="40%">
+            <description>
+                <p>
+                    Three views of one small disc-shaped spiral shell, one above another. At the
+                    top, the flat attached side: a rounded outline showing the last few large
+                    chambers meeting at a central point. In the middle, the shell seen edge on:
+                    a thin, flattened lens, flat below and gently domed above. At the bottom, the
+                    upper side: a flat spiral of chambers growing larger outwards from a small
+                    centre, the surface dotted with pores.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        We may also conceive, among other conditions, the very
+        curious case in which the protoplasm may entirely overspread the
+        surface of the shell without reaching a position of equilibrium;
+        in which case a new shell will be formed <em>enclosing</em> the old one,
+        <!-- page 604 (PDF 624) -->
+        whether the old one be in the form of a single, solitary chamber,
+        or have already attained to the form of a chambered or spiral
+        shell. This is precisely what often happens in the case of Orbulina,
+        when within the spherical shell we find a small, but perfectly
+        formed, spiral <q>Globigerina.</q><fn xml:id="ch12-fn-12">Cf. Schacko, G., Ueber Globigerina-Einschluss bei Orbulina, <pubtitle>Wiegmann's
+        Archiv</pubtitle>, xlix, p. 428, 1883; Brady, <pubtitle>Chall. Rep.</pubtitle>, p. 607, 1884.</fn><!-- The page prints the footnote mark inside the quotation marks, before the full stop: "Globigerina*." -->
+    </p>
+
+    <p>
+        The various Miliolidae (<xref ref="ch12-figure-miliolina" text="custom">Fig. 311</xref>), only differ from the typical
+        spiral, or rotaline forms, in the large angle subtended by each
+        chamber, and the consequent abruptness of their inclination to
+        each other. In these cases the <em>outward</em> appearance of a spiral
+        tends to be lost: and it behoves us to recollect, all the more,
+        that our spiral curve is not necessarily identical with the <em>outline</em>
+        <!-- Fig. 317 stands here on the page; the paragraph runs on below it. -->
+        of the shell, but is always a line drawn through corresponding
+        points in the successive chambers of the latter.
+    </p>
+
+    <!-- Original: Fig. 317, set in the middle of the paragraph above, PDF 624 -->
+    <figure xml:id="ch12-figure-textularia">
+        <caption>A, <em>Textularia trochus</em>, d'Orb. B, <em>T. concava</em>, Karrer.</caption>
+        <image source="ch12-figure-10" width="75%">
+            <description>
+                <p>
+                    Two shells side by side, labelled A and B. A: a broad, cone-shaped shell, wide
+                    and flat-topped and tapering to a blunt point below, its surface crossed by
+                    curved, overlapping bands, the edges of chambers set alternately to one side
+                    and the other. B: an upright, tapering shell of rounded, rough-surfaced
+                    chambers arranged in two alternating rows, like a plait, small at the bottom
+                    and larger towards the top.
+                </p>
+            </description>
+        </image>
+    </figure>
+
+    <p>
+        We reach a limiting case of the logarithmic spiral when the
+        chambers are arranged in a straight line; and the eye will tend
+        to associate with this limiting case the much more numerous forms
+        in which the spiral angle is small, and the shell only exhibits a
+        gentle curve with no succession of enveloping whorls. This
+        constitutes the Nodosarian type (Fig. 87<!-- XREF: ch5, Fig. 87 -->, p. 262<!-- XREF: ch5, page 262 (PDF 282), Fig. 87, Nodosaria scalaris -->); and here again,
+        we must postulate some force which has tended to keep the
+        chambers in a rectilinear series: such for instance as gravity,
+        acting on a system of <q>hanging drops.</q>
+    </p>
+
+    <!-- page 605 (PDF 625) -->
+    <p>
+        In Textularia and its allies (<xref ref="ch12-figure-textularia" text="custom">Fig. 317</xref>), <!-- The comma prints as a dot. -->we have a precise
+        parallel to the helicoid cyme of the botanists (cf. p. 502<!-- XREF: ch11, page 502 (PDF 522), the helicoid cyme -->): that
+        is to say we have a screw translation, perpendicular to the plane
+        of the underlying logarithmic spiral. In other words, in tracing
+        a genetic spiral through the whole succession of chambers, we do
+        so by a continuous vector rotation, through successive angles of
+        180<degree/> (or 120<degree/> in some cases), while the pole moves along an axis
+        perpendicular to the original plane of the spiral.
+    </p>
+
+    <p>
+        Another type is furnished by the <q>cyclic</q> shells of the
+        Orbitolitidae, where small and numerous chambers tend to be
+        added on round and round the system, so building up a circular
+        flattened disc. This again we perceive to be, mathematically, a
+        limiting case of the logarithmic spiral, where the spiral has become
+        a circle and the constant angle is now an angle of 90<degree/>.
+    </p>
+
+    <p>
+        Lastly there are a certain number of Foraminifera in which,
+        without more ado, we may simply say that the arrangement of
+        the chambers is irregular, neither the law of constant ratio of
+        magnitude nor that of constant form being obeyed. The chambers
+        are heaped pell-mell upon one another, and such forms are known
+        to naturalists as the Acervularidae.
+    </p>
+
+    <p>
+        While in these last we have an extreme lack of regularity, <!-- The comma prints as a dot. -->we
+        must not exaggerate the regularity or constancy which the more
+        ordinary forms display. We may think it hard to believe that
+        the simple causes, or simple laws, which we have described should
+        operate, and operate again and again, in millions of individuals to
+        produce the same delicate and complex conformations. But we
+        are taking a good deal for granted if we assert that they do so,
+        and in particular we are assuming, with very little proof, the
+        <q>constancy of species</q> in this group of animals. Just as Verworn
+        has shewn that the typical <em>Amoeba proteus</em>, when a trace of alkali
+        is added to the water in which it lives, tends, by alteration of
+        surface tensions, to protrude the more delicate pseudopodia
+        characteristic of <em>A. radiosa</em>,<mdash/>and again when the water is rendered
+        a little more alkaline, to turn apparently into the so-called <em>A.
+        limax</em>,<mdash/>so it is evident that a very slight modification in the
+        surface-energies concerned, might tend to turn one so-called
+        species into another among the Foraminifera. To what extent
+        this process actually occurs, we do not know.
+    </p>
+
+    <!-- page 606 (PDF 626) -->
+    <p>
+        But that this, or something of the kind, does actually occur
+        we can scarcely doubt. For example in the genus Peneroplis, the
+        first portion of the shell consists of a series of chambers arranged
+        in a spiral or nautiloid series; but as age advances the spiral is
+        apt to be modified in various ways<fn xml:id="ch12-fn-13">Cf. Brady, H. B., <pubtitle>Challenger Rep., Foraminifera</pubtitle>, 1884, p. 203, pl. xiii.</fn>. Sometimes the successive
+        chambers grow rapidly broader, the whole shell becoming fan-shaped.
+        Sometimes the chambers become narrower, till they no
+        longer enfold the earlier chambers but only come in contact each
+        with its immediate predecessor: the result being that the shell
+        straightens out, and (taking into account the earlier spiral portion)
+        may be described as crozier-shaped. Between these extremes of
+        shape, and in regard to other variations of thickness or thinness,
+        roughness or smoothness, and so on, there are innumerable
+        gradations passing one into another and intermixed without regard
+        to geographical distribution:<mdash/><q>wherever Peneroplides abound
+        this wide variation exists, and nothing can be more easy than to
+        pick out a number of striking specimens and give to each a distinctive
+        name, but <em>in no other way can they be divided into
+        <sq>species.</sq></em></q><fn xml:id="ch12-fn-14">Brady, <em>op. cit.</em>, p. 206; Batsch, one of the earliest writers on Foraminifera, <!-- The comma prints as a dot. -->had already noticed that this whole series of ear-shaped and crozier-shaped shells
+        was filled in by gradational forms; <pubtitle>Conchylien des Seesandes</pubtitle>, 1791, p. 4, pl. vi,
+        fig. 15 <em>a</em><ndash/><em>f</em>. See also, in particular, Dreyer, <pubtitle>Peneroplis; eine Studie zur biologischen
+        Morphologie und zur Speciesfrage</pubtitle>, Leipzig, 1898; also Eimer und Fickert, Artbildung
+        und Verwandschaft bei den Foraminiferen, <pubtitle>Tübinger zool. Arbeiten</pubtitle>, iii, p. 35,
+        1899.</fn><!-- The page prints the footnote mark inside the double quotation marks, after the closing single mark: 'species.'†" --> Some writers have wondered at the peculiar
+        variability of this particular shell<fn xml:id="ch12-fn-15">Doflein, <pubtitle>Protozoenkunde</pubtitle>, 1911, p. 263; <q>Was diese Art veranlasst in dieser
+        Weise gelegentlich zu variiren, ist vorläufig noch ganz räthselhaft.</q></fn>; but for all we know of the
+        life-history of the Foraminifera, it may well be that a great
+        number of the other forms which we distinguish as separate species
+        and even genera are no more than temporary manifestations of
+        the same variability<fn xml:id="ch12-fn-16">In the case of Globigerina, some fourteen species (out of a very much larger
+        number of described forms) were allowed by Brady (in 1884) to be distinct; and
+        this list has been, I believe, rather added to than diminished. But these so-called
+        species depend for the most part on slight differences of degree, differences in the
+        angle of the spiral, in the ratio of magnitude of the segments, or in their area of
+        contact one with another. Moreover with the exception of one or two <q>dwarf</q>
+        forms, said to be limited to Arctic and Antarctic waters, there is no principle of
+        geographical distribution to be discerned amongst them. A species found fossil
+        <!-- footnote continues on page 607 (PDF 627) -->
+        in New Britain turns up in the North Atlantic: a species described from the West
+        Indies is rediscovered at the ice-barrier of the Antarctic.</fn>.
+    </p>
+    </introduction>
+
+    <!-- Original: centred italic subheading "Conclusion.", page 607 (PDF 627) -->
+    <section xml:id="ch12-conclusion">
+        <title>Conclusion</title>
+
+        <!-- page 607 (PDF 627) -->
+        <p>
+            If we can comprehend and interpret on some such lines as
+            these the form and mode of growth of the foraminiferal shell, we
+            may also begin to understand two striking features of the group,
+            namely, on the one hand the large number of diverse types or
+            families which exist and the large number of species and varieties
+            within each, and on the other the persistence of forms which in
+            many cases seem to have undergone little change or none at all
+            from the Cretaceous or even from earlier periods to the present
+            day. In few other groups, perhaps only among the Radiolaria,
+            do we seem to possess so nearly complete a picture of all possible
+            transitions between form and form, and of the whole branching
+            system of the evolutionary tree: as though little or nothing of it
+            had ever perished, and the whole web of life, past and present,
+            were as complete as ever. It leads one to imagine that these
+            shells have grown according to laws so simple, so much in harmony
+            with their material, with their environment, and with all the
+            forces internal and external to which they are exposed, that none
+            is better than another and none fitter or less fit to survive. It
+            invites one also to contemplate the possibility of the lines of
+            possible variation being here so narrow and determinate that
+            identical forms may have come independently into being again
+            and again.
+        </p>
+
+        <p>
+            While we can trace in the most complete and beautiful manner
+            the passage of one form into another among these little shells,
+            and ascribe them all at last (if we please) to a series which starts
+            with the simple sphere of Orbulina or with the amoeboid body of
+            Astrorhiza, the question stares us in the face whether this be an
+            <q>evolution</q> which we have any right to correlate with historic
+            <em>time</em>. The mathematician can trace one conic section into
+            another, and <q>evolve</q> for example, through innumerable graded
+            ellipses, the circle from the straight line: which tracing of continuous
+            steps is a true <q>evolution,</q> though time has no part
+            therein. It was after this fashion that Hegel, and for that matter
+            Aristotle himself, was an evolutionist<mdash/>to whom evolution was
+            <!-- page 608 (PDF 628) -->
+            a mental concept, involving order and continuity in thought, but
+            not an actual sequence of events in time. Such a conception of
+            evolution is not easy for the modern biologist to grasp, and harder
+            still to appreciate. And so it is that even those who, like Dreyer<fn xml:id="ch12-fn-17">Dreyer, F., Principien der Gerüstbildung bei Rhizopoden, etc., <pubtitle>Jen. Zeitschr.</pubtitle>
+            xxvi, pp. 204<ndash/>468, 1892.</fn>
+            and like Rhumbler, study the foraminiferal shell as a physical
+            system, who recognise that its whole plan and mode of growth is
+            closely akin to the phenomena exhibited by fluid drops under
+            particular conditions, and who explain the conformation of the
+            shell by help of the same physical principles and mathematical
+            laws<mdash/>yet all the while abate no jot or tittle of the ordinary
+            postulates of modern biology, nor doubt the validity and universal
+            applicability of the concepts of Darwinian evolution. For these
+            writers the <em>biogenetisches Grundgesetz</em> remains impregnable. The
+            Foraminifera remain for them a great family tree, whose actual
+            pedigree is traceable to the remotest ages; in which historical
+            evolution has coincided with progressive change; and in which
+            structural fitness for a particular function (or functions) has
+            exercised its selective action and ensured <q>the survival of the
+            fittest.</q> By successive stages of historic evolution we are supposed
+            to pass from the irregular Astrorhiza to a Rhabdammina with its
+            more concentrated disc; to the forms of the same genus which
+            consist of but a single tube with central chamber; to those where
+            this chamber is more and more distinctly segmented; so to the
+            typical many-chambered Nodosariae; and from these, by another
+            definite advance and later evolution to the spiral Trochamminae.
+            After this fashion, throughout the whole varied series of the
+            Foraminifera, Dreyer and Rhumbler (following Neumayr) recognise
+            so many successions of related forms, one passing into another,
+            and standing towards it in a definite relationship of ancestry or
+            descent. Each evolution of form, from simpler to more complex,
+            is deemed to have been attended by an advantage to the
+            organism, an enhancement of its chances of survival or perpetuation;
+            hence the historically older forms are, on the whole,
+            structurally the simpler; or conversely the simpler forms, such
+            as the simple sphere, were the first to come into being in primeval
+            seas; and finally, the gradual development and increasing
+            <!-- page 609 (PDF 629) -->
+            complication of the individual within its own lifetime is held to
+            be at least a partial recapitulation of the unknown history of
+            its race and dynasty<fn xml:id="ch12-fn-18">A difficulty arises in the case of forms (like Peneroplis) where the young shell
+            appears to be more complex than the old, the first formed portion being closely
+            coiled while the later additions become straight and simple: <q>die biformen Arten
+            verhalten sich, kurz gesagt, <!-- The comma prints as a dot. -->gerade umgekehrt als man nach dem biogenetischen
+            Grundgesetz erwarten sollte,</q> Rhumbler, <em>op. cit.</em>, p. 33 etc.</fn>.
+        </p>
+
+        <p>
+            We encounter many difficulties when we try to extend such
+            concepts as these to the Foraminifera. We are led for instance
+            to assert, as Rhumbler does, that the increasing complexity of the
+            shell, and of the manner in which one chamber is fitted on another,
+            makes for advantage; and the particular advantage on which
+            Rhumbler rests his argument is <em>strength</em>. Increase of strength, <em>die
+            Festigkeitssteigerung</em>, is according to him the guiding principle in
+            foraminiferal evolution, and marks the historic stages of their
+            development in geologic time. But in days gone by I used to
+            see the beach of a little Connemara bay bestrewn with millions
+            upon millions of foraminiferal shells, simple Lagenae, less simple
+            Nodosariae, more complex Rotaliae: all drifted by wave and
+            gentle current from their sea-cradle to their sandy grave: all
+            lying bleached and dead: one more delicate than another, but all
+            (or vast multitudes of them) perfect and unbroken. And so I
+            am not inclined to believe that niceties of form affect the case
+            very much: nor in general that foraminiferal life involves a
+            struggle for existence wherein breakage is a constant danger to
+            be averted, and increased strength an advantage to be ensured<fn xml:id="ch12-fn-19"><q>Das Festigkeitsprinzip als Movens der Weiterentwicklung ist zu interessant
+            und für die Aufstellung meines Systems zu wichtig um die Frage unerörtert zu
+            lassen, warum diese Bevorzügung der Festigkeit stattgefunden hat. Meiner
+            Ansicht nach lautet die Antwort auf diese Frage einfach, weil die Foraminiferen
+            meistens unter Verhältnissen leben, die ihre Schalen in hohem Grade der Gefahr
+            des Zerbrechens aussetzen; es muss also eine fortwahrende <!-- "fortwahrende" as printed, with no umlaut. -->Auslese des Festeren
+            stattfinden,</q> Rhumbler, <em>op. cit.</em>, p. 22.</fn>.
+        </p>
+
+        <p>
+            In the course of the same argument Rhumbler remarks that
+            Foraminifera are absent from the coarse sands and gravels<fn xml:id="ch12-fn-20"><q>Die Foraminiferen kiesige oder grobsandige Gebiete des Meeresbodens
+            <em>nicht lieben</em>, u.s.w.</q>: where the last two words have no particular meaning, save
+            only that (as M. Aurelius says) <q>of things that use to be, we say commonly that
+            they love to be.</q><!-- The closing quotation mark is smudged on the page. --></fn>, as
+            Williamson indeed had observed many years ago: so averting, or
+            <!-- page 610 (PDF 630) -->
+            at least escaping, the dangers of concussion. But this is after
+            all a very simple matter of mechanical analysis. The coarseness
+            or fineness of the sediment on the sea-bottom is a measure of the
+            current: where the current is strong the larger stones are washed
+            clean, where there is perfect stillness the finest mud settles down;
+            and the light, fragile shells of the Foraminifera find their appropriate
+            place, like every other graded sediment, in this spontaneous
+            order of lixiviation.
+        </p>
+
+        <p>
+            The theorem of Organic Evolution is one thing; the problem
+            of deciphering the lines of evolution, the order of phylogeny, the
+            degrees of relationship and consanguinity, is quite another. Among
+            the higher organisms we arrive at conclusions regarding these
+            things by weighing much circumstantial evidence, by dealing with
+            the resultant of many variations, and by considering the probability
+            or improbability of many coincidences of cause and effect; but
+            even then our conclusions are at best uncertain, our judgments
+            are continually open to revision and subject to appeal, and all
+            the proof and confirmation we can ever have is that which comes
+            from the direct, but fragmentary evidence of palaeontology<fn xml:id="ch12-fn-21">In regard to the Foraminifera, <q>die Palaeontologie lässt uns leider an Anfang
+            der Stammesgeschichte fast gänzlich im Stiche,</q> Rhumbler, <em>op. cit.</em>, p. 14.</fn>.
+        </p>
+
+        <p>
+            But in so far as forms can be shewn to depend on the play of
+            physical forces, and the variations of form to be directly due to
+            simple quantitative variations in these, just so far are we thrown
+            back on our guard before the biological conception of consanguinity,
+            and compelled to revise the vague canons which connect
+            classification with phylogeny.
+        </p>
+
+        <p>
+            The physicist explains in terms of the properties of matter,
+            and classifies according to a mathematical analysis, all the drops
+            and forms of drops and associations of drops, all the kinds of
+            froth and foam, which he may discover among inanimate things;
+            and his task ends there. But when such forms, such conformations
+            and configurations, occur among <em>living</em> things, then at once the
+            biologist introduces his concepts of heredity, of historical evolution,
+            of succession in time, of recapitulation of remote ancestry in
+            individual growth, of common origin (unless contradicted by
+            direct evidence) of similar forms remotely separated by geographic
+            space or geologic time, of fitness for a function, of
+            <!-- page 611 (PDF 631) -->
+            adaptation to an environment, of higher and lower, of <q>better</q>
+            and <q>worse.</q> This is the fundamental difference between the
+            <q>explanations</q> of the physicist and those of the biologist.
+        </p>
+
+        <p>
+            In the order of physical and mathematical complexity there is
+            no question of the sequence of historic time. The forces that
+            bring about the sphere, the cylinder or the ellipsoid are the same
+            yesterday and to-morrow. A snow-crystal is the same to-day as
+            when the first snows fell. The physical forces which mould the
+            forms of Orbulina, of Astrorhiza, of Lagena or of Nodosaria to-day
+            were still the same, and for aught we have reason to believe the
+            physical conditions under which they worked were not appreciably
+            different, in that yesterday which we call the Cretaceous epoch;
+            or, for aught we know, throughout all that duration of time which
+            is marked, but not measured, by the geological record.
+        </p>
+
+        <p>
+            In a word, the minuteness of our organism brings its conformation
+            as a whole within the range of the molecular forces; the
+            laws of its growth and form appear to lie on simple lines; what
+            Bergson calls<fn xml:id="ch12-fn-22">The evolutionist theory, as Bergson puts it, <q>consists above all in establishing
+            relations of ideal kinship, and in maintaining that wherever there is this relation of,
+            so to speak, <em>logical</em> affiliation between forms, <em>there is also a relation of chronological
+            succession between the species in which these forms are materialised</em></q>: <pubtitle>Creative
+            Evolution</pubtitle>, 1911, p. 26. Cf. <em>supra</em>, p. 251<!-- XREF: ch5, page 251 (PDF 271), probably the passage on Bergson -->.</fn> the <q>ideal kinship</q> is plain and certain, but the
+            <q>material affiliation</q> is problematic and obscure; and, in the
+            end and upshot, it seems to me by no means certain that the
+            biologist's usual mode of reasoning is appropriate to the case, or
+            that the concept of continuous historical evolution must necessarily,
+            or may safely and legitimately, be employed.
+        </p>
+    </section>
 </chapter>
