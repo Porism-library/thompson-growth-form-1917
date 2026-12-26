@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: D'Arcy Wentworth Thompson, On growth and form, Cambridge, Cambridge University Press, 1917. -->
+<!-- Catalog record: books/thompson-growth-form-1917.yml.  Scan: internet-archive ongrowthform1917thom. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-thompson-growth-form-1917">
+        <title>On growth and form</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Prefatory note, printed pages v-vi -->
+            <xi:include href="entries/preface.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. Introductory, printed pages 1-15 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. On magnitude, printed pages 16-49 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. The rate of growth, printed pages 50-155 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. On the internal form and structure of the cell, printed pages 156-200 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: V. The forms of cells, printed pages 201-276 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: VI. A note on adsorption, printed pages 277-292 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: VII. The forms of tissues or cell-aggregates, printed pages 293-345 -->
+        <xi:include href="entries/ch7.ptx"/>
+        <!-- Original: VIII. The forms of tissues or cell-aggregates (continued), printed pages 346-410 -->
+        <xi:include href="entries/ch8.ptx"/>
+        <!-- Original: IX. On concretions, spicules, and spicular skeletons, printed pages 411-487 -->
+        <xi:include href="entries/ch9.ptx"/>
+        <!-- Original: X. A parenthetic note on geodetics, printed pages 488-492 -->
+        <xi:include href="entries/ch10.ptx"/>
+        <!-- Original: XI. The logarithmic spiral, printed pages 493-586 -->
+        <xi:include href="entries/ch11.ptx"/>
+        <!-- Original: XII. The spiral shells of the Foraminifera, printed pages 587-611 -->
+        <xi:include href="entries/ch12.ptx"/>
+        <!-- Original: XIII. The shapes of horns, and of teeth or tusks: with a note on torsion, printed pages 612-634 -->
+        <xi:include href="entries/ch13.ptx"/>
+        <!-- Original: XIV. On leaf-arrangement, or phyllotaxis, printed pages 635-651 -->
+        <xi:include href="entries/ch14.ptx"/>
+        <!-- Original: XV. On the shapes of eggs, and of certain other hollow structures, printed pages 652-669 -->
+        <xi:include href="entries/ch15.ptx"/>
+        <!-- Original: XVI. On form and mechanical efficiency, printed pages 670-718 -->
+        <xi:include href="entries/ch16.ptx"/>
+        <!-- Original: XVII. On the theory of transformations, or the comparison of related forms, printed pages 719-777 -->
+        <xi:include href="entries/ch17.ptx"/>
+        <!-- Original: Epilogue, printed pages 778-779 -->
+        <xi:include href="entries/epilogue.ptx"/>
+
+        <backmatter>
+            <!-- Original: Index, printed pages 780-793 -->
+            <xi:include href="entries/index.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
