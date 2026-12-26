@@ -1011,7 +1011,7 @@
         But when you take percentages of <m>y</m>, you are determining <m>dy/y</m>, and when
         you plot this against <m>dx</m>, you have
         <md>
-            <mrow>\frac{dy/y}{dx}, \quad \text{or} \quad \frac{dy}{y\,.\,dx}, \quad \text{or} \quad \frac{1}{y}\,.\,\frac{dy}{dx},</mrow>
+            <mrow>\frac{dy/y}{dx}, \quad \text{or} \quad \frac{dy}{y\,.\,dx}, \quad \text{or} \quad \frac{1}{y}\cdot\frac{dy}{dx},</mrow>
         </md>
         that is to say, you are multiplying the thing you wish to represent by another
         quantity which is itself continually varying; and the result is that you are
@@ -2386,7 +2386,7 @@
         <!-- page 108 (PDF 128) -->
         conditions. Réaumur was the first to shew, and the observation
         was repeated by Bonnet<!-- Original: footnote * --><fn>Réaumur: <pubtitle>L'art de faire éclore et élever en toute saison des oiseaux domestiques,
-        soit par le moyen de la chaleur du fumier</pubtitle>, Paris, 1749.</fn>, that the rate of growth or development
+        foit<!-- sic: the page prints "foit" (the 1749 long s read as f) for "soit" --> par le moyen de la chaleur du fumier</pubtitle>, Paris, 1749.</fn>, that the rate of growth or development
         of the chick was dependent on temperature, being retarded at
         temperatures below and somewhat accelerated at temperatures
         above the normal temperature of incubation, that is to say the
@@ -2395,7 +2395,7 @@
         familiar knowledge; the subject was first carefully studied by
         Alphonse De Candolle, and his results and those of his followers
         are discussed in the textbooks of Botany<!-- Original: footnote † --><fn>Cf. (<em>int. al.</em>) de Vries, H., Matériaux pour la connaissance de l'influence de
-        la température sur les plantes, <pubtitle>Arch. Néerl.</pubtitle> v, 385<ndash/>401, 1870. Köppen, Wärme
+        la température sur les plantes, <pubtitle>Arch. Néerl.</pubtitle> v. 385<ndash/>401, 1870. Köppen, Wärme
         und Pflanzenwachstum, <pubtitle>Bull. Soc. Imp. Nat. Moscou</pubtitle>, xliii, pp. 41<ndash/>110, 1870.</fn>.
     </p>
     <!-- Small type in the original: this paragraph. -->
@@ -3597,7 +3597,7 @@
         phenomenon is amply discussed elsewhere, and we need only
         deal with it in its immediate relation to growth<!-- Original: footnote † --><fn>See Professor T. H. Morgan's <pubtitle>Regeneration</pubtitle> (316 pp.), 1901 for a full account
         and copious bibliography. The early experiments on regeneration, by Vallisneri,
-        Réaumur, Bonnet, Trembley, Baster, and others, are epitomised by Haller, <pubtitle>Elem.
+        Réaumur, Bonnet, Trembley, Baster, and others, are epitomised by Haller. <pubtitle>Elem.
         Physiologiae</pubtitle>, viii, p. 156 <em>seq.</em></fn>.
     </p>
     <p>
