@@ -14,4 +14,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page clearly prints 'Carlier, E. W. 211', in alphabetical order between Cariacus and Carnoy; it is a surname, not OCR damage of 'earlier'"
+  - pdf_page: 809
+    where: 'p. 789'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Pseuopriacanthus'
+    corrected: 'Pseudopriacanthus'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Neither finding was an error: the page prints 'Alexeieff' with an ordinary dot on the i, and 'Carlier, E. W.' is a real index name. No changes made to the transcription."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -14,4 +14,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "the page prints the French title \"Histoire de la philosophie moderne\"; \"philosophie\" is correct"
+  - pdf_page: 27
+    where: 'p. 7'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'many mens'' minds'
+    corrected: 'many men''s minds'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer found nothing; both automatic checks (\"hear\", \"philosophie\") were checked on the scan and are correct as transcribed. No changes to the entry."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -64,4 +64,41 @@ decisions:
     verdict: rejected
     cause: misread
     note: "The page has two lines of prose and Figs. 35 and 36. There are no displayed formulas."
+  - pdf_page: 126
+    where: 'p. 106'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'it we could believe'
+    corrected: 'if we could believe'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 129
+    where: 'p. 109'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'warmer regions that'
+    corrected: 'warmer regions than'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 93
+    where: 'p. 73'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(Figs. 2, 3)'
+    corrected: '(Figs. 4, 5)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 148
+    where: 'p. 128'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'curve (<xref ref="ch3-figure-34" text="custom">Fig. 33</xref>'
+    corrected: 'curve (<xref ref="ch3-figure-34" text="custom">Fig. 34</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Four fixes: 'foit' kept as printed in Réaumur's title, two footnote commas made full stops as printed (p. 128, p. 158), and the raised product dot on p. 93 written as \\cdot. The four automatic checks were false alarms. The raised decimal point is left as a question: the full-size photograph of p. 83 confirms that the page prints a raised point, as transcribed, but whether to keep it is a book-wide rule that conventions.md has not settled."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -13,3 +13,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **⋛ (greater, equal or less)**: Three stacked strokes, > over = over <, used for three cases at once ('r′ ⋛ R, respectively'). Write: `\gtreqless`. (see PDF 563)
 - **μ (micron)**: Greek mu used as the unit micron, upright-ish, with a descender at the left: '1 μ', '10⁶ μ'. It is not italic u, which has no descender. Write: `\mu`. (see PDF 60)
 - **raised decimal point and product full stop**: Decimals use a raised point (1·75), clearly above the baseline. Products in formulae use a full stop on the baseline between spaced factors (S = k . L²). Whether to keep the raised point as \cdot (or ·) or normalise it to '.' needs a reviewer's decision. The two dots are easy to tell apart on the page. Write: `1{\cdot}75; k\,.\,L^{2}`. (see PDF 36, 60) **Not settled: a reviewer decides; until then, flag each occurrence.**
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

@@ -14,4 +14,14 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Both marks are clear full stops on the page. The transcription had changed them to commas; they are now set as printed, with comments saying a comma was probably meant."
+  - pdf_page: 302
+    where: 'p. 282, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'auf mechanischer Wege'
+    corrected: 'auf mechanischem Wege'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer made two findings, both about punctuation in the d'Arsonval/Imbert footnote on PDF 301. Both were right: the transcription had silently corrected the printed punctuation. It now follows the page, with comments marking the probable misprints."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

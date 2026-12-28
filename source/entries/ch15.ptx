@@ -776,7 +776,7 @@
             courses which the branch may follow:
             <m>CD</m>, <m>DE</m>, etc., in the diagram, being
             equal distances (<m>= l</m>) along <m>AB</m>. Let
-            us call the angles <m>PCD</m>, <m>PCE</m><!-- "PCE" as printed, confirmed at 600 dpi (PDF 688). -->, <m>x_1</m>, <m>x_2</m>,
+            us call the angles <m>PCD</m>, <m>PDE</m><fn xml:id="ch15-corrected-1">The original prints <m>PCE</m>, an apparent misprint. It is the next angle in the figure.</fn>, <m>x_1</m>, <m>x_2</m>,
             etc.: and the distances <m>CD'</m>, <m>DE'</m>, by
             which each branch exceeds the next in
             length, we shall call <m>l_1</m>, <m>l_2</m>, etc. Now it
