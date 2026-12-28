@@ -221,7 +221,7 @@
         namely that the septa in these latter, and in all other
         <!-- page 592 (PDF 612) -->
         chambered Foraminifera, are convex outwards (<xref ref="ch12-figure-hastigerina" text="custom">Fig. 308</xref>), <!-- The comma prints as a dot. -->whereas
-        they are concave outwards in Nautilus (Fig. 304<!-- XREF: ch11, Fig. 304 -->) and in the rest
+        they are concave outwards in Nautilus (<xref ref="ch11-fig-304" text="custom">Fig. 304</xref>) and in the rest
         of the chambered molluscan shells. The reason is perfectly
         simple. In both cases the curvature of the septum was determined
         before it became rigid, and at a time when it had the
@@ -501,7 +501,7 @@
     <p>
         Again, Rhumbler has measured the linear dimensions of a
         number of rotaline forms, for instance <em>Pulvinulina menardi</em>
-        (Fig. 259<!-- XREF: ch11, Fig. 259 -->): in which common species he finds the mean linear
+        (<xref ref="ch11-fig-259" text="custom">Fig. 259</xref>): in which common species he finds the mean linear
         ratio of consecutive chambers to be about 1·187. <!-- The final 7 of "1·187" stands a little above the line, a displaced type. -->In both cases,
         and especially in the latter, the ratio is not strictly constant from
         chamber to chamber, but is subject to a small secondary fluctuation<fn xml:id="ch12-fn-11">Hans Przibram asserts that the linear ratio of successive chambers tends in
@@ -711,7 +711,7 @@
         chamber. In Cristellaria, for instance (<xref ref="ch12-figure-cristellaria" text="custom">Fig. 315</xref>), it would seem
         to be (and Rhumbler asserts that it actually is) about 90<degree/> on the
         outer side and only about 50<degree/> on the inner side of each septal
-        partition; in Pulvinulina (Fig. 259<!-- XREF: ch11, Fig. 259 -->), according to Rhumbler, the
+        partition; in Pulvinulina (<xref ref="ch11-fig-259" text="custom">Fig. 259</xref>), according to Rhumbler, the
         angles adjacent to the mouth are of 90<degree/>, and the opposite angles
         <!-- Fig. 315 stands here on the page; the paragraph runs on below it. -->
         are of 60<degree/>, in each chamber. For these and other similar discrepancies
@@ -907,7 +907,7 @@
         to associate with this limiting case the much more numerous forms
         in which the spiral angle is small, and the shell only exhibits a
         gentle curve with no succession of enveloping whorls. This
-        constitutes the Nodosarian type (Fig. 87<!-- XREF: ch5, Fig. 87 -->, p. 262<!-- XREF: ch5, page 262 (PDF 282), Fig. 87, Nodosaria scalaris -->); and here again,
+        constitutes the Nodosarian type (<xref ref="ch5-figure-87" text="custom">Fig. 87</xref>, <xref ref="ch5-figure-87" text="custom">p. 262</xref>); and here again,
         we must postulate some force which has tended to keep the
         chambers in a rectilinear series: such for instance as gravity,
         acting on a system of <q>hanging drops.</q>
