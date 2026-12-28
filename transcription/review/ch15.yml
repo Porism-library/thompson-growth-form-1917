@@ -6,4 +6,14 @@ decisions:
     severity: minor
     verdict: question
     note: "The full-size photograph (zoom ch15-p686-krohl-6-8-photo) shows what is printed beyond doubt: the point in '6·8' stands at about mid-height of the figures, well above the baseline. The full stop right after the 8, and the ones after '1893.' and 'p. 301' (zoom ch15-p686-fullstop-p301-photo), sit on the baseline. So the page prints a raised decimal point, and the file's 6{\\cdot}8 is the form conventions.md gives for it. This rests on the photograph, not on the mathematics, which reads the same either way. What is left open is not what the page prints but the book-wide rule: conventions.md leaves open whether the raised point is kept as \\cdot or changed to '.'. A person must decide that rule. The file is unchanged until then."
+  - pdf_page: 688
+    where: 'p. 668'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>PCE</m>'
+    corrected: '<m>PDE</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "There was one finding: the raised decimal point that conventions.md asks reviewers to flag. It is a question because the book-wide rule is still open, and the file is unchanged. I also zoomed the doubtful mark after 'Arteries' in Young's footnote (PDF 689). It is a comma, as transcribed."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

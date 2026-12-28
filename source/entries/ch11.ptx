@@ -1426,10 +1426,9 @@
         <row><cell>67</cell><cell>1·82607</cell><cell>·07702</cell></row>
         <row><cell>57</cell><cell>1·75587</cell><cell>·07020</cell></row>
         <row><cell>48</cell><cell>1·68124</cell><cell>·07463</cell></row>
-        <row><cell>41</cell><cell>1·161278</cell><cell>·06846</cell></row>
+        <row><cell>41</cell><cell>1·61278<tn>Corrected (Porism note, not in the original). The original prints <q>1·161278</q>, an apparent typo. It is the logarithm of 41.</tn></cell><cell>·06846</cell></row>
         <row><cell/><cell/><cell>Mean difference ·07207</cell></row>
     </tabular>
-    <!-- "1·161278" (log 41) is printed so (PDF 541); kept as printed. -->
 
     <p>
         And ·07207 is the logarithm of 1·1805.
@@ -2643,7 +2642,7 @@
     </p>
 
     <p>
-        The case in which <m>\lambda e^{2\pi\cot\alpha} = 1</m>, or <m>-\log\lambda - 2\pi\cot\alpha\log\epsilon</m>, is
+        The case in which <m>\lambda e^{2\pi\cot\alpha} = 1</m>, or <m>-\log\lambda = 2\pi\cot\alpha\log\epsilon</m>, is
         the case represented in <xref ref="ch11-fig-278">Fig. 278</xref>, <m>b</m>: that is to say, the particular
         case, for each value of <m>\alpha</m>, where the consecutive whorls just
         touch, without interspace or overlap. For such cases, then, we

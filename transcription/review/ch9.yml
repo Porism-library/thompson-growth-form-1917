@@ -22,4 +22,41 @@ decisions:
     severity: minor
     verdict: question
     note: "The full-size photograph (zoom ch9-p482-decimal-close4) shows both points in '(·006–·012 mm.)' clearly at mid-height of the figures, unlike the baseline full stop after 'mm' in the same line and those in the footnotes' 'p. 190, 1912.' and '1902.' (zoom ch9-p482-fullstop-fn). So the page prints raised decimal points, and the transcription's literal '·' matches it. What is printed is now settled; the open question is not a reading but a book-wide rule: conventions.md leaves open whether to keep the raised point or normalise it to '.', and asks for every occurrence to be flagged. A person must make that decision. This is the only occurrence in the entry."
+  - pdf_page: 448
+    where: 'p. 428, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Phenonemon'
+    corrected: 'Phenomenon'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 452
+    where: 'p. 432'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'a kindred phenomena'
+    corrected: 'a kindred phenomenon'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 463
+    where: 'p. 443'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'cells was very much'
+    corrected: 'cells were very much'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 493
+    where: 'p. 473'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'four equal cells o the'
+    corrected: 'four equal cells of the'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both checks findings (Alcyonaria, Alcyonium) are rejected: the page prints those spellings, and 'Aley-' is OCR damage in the text layer. The full-size photograph of PDF 482 confirms raised decimal points there, as transcribed; the question stays open only for the book-wide decision that conventions.md defers. The transcription is unchanged."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -7,4 +7,23 @@ decisions:
     verdict: fixed
     cause: ocr
     note: "the page prints 'veranlässt' with a clear umlaut; the transcription had 'veranlasst'"
+  - pdf_page: 629
+    where: 'p. 609, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'fortwahrende'
+    corrected: 'fortwährende'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 630
+    where: 'p. 610, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'leider an Anfang'
+    corrected: 'leider am Anfang'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding was confirmed on the scan: the lost umlaut in 'veranlässt' in Doflein's quotation (footnote, p. 606) is restored. Nothing else was changed."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

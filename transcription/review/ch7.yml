@@ -42,4 +42,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "French conjunction 'donc' inside a French quotation; correct as printed."
+  - pdf_page: 354
+    where: 'p. 334, footnote'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'plûtot'
+    corrected: 'plutôt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "No changes to the transcription. The three OCR-check words are real French (a journal title and a French quotation), and the broken θ on p. 331 is correctly kept as θ with a comment. The raised decimal points and baseline product dots stay open as minor questions, because conventions.md has not yet settled that rule. The 400-dpi photographs of PDF 321 and 344 confirm that the transcription matches what is printed in both."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

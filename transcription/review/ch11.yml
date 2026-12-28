@@ -84,4 +84,14 @@ decisions:
     verdict: fixed
     cause: added
     note: "No rule is printed under the headings; took out bottom=\"minor\"."
+  - pdf_page: 541
+    where: 'p. 521, table'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '1·161278'
+    corrected: '1·61278'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed six things: the accent wrongly added to Zeuthen's title, the doubled footnote mark in the PDF 565 display, and four heading rules that the page does not print. Rejected the footnote-type a/α readings that the sense settles, the raised-point finding and the broken plus on PDF 583. The full-size photograph of PDF 525 settled the last question: the base of r = a^{θ cot α} is printed as an italic a, as transcribed. No questions remain."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

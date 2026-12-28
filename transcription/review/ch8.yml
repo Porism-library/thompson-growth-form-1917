@@ -14,4 +14,14 @@ decisions:
     verdict: rejected
     cause: misread
     note: "The zoom clearly shows 'Alcyonium' (roman c), as transcribed. 'Aleyonium' is how the OCR read it."
+  - pdf_page: 383
+    where: 'p. 363'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'qudarant'
+    corrected: 'quadrant'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two findings, both rejected. The footnote in the Fig. 162 caption cannot be expressed in PreTeXt and its move is already documented. 'Alcyonium' is correct on the page. The transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -7,4 +7,32 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints 'small heads but large and heavy tails, such as the anteaters'; heads (set against tails) is right, not 'beads'."
+  - pdf_page: 700
+    where: 'p. 680'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'directly rest'
+    corrected: 'directly rests'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 711
+    where: 'p. 691'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Fidler, in this'
+    corrected: 'Fidler, in his'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 722
+    where: 'p. 702'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'constituted by the vertical'
+    corrected: 'constituted by the vertebral'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer found nothing. The single automatic check ('heads' on PDF 724) is a false alarm: the page reads 'heads', which the contrast with 'tails' confirms. The transcription is unchanged."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
