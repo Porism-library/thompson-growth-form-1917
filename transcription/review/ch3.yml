@@ -5,7 +5,8 @@ decisions:
     where: "whole entry: raised decimal points (0·500, 1487{\\cdot}8, {\\cdot}0806) and product full stops"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: fixed
+    settled: "Settled by the maintainer (2026-12-30): decimals are written with an ordinary point on the line, 8.41, in the whole book."
     note: "The full-size photograph settles what is printed. In Quetelet's table (zooms p83-decimal-0500 and p83-decimal-span: 0·500, 0·494, 98·8, 1·731, 97·2, 95·5) the decimal point is a round dot at the middle of the figures, level with the waist of the 8. The full stops in the footnote 'p. 86.' on the same page (zoom p83-fullstop-footnote) sit on the baseline. So the page prints a raised point, distinct from the full stop, and the entry's '·' / '{\\cdot}' matches the print. That is the evidence. What it cannot settle is the book-wide rule: whether to keep the raised point or change it to '.' is still marked not settled in conventions.md, and a person must decide it. Nothing changed here."
   - pdf_page: 84
     where: "footnote * (Fabre), the word 'bas'"

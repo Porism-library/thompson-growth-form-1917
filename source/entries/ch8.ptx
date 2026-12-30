@@ -156,10 +156,10 @@
         Now precisely this same volume is, obviously, shut off by a transverse partition of
         area <m>a^{2}</m>, if the third side of the rectangular space be equal to
         <m>a/\pi</m>.
-        And this fraction, if we take <m>a = 1</m>, is equal to 0·318<ellipsis/>, or rather less
+        And this fraction, if we take <m>a = 1</m>, is equal to 0.318<ellipsis/>, or rather less
         than one-third.
         And, as we have just seen, the radius, or side, of the corresponding quarter-cylinder
-        will be twice that fraction, or equal to ·636 times the side of the cubical cell.
+        will be twice that fraction, or equal to .636 times the side of the cubical cell.
     </p>
 
     <p>
@@ -178,12 +178,12 @@
             <description>
                 <p>
                     A square, the side <m>a</m> of a cube seen from above, divided by a vertical
-                    line into a wide strip marked ·682 and a narrow strip marked ·318.
+                    line into a wide strip marked .682 and a narrow strip marked .318.
                     A quarter-circle centred at the top right-hand corner runs from the right
                     side down to the base, cutting off that corner; along it is written
-                    <q><m>\pi/2 \times {\cdot}636a \doteq a</m></q>.
-                    The radius along the right side is marked ·636, and the remaining part of the
-                    base on the left ·364.
+                    <q><m>\pi/2 \times .636a \doteq a</m></q>.
+                    The radius along the right side is marked .636, and the remaining part of the
+                    base on the left .364.
                 </p>
             </description>
         </image>
@@ -210,7 +210,7 @@
         cylindrical would still be the better of the two up to a further limit.
         It is only when the volume to be partitioned off
         <!-- page 351 (PDF 371) -->
-        is no greater than about 0·15, or somewhere about one-seventh, of the whole, that the
+        is no greater than about 0.15, or somewhere about one-seventh, of the whole, that the
         spherical cell-wall in an angle of the cubical cell, that is to say the octant of a
         sphere, is definitely of less area than the quarter-cylinder.
         In the accompanying diagram (<xref ref="ch8-figure-138"/>) the relative areas of the
@@ -224,18 +224,18 @@
             <description>
                 <p>
                     A graph headed <q>Fraction of cube partitioned off.</q>
-                    The horizontal scale runs from ·5 on the left to 0 on the right; the vertical
+                    The horizontal scale runs from .5 on the left to 0 on the right; the vertical
                     scale, marked on the right <q>Area of the several partitions,</q> runs from 0
-                    to 1·5.
-                    A horizontal line at 1·0 is labelled <q>Plane transverse partition.</q>
+                    to 1.5.
+                    A horizontal line at 1.0 is labelled <q>Plane transverse partition.</q>
                     Two curves fall from the upper left to the origin at the lower right: the
-                    upper, <q>Octant of Sphere,</q> starts near 1·5; the lower,
-                    <q>quarter-Cylinder,</q> starts near 1·25.
+                    upper, <q>Octant of Sphere,</q> starts near 1.5; the lower,
+                    <q>quarter-Cylinder,</q> starts near 1.25.
                     The quarter-cylinder curve crosses the plane line at <m>A</m>, the octant
                     curve crosses it at <m>B</m>, and the two curves cross each other at
-                    <m>C</m>, near the height ·67.
+                    <m>C</m>, near the height .67.
                     Vertical lines drop from <m>A</m>, <m>B</m>, <m>C</m> to the points
-                    <m>A'</m>, <m>B'</m>, <m>C'</m> on the horizontal scale, near ·32, ·27 and ·15.
+                    <m>A'</m>, <m>B'</m>, <m>C'</m> on the horizontal scale, near .32, .27 and .15.
                 </p>
             </description>
         </image>
@@ -252,7 +252,7 @@
         greater.
         The point <m>A</m> in the diagram corresponds to the point where the cylindrical
         partition would begin to have an advantage over the plane, that is to say (as we have
-        seen) when the fraction to be cut off is about one-third, or ·318 of the whole.
+        seen) when the fraction to be cut off is about one-third, or .318 of the whole.
         In like manner, at <m>B</m> the spherical octant begins to have an advantage over the
         plane; and it is not till we reach the point <m>C</m> that the spherical octant becomes
         of less area than the quarter-cylinder.
@@ -368,7 +368,7 @@
         And, working out these equations for various values of <m>\beta</m>, we very soon see
         that the vertical partition (<m>V</m>) is the least of the three until
         <m>\beta = 45^{\circ}</m>, at which limit <m>V</m> and <m>O</m> are each equal to
-        <m>1/\sqrt{2} = {\cdot}707</m>; and that again, when <m>\beta = 60^{\circ}</m>,
+        <m>1/\sqrt{2} = .707</m>; and that again, when <m>\beta = 60^{\circ}</m>,
         <m>O</m> and <m>T</m> are each <m>= 1</m>, after which <m>T</m> (whose value always
         <m>= 1</m>) is the shortest of the three partitions.
         And, as we have seen, these results are at once applicable, not only to the case of the
@@ -800,88 +800,88 @@
             </row>
             <row>
                 <cell><m>34^{\circ}\,34'</m></cell>
-                <cell>·7854</cell>
+                <cell>.7854</cell>
                 <cell><m>-</m></cell>
-                <cell>·6033</cell>
+                <cell>.6033</cell>
                 <cell><m>-</m></cell>
-                <cell>1·4514</cell>
+                <cell>1.4514</cell>
                 <cell><m>+</m></cell>
-                <cell>1·2709</cell>
+                <cell>1.2709</cell>
                 <cell><m>=</m></cell>
-                <cell>·0016</cell>
+                <cell>.0016</cell>
             </row>
             <row>
                 <cell><m>35'</m></cell>
-                <cell>·7854</cell>
+                <cell>.7854</cell>
                 <cell></cell>
-                <cell>·6036</cell>
+                <cell>.6036</cell>
                 <cell></cell>
-                <cell>1·4505</cell>
+                <cell>1.4505</cell>
                 <cell></cell>
-                <cell>1·2700</cell>
+                <cell>1.2700</cell>
                 <cell></cell>
-                <cell>·0013</cell>
+                <cell>.0013</cell>
             </row>
             <row>
                 <cell><m>36'</m></cell>
                 <!-- The last figure is broken in the print; it reads as 4, like the rest of the column. -->
-                <cell>·7854</cell>
+                <cell>.7854</cell>
                 <cell></cell>
-                <cell>·6039</cell>
+                <cell>.6039</cell>
                 <cell></cell>
-                <cell>1·4496</cell>
+                <cell>1.4496</cell>
                 <cell></cell>
-                <cell>1·2690</cell>
+                <cell>1.2690</cell>
                 <cell></cell>
-                <cell>·0009</cell>
+                <cell>.0009</cell>
             </row>
             <row>
                 <cell><m>37'</m></cell>
-                <cell>·7854</cell>
+                <cell>.7854</cell>
                 <cell></cell>
-                <cell>·6042</cell>
+                <cell>.6042</cell>
                 <cell></cell>
-                <cell>1·4487</cell>
+                <cell>1.4487</cell>
                 <cell></cell>
-                <cell>1·2680</cell>
+                <cell>1.2680</cell>
                 <cell></cell>
-                <cell>·0005</cell>
+                <cell>.0005</cell>
             </row>
             <row>
                 <cell><m>38'</m></cell>
-                <cell>·7854</cell>
+                <cell>.7854</cell>
                 <cell></cell>
-                <cell>·6045</cell>
+                <cell>.6045</cell>
                 <cell></cell>
-                <cell>1·4478</cell>
+                <cell>1.4478</cell>
                 <cell></cell>
-                <cell>1·2671</cell>
+                <cell>1.2671</cell>
                 <cell></cell>
-                <cell>·0002</cell>
+                <cell>.0002</cell>
             </row>
             <row>
                 <cell><m>39'</m></cell>
-                <cell>·7854</cell>
+                <cell>.7854</cell>
                 <cell></cell>
-                <cell>·6048</cell>
+                <cell>.6048</cell>
                 <cell></cell>
-                <cell>1·4469</cell>
+                <cell>1.4469</cell>
                 <cell></cell>
-                <cell>1·2661</cell>
+                <cell>1.2661</cell>
                 <cell><m>-</m></cell>
-                <cell>·0002</cell>
+                <cell>.0002</cell>
             </row>
             <row>
                 <cell><m>40'</m></cell>
-                <cell>·7854</cell>
+                <cell>.7854</cell>
                 <cell></cell>
-                <cell>·6051</cell>
+                <cell>.6051</cell>
                 <cell></cell>
-                <cell>1·4460</cell>
+                <cell>1.4460</cell>
                 <cell></cell>
-                <cell>1·2652</cell>
+                <cell>1.2652</cell>
                 <cell><m>-</m></cell>
-                <cell>·0005</cell>
+                <cell>.0005</cell>
             </row>
         </tabular>
     </table>
@@ -903,21 +903,21 @@
         He simply tried various ways of dividing a quadrant of paper by means of a circular arc,
         and went on doing so till he got the weights of his two pieces of paper approximately
         equal.
-        The angle, as he thus determined it, was <m>34{\cdot}6^{\circ}</m>, or say
+        The angle, as he thus determined it, was <m>34.6^{\circ}</m>, or say
         <m>34^{\circ}\,36'</m>.
     </p>
 
     <p>
         (2) The position of <m>M</m> on the side of the quadrant <m>OA</m> is given by the
         equation <m>OM = a\,\mathrm{cosec}\,\theta - a\cot\theta</m>: the value of which
-        expression, for the angle which we have just discovered, is ·3028.
+        expression, for the angle which we have just discovered, is .3028.
         That is to say, the radius (or side) of the quadrant will be divided by the new
         partition into two parts, in the proportions of nearly three to seven.
     </p>
 
     <p>
         (3) The length of the arc <m>MP</m> is equal to <m>a\theta\cot\theta</m>; and the value
-        of this for the given angle is ·8751.
+        of this for the given angle is .8751.
         This is as much as to say that the curved partition-wall which we are considering is
         shorter than a radial partition in the proportion of <m>8\tfrac{3}{4}</m> to 10, or
         seven-eights almost exactly.
@@ -929,7 +929,7 @@
         <xref ref="ch8-figure-147"/>) by which the quadrant might also be bisected.
         The length of this partition is obviously equal to the arc of the quadrant (i.e. the
         peripheral wall of the cell) divided by <m>\sqrt{2}</m>; or, in terms of the radius,
-        <m>= \pi/2\sqrt{2} = 1{\cdot}111</m>.
+        <m>= \pi/2\sqrt{2} = 1.111</m>.
         So that, not only is the anticlinal partition (such as we actually find in nature)
         notably the best, but the periclinal one, when it comes to dividing an entire quadrant,
         is very considerably larger even than a radial partition.
@@ -1097,17 +1097,17 @@
                     The left-hand scale, <q>Angle of arc (<m>\alpha</m>) of the prismatic sector,
                     or cell, undergoing division,</q> runs from 0 to <m>90^{\circ}</m>; the
                     right-hand scale, <q>Lengths of the several partitions, in terms of a radius
-                    (<m>r = 1</m>),</q> runs from 0 to 2·0.
+                    (<m>r = 1</m>),</q> runs from 0 to 2.0.
                     A curve marked <m>\alpha</m> falls steeply from <m>A</m>
                     (<m>\alpha = 90^{\circ}</m>, <m>\theta</m> about <m>34\tfrac{1}{2}^{\circ}</m>)
                     through <m>D'</m>, <m>E'</m>, <m>F</m> and <m>B</m> (about <m>52^{\circ}</m>)
                     to the lower right-hand corner.
                     A dotted curve <q><m>RS = \alpha/\sqrt{2}</m></q> falls from the upper left
                     through <m>C</m>, <m>D</m>, <m>E</m> and <m>F''</m>; a dash-dotted curve
-                    <q><m>\theta\cot\theta = MP</m></q> falls from about 1·0 on the left through
+                    <q><m>\theta\cot\theta = MP</m></q> falls from about 1.0 on the left through
                     <m>C'</m>, <m>E</m> and <m>F'</m>; and a rising curve
                     <q><m>\mathrm{cosec}\,\theta - \cot\theta = OM</m></q> climbs from the lower
-                    left through <m>C''</m> and <m>F'''</m> to 1·0 at the right.
+                    left through <m>C''</m> and <m>F'''</m> to 1.0 at the right.
                     Horizontal and vertical guide lines join the lettered points.
                 </p>
             </description>
@@ -1124,7 +1124,7 @@
     <p>
         The limiting values here are (1), <m>C</m>, <m>C'</m>, where the angle of arc is
         <m>90^{\circ}</m>, and where, as we have already seen, the two partition-walls have the
-        relative magnitudes of <m>MP : RS = 0{\cdot}875 : 1{\cdot}111</m>; (2) the point
+        relative magnitudes of <m>MP : RS = 0.875 : 1.111</m>; (2) the point
         <m>D</m>, where <m>RS</m> equals unity, that is to say where the periclinal partition
         has the same length as a radial one; this occurs when <m>\alpha</m> is rather under
         <m>82^{\circ}</m> (cf. the points <m>D</m>, <m>D'</m>); (3) the point <m>E</m>, where
@@ -1146,7 +1146,7 @@
         peripheral angles are somewhat greater than the apical angle <m>\alpha</m>, the
         periclinal partition has a very slight and almost imperceptible advantage over the
         anticlinal, the relative proportions being about as
-        <m>MP : RS = 0{\cdot}73 : 0{\cdot}72</m>.<!-- a speck beside the full stop -->
+        <m>MP : RS = 0.73 : 0.72</m>.<!-- a speck beside the full stop -->
         But if the equilateral triangle be a plane spherical triangle, i.e. a plane triangle
         bounded by circular arcs, then we see that there is no longer any distinction at all
         between our two partitions; <m>MP</m> and <m>RS</m> are now identical.
@@ -1163,7 +1163,7 @@
         If, on the other hand, our cell be an equilateral triangle, then we have to read off the
         point on this curve corresponding to <m>\alpha = 60^{\circ}</m>, and we find it at the
         point <m>F'''</m> (vertically under <m>F</m>), which tells us that the partition now
-        starts 4·5/10, or nearly halfway, along the radial wall.
+        starts 4.5/10, or nearly halfway, along the radial wall.
     </p>
 
     <p>
@@ -1191,7 +1191,7 @@
         <!-- page 368 (PDF 388) -->
         narrower margin of its quadrilateral portion; and these increments will be in
         proportion to the angles of arc, viz. <m>55^{\circ}\,22' : 34^{\circ}\,38'</m>, or as
-        <m>{\cdot}96 : {\cdot}60</m>, i.e. as <m>8 : 5</m>.
+        <m>.96 : .60</m>, i.e. as <m>8 : 5</m>.
         And accordingly, if we may assume (and the assumption is a very plausible one), that,
         just as the quadrant itself divided into two halves after it got to a certain size, so
         each of its two halves will reach the same size before again dividing, it is obvious
@@ -1233,47 +1233,47 @@
     <p>
         Then we see that the area of the original quadrant
         <md>
-            <mrow>= T + Q = \tfrac{1}{4}\pi a^{2} = {\cdot}7854a^{2},</mrow>
+            <mrow>= T + Q = \tfrac{1}{4}\pi a^{2} = .7854a^{2},</mrow>
         </md>
         while the area of <m>T</m>
         <md>
-            <mrow>= Q = {\cdot}3927a^{2}.</mrow>
+            <mrow>= Q = .3927a^{2}.</mrow>
         </md>
     </p>
 
     <p>
         The area of the enlarged sector, <m>p'OA'</m>,
         <md>
-            <mrow>= (a + x)^{2} \times (55^{\circ}\,22') \div 2 = {\cdot}4831\,(a + x)^{2},</mrow>
+            <mrow>= (a + x)^{2} \times (55^{\circ}\,22') \div 2 = .4831\,(a + x)^{2},</mrow>
         </md>
         and the area <m>OPA</m>
         <md>
-            <mrow>= a^{2} \times (55^{\circ}\,22') \div 2 = {\cdot}4831a^{2}.</mrow>
+            <mrow>= a^{2} \times (55^{\circ}\,22') \div 2 = .4831a^{2}.</mrow>
         </md>
         Therefore the area of the added portion, <m>T'</m>,
         <md>
-            <mrow>= {\cdot}4831\,\{(a + x)^{2} - a^{2}\}.</mrow>
+            <mrow>= .4831\,\{(a + x)^{2} - a^{2}\}.</mrow>
         </md>
         And this, by hypothesis,
         <md>
-            <mrow>= T = {\cdot}3927a^{2}.</mrow>
+            <mrow>= T = .3927a^{2}.</mrow>
         </md>
     </p>
 
     <p>
         We get, accordingly, since <m>a = 1</m>,
         <md>
-            <mrow>x^{2} + 2x = {\cdot}3927/{\cdot}4831 = {\cdot}810,</mrow>
+            <mrow>x^{2} + 2x = .3927/.4831 = .810,</mrow>
         </md>
         and, solving,
         <md>
-            <mrow>x + 1 = \sqrt{1{\cdot}81} = 1{\cdot}345,\quad\text{or}\quad x = 0{\cdot}345.</mrow>
+            <mrow>x + 1 = \sqrt{1.81} = 1.345,\quad\text{or}\quad x = 0.345.</mrow>
         </md>
     </p>
 
     <p>
         Working out <m>x'</m> in the same way, we arrive at the approximate value,
-        <m>x' + 1 = 1{\cdot}517</m>.
+        <m>x' + 1 = 1.517</m>.
     </p>
 
     <!-- page 369 (PDF 389) -->
@@ -1281,9 +1281,9 @@
         This is as much as to say that, supposing each cell tends to divide into two halves when
         (and not before) its original size is doubled, then, in our flattened disc, the
         triangular cell <m>T</m> will tend to divide when the radius of the disc has increased
-        by about a third (from 1 to 1·345), but the quadrilateral cell, <m>Q</m>, will not tend
+        by about a third (from 1 to 1.345), but the quadrilateral cell, <m>Q</m>, will not tend
         to divide until the linear dimensions of the disc have increased by about a half (from 1
-        to 1·517).
+        to 1.517).
     </p>
 
     <p>

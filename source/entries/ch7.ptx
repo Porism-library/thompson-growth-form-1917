@@ -506,9 +506,9 @@
         the partition lies midway between the two centres; and the
         length (i.e. the diameter) of the partition-wall, <m>PO</m>, is
         <md>
-            <mrow>2 \sin 60^{\circ} = 1{\cdot}732</mrow>
+            <mrow>2 \sin 60^{\circ} = 1.732</mrow>
         </md>
-        times the radius, or ·866 times the diameter, of each of the cells.
+        times the radius, or .866 times the diameter, of each of the cells.
         This gives us, then, the <em>form</em> of an aggregate of two equal cells
         under uniform conditions.
     </p>
@@ -1620,7 +1620,7 @@
         being <m>d^{2}\,.\,\pi/4</m>. Then, if the diameter (<m>d</m>) of a circular area include <m>n</m> hexagons,
         the area of that circle equals <m>(n\,.\,\delta)^{2} \times \pi/4</m>. And, dividing this number by
         the area of a single hexagon, we obtain for the number of areas in the circle,
-        each equal to a hexagonal facet, the expression <m>n^{2} \times \pi/4 \times 2/\sqrt{3} = 0{\cdot}907n^{2}</m>, or
+        each equal to a hexagonal facet, the expression <m>n^{2} \times \pi/4 \times 2/\sqrt{3} = 0.907n^{2}</m>, or
         <m>9/10\,.\,n^{2}</m>, nearly.
     </p>
 
