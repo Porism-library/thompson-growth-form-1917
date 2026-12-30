@@ -501,52 +501,52 @@
         <row>
             <cell><em>Secale cereale</em></cell>
             <cell>15<ndash/>20</cell>
-            <cell>4·4</cell>
+            <cell>4.4</cell>
         </row>
         <row>
             <cell><em>Lilium auratum</em></cell>
             <cell>19</cell>
-            <cell>7·6</cell>
+            <cell>7.6</cell>
         </row>
         <row>
             <cell><em>Phormium tenax</em></cell>
             <cell>20</cell>
-            <cell>13·0</cell>
+            <cell>13.0</cell>
         </row>
         <row>
             <cell><em>Papyrus antiquorum</em></cell>
             <cell>20</cell>
-            <cell>15·2</cell>
+            <cell>15.2</cell>
         </row>
         <row>
             <cell><em>Molinia coerulea</em></cell>
             <cell>22</cell>
-            <cell>11·0</cell>
+            <cell>11.0</cell>
         </row>
         <row>
             <cell><em>Pincenectia recurvata</em></cell>
             <cell>25</cell>
-            <cell>14·5</cell>
+            <cell>14.5</cell>
         </row>
         <row>
             <cell>Copper wire</cell>
-            <cell>12·1</cell>
-            <cell>1·0</cell>
+            <cell>12.1</cell>
+            <cell>1.0</cell>
         </row>
         <row>
             <cell>Brass <rq/></cell>
-            <cell>13·3</cell>
-            <cell>1·35</cell>
+            <cell>13.3</cell>
+            <cell>1.35</cell>
         </row>
         <row>
             <cell>Iron <rq/></cell>
-            <cell>21·9</cell>
-            <cell>1·0</cell>
+            <cell>21.9</cell>
+            <cell>1.0</cell>
         </row>
         <row>
             <cell>Steel <rq/></cell>
-            <cell>24·6</cell>
-            <cell>1·2</cell>
+            <cell>24.6</cell>
+            <cell>1.2</cell>
         </row>
     </tabular>
 
@@ -1749,7 +1749,7 @@
         the great Clydesdale carthorse was weighed for me by a friend in Dundee.</fn>.
     </p>
 
-    <!-- Table, PDF 723. Decimals with raised points as printed. "Horse (large Clydesdale)"
+    <!-- Table, PDF 723. "Horse (large Clydesdale)"
          is printed over two lines, "Clydes-" / "dale)". Some rows do not add up (camel:
          9·25 + 4·5 = 13·75, not 14·25; llama: 1·75 + ·875 = 2·625, not 2·75; elephant:
          20·5 + 14·75 = 35·25 cwts., not 1 ton 15·75 cwts.); kept as printed. -->
@@ -1772,47 +1772,47 @@
         <row>
             <cell>Camel (Bactrian)</cell>
             <cell><ndash/></cell>
-            <cell>14·25</cell>
-            <cell>9·25</cell>
-            <cell>4·5</cell>
-            <cell>67·3</cell>
-            <cell>32·7</cell>
+            <cell>14.25</cell>
+            <cell>9.25</cell>
+            <cell>4.5</cell>
+            <cell>67.3</cell>
+            <cell>32.7</cell>
         </row>
         <row>
             <cell>Llama</cell>
             <cell><ndash/></cell>
-            <cell>2·75</cell>
-            <cell>1·75</cell>
-            <cell>·875</cell>
-            <cell>66·7</cell>
-            <cell>33·3</cell>
+            <cell>2.75</cell>
+            <cell>1.75</cell>
+            <cell>.875</cell>
+            <cell>66.7</cell>
+            <cell>33.3</cell>
         </row>
         <row>
             <cell>Elephant (Indian)</cell>
             <cell>1</cell>
-            <cell>15·75</cell>
-            <cell>20·5</cell>
-            <cell>14·75</cell>
-            <cell>58·2</cell>
-            <cell>41·8</cell>
+            <cell>15.75</cell>
+            <cell>20.5</cell>
+            <cell>14.75</cell>
+            <cell>58.2</cell>
+            <cell>41.8</cell>
         </row>
         <row>
             <cell>Horse</cell>
             <cell><ndash/></cell>
-            <cell>8·25</cell>
-            <cell>4·75</cell>
-            <cell>3·5</cell>
-            <cell>57·6</cell>
-            <cell>42·4</cell>
+            <cell>8.25</cell>
+            <cell>4.75</cell>
+            <cell>3.5</cell>
+            <cell>57.6</cell>
+            <cell>42.4</cell>
         </row>
         <row>
             <cell>Horse (large Clydesdale)</cell>
             <cell><ndash/></cell>
-            <cell>15·5</cell>
-            <cell>8·5</cell>
-            <cell>7·0</cell>
-            <cell>54·8</cell>
-            <cell>45·2</cell>
+            <cell>15.5</cell>
+            <cell>8.5</cell>
+            <cell>7.0</cell>
+            <cell>54.8</cell>
+            <cell>45.2</cell>
         </row>
     </tabular>
 

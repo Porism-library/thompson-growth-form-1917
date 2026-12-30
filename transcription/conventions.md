@@ -12,7 +12,7 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **∝ (proportional to)**: An open, fish-like sign set between symbols: 'V/S ∝ L'. It is not the Greek α, which is smaller and only appears as a letter. Write: `\propto`. (see PDF 36)
 - **⋛ (greater, equal or less)**: Three stacked strokes, > over = over <, used for three cases at once ('r′ ⋛ R, respectively'). Write: `\gtreqless`. (see PDF 563)
 - **μ (micron)**: Greek mu used as the unit micron, upright-ish, with a descender at the left: '1 μ', '10⁶ μ'. It is not italic u, which has no descender. Write: `\mu`. (see PDF 60)
-- **raised decimal point and product full stop**: Decimals use a raised point (1·75), clearly above the baseline. Products in formulae use a full stop on the baseline between spaced factors (S = k . L²). Whether to keep the raised point as \cdot (or ·) or normalise it to '.' needs a reviewer's decision. The two dots are easy to tell apart on the page. Write: `1{\cdot}75; k\,.\,L^{2}`. (see PDF 36, 60) **Not settled: a reviewer decides; until then, flag each occurrence.**
+- **raised decimal point and product full stop**: Decimals use a raised point (1·75), clearly above the baseline. It is written as an ordinary point on the line, 1.75, in text and in mathematics. Products in formulae use a full stop on the baseline between spaced factors (S = k . L²), which stays, with its spaces. Write: `1.75; k\,.\,L^{2}`. (see PDF 36, 60) (Settled by the maintainer, 2026-12-30: clearer for a modern reader, who may take 1·75 for a product.)
 
 ## Corrected misprints
 

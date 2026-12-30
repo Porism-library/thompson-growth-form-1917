@@ -5,7 +5,8 @@ decisions:
     where: "p. 301, '2 sin 60° = 1·732' and 'or ·866 times the diameter'; p. 324, '0·907n²'"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: fixed
+    settled: "Settled by the maintainer (2026-12-30): decimals are written with an ordinary point on the line, 8.41, in the whole book."
     note: "Raised decimal points, which conventions.md leaves open ('flag each occurrence'). Kept as printed: 1{\\cdot}732 and 0{\\cdot}907 in mathematics, and the character · in the prose '·866'. A person must decide the book-wide rule (keep · or normalise to '.') and apply it here. The 400-dpi photograph (zooms p321-1732, p321-866, p344-907) shows all three points sitting at mid-height, level with the middle of the figures. They are clearly raised and look nothing like the baseline full stops on p. 324 (zooms p344-dots1, p344-910n2b), so the transcription matches the page. The photograph settles what is printed, but not the open book-wide rule, so this stays a question."
   - pdf_page: 326
     where: "footnote, 'Bull. Soc. Belge de Microscopie'"
@@ -19,7 +20,9 @@ decisions:
     where: "p. 324, 'd² . π/4', '(n . δ)² × π/4', '9/10 . n²'; p. 331, 'a/2 . cot θ'"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Settled for the whole book: a product keeps its full stop on the line, with a space on each side."
     note: "Products written with a full stop on the baseline, which conventions.md leaves open ('flag each occurrence'). Kept in the convention's Write form (\\,.\\,). A person must decide the book-wide rule and apply it here. The 400-dpi photograph of p. 324 (zooms p344-dots1, p344-910n2b) shows the dots in 'd² . π/4', '(n . δ)²' and '9/10 . n²' sitting on the baseline with space on both sides. They are the same size and height as the sentence full stops ('π/4.', 'nearly.'), and unlike the raised point in '0·907' (zoom p344-907). So the \\,.\\, form matches the page. The p. 331 instance is on a page without a photograph and was not re-examined. The photograph settles what is printed, but not the open book-wide rule, so this stays a question."
   - pdf_page: 349
     where: "French quotation, 'ont les deux angles'"

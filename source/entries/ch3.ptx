@@ -488,7 +488,7 @@
         If the child be some 20 inches, or say 50 cm. tall at birth, and
         the man some six feet high, or say 180 cm., at twenty, we may
         say that his <em>average</em> rate of growth has been <m>(180 - 50)/20</m> cm., or
-        6·5 centimetres per annum. But we know very well that this is
+        6.5 centimetres per annum. But we know very well that this is
         <!-- page 62 (PDF 82) -->
         but a very rough preliminary statement, and that the boy grew
         quickly during some, and slowly during other, of his twenty years.
@@ -587,35 +587,35 @@
                 <cell halign="center">male</cell>
                 <cell halign="center">to span</cell>
             </row>
-            <row><cell halign="left">0</cell><cell>0·500</cell><cell>0·494</cell><cell>98·8</cell><cell>3·2</cell><cell>2·9</cell><cell>90·7</cell><cell>0·496</cell><cell>100·8</cell></row>
-            <row><cell halign="left">1</cell><cell>0·698</cell><cell>0·690</cell><cell>98·8</cell><cell>9·4</cell><cell>8·8</cell><cell>93·6</cell><cell>0·695</cell><cell>100·4</cell></row>
-            <row><cell halign="left">2</cell><cell>0·791</cell><cell>0·781</cell><cell>98·7</cell><cell>11·3</cell><cell>10·7</cell><cell>94·7</cell><cell>0·789</cell><cell>100·3</cell></row>
-            <row><cell halign="left">3</cell><cell>0·864</cell><cell>0·854</cell><cell>98·8</cell><cell>12·4</cell><cell>11·8</cell><cell>95·2</cell><cell>0·863</cell><cell>100·1</cell></row>
-            <row><cell halign="left">4</cell><cell>0·927</cell><cell>0·915</cell><cell>98·7</cell><cell>14·2</cell><cell>13·0</cell><cell>91·5</cell><cell>0·927</cell><cell>100·0</cell></row>
-            <row><cell halign="left">5</cell><cell>0·987</cell><cell>0·974</cell><cell>98·7</cell><cell>15·8</cell><cell>14·4</cell><cell>91·1</cell><cell>0·988</cell><cell>99·9</cell></row>
-            <row><cell halign="left">6</cell><cell>1·046</cell><cell>1·031</cell><cell>98·5</cell><cell>17·2</cell><cell>16·0</cell><cell>93·0</cell><cell>1·048</cell><cell>99·8</cell></row>
-            <row><cell halign="left">7</cell><cell>1·104</cell><cell>1·087</cell><cell>98·4</cell><cell>19·1</cell><cell>17·5</cell><cell>91·6</cell><cell>1·107</cell><cell>99·7</cell></row>
-            <row><cell halign="left">8</cell><cell>1·162</cell><cell>1·142</cell><cell>98·2</cell><cell>20·8</cell><cell>19·1</cell><cell>91·8</cell><cell>1·166</cell><cell>99·6</cell></row>
-            <row><cell halign="left">9</cell><cell>1·218</cell><cell>1·196</cell><cell>98·2</cell><cell>22·6</cell><cell>21·4</cell><cell>94·7</cell><cell>1·224</cell><cell>99·5</cell></row>
-            <row><cell halign="left">10</cell><cell>1·273</cell><cell>1·249</cell><cell>98·1</cell><cell>24·5</cell><cell>23·5</cell><cell>95·9</cell><cell>1·281</cell><cell>99·4</cell></row>
-            <row><cell halign="left">11</cell><cell>1·325</cell><cell>1·301</cell><cell>98·2</cell><cell>27·1</cell><cell>25·6</cell><cell>94·5</cell><cell>1·335</cell><cell>99·2</cell></row>
-            <row><cell halign="left">12</cell><cell>1·375</cell><cell>1·352</cell><cell>98·3</cell><cell>29·8</cell><cell>29·8</cell><cell>100·0</cell><cell>1·388</cell><cell>99·1</cell></row>
-            <row><cell halign="left">13</cell><cell>1·423</cell><cell>1·400</cell><cell>98·4</cell><cell>34·4</cell><cell>32·9</cell><cell>95·6</cell><cell>1·438</cell><cell>98·9</cell></row>
-            <row><cell halign="left">14</cell><cell>1·469</cell><cell>1·446</cell><cell>98·4</cell><cell>38·8</cell><cell>36·7</cell><cell>94·6</cell><cell>1·489</cell><cell>98·7</cell></row>
-            <row><cell halign="left">15</cell><cell>1·513</cell><cell>1·488</cell><cell>98·3</cell><cell>43·6</cell><cell>40·4</cell><cell>92·7</cell><cell>1·538</cell><cell>99·4</cell></row>
-            <row><cell halign="left">16</cell><cell>1·554</cell><cell>1·521</cell><cell>97·8</cell><cell>49·7</cell><cell>43·6</cell><cell>87·7</cell><cell>1·584</cell><cell>98·1</cell></row>
-            <row><cell halign="left">17</cell><cell>1·594</cell><cell>1·546</cell><cell>97·0</cell><cell>52·8</cell><cell>47·3</cell><cell>89·6</cell><cell>1·630</cell><cell>97·9</cell></row>
-            <row><cell halign="left">18</cell><cell>1·630</cell><cell>1·563</cell><cell>95·9</cell><cell>57·8</cell><cell>49·0</cell><cell>84·8</cell><cell>1·670</cell><cell>97·6</cell></row>
-            <row><cell halign="left">19</cell><cell>1·655</cell><cell>1·570</cell><cell>94·9</cell><cell>58·0</cell><cell>51·6</cell><cell>89·0</cell><cell>1·705</cell><cell>97·1</cell></row>
-            <row><cell halign="left">20</cell><cell>1·669</cell><cell>1·574</cell><cell>94·3</cell><cell>60·1</cell><cell>52·3</cell><cell>87·0</cell><cell>1·728</cell><cell>96·6</cell></row>
-            <row><cell halign="left">25</cell><cell>1·682</cell><cell>1·578</cell><cell>93·8</cell><cell>62·9</cell><cell>53·3</cell><cell>84·7</cell><cell>1·731</cell><cell>97·2</cell></row>
-            <row><cell halign="left">30</cell><cell>1·686</cell><cell>1·580</cell><cell>93·7</cell><cell>63·7</cell><cell>54·3</cell><cell>85·3</cell><cell>1·766</cell><cell>95·5</cell></row>
-            <row><cell halign="left">40</cell><cell>1·686</cell><cell>1·580</cell><cell>93·7</cell><cell>63·7</cell><cell>55·2</cell><cell>86·7</cell><cell>1·766</cell><cell>95·5</cell></row>
-            <row><cell halign="left">50</cell><cell>1·686</cell><cell>1·580</cell><cell>93·7</cell><cell>63·5</cell><cell>56·2</cell><cell>88·4</cell><cell><mdash/></cell><cell><mdash/></cell></row>
-            <row><cell halign="left">60</cell><cell>1·676</cell><cell>1·571</cell><cell>93·7</cell><cell>61·9</cell><cell>54·3</cell><cell>87·7</cell><cell><mdash/></cell><cell><mdash/></cell></row>
-            <row><cell halign="left">70</cell><cell>1·660</cell><cell>1·556</cell><cell>93·7</cell><cell>59·5</cell><cell>51·5</cell><cell>86·5</cell><cell><mdash/></cell><cell><mdash/></cell></row>
-            <row><cell halign="left">80</cell><cell>1·636</cell><cell>1·534</cell><cell>93·8</cell><cell>57·8</cell><cell>49·4</cell><cell>85·5</cell><cell><mdash/></cell><cell><mdash/></cell></row>
-            <row><cell halign="left">90</cell><cell>1·610</cell><cell>1·510</cell><cell>93·8</cell><cell>57·8</cell><cell>49·3</cell><cell>85·3</cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell halign="left">0</cell><cell>0.500</cell><cell>0.494</cell><cell>98.8</cell><cell>3.2</cell><cell>2.9</cell><cell>90.7</cell><cell>0.496</cell><cell>100.8</cell></row>
+            <row><cell halign="left">1</cell><cell>0.698</cell><cell>0.690</cell><cell>98.8</cell><cell>9.4</cell><cell>8.8</cell><cell>93.6</cell><cell>0.695</cell><cell>100.4</cell></row>
+            <row><cell halign="left">2</cell><cell>0.791</cell><cell>0.781</cell><cell>98.7</cell><cell>11.3</cell><cell>10.7</cell><cell>94.7</cell><cell>0.789</cell><cell>100.3</cell></row>
+            <row><cell halign="left">3</cell><cell>0.864</cell><cell>0.854</cell><cell>98.8</cell><cell>12.4</cell><cell>11.8</cell><cell>95.2</cell><cell>0.863</cell><cell>100.1</cell></row>
+            <row><cell halign="left">4</cell><cell>0.927</cell><cell>0.915</cell><cell>98.7</cell><cell>14.2</cell><cell>13.0</cell><cell>91.5</cell><cell>0.927</cell><cell>100.0</cell></row>
+            <row><cell halign="left">5</cell><cell>0.987</cell><cell>0.974</cell><cell>98.7</cell><cell>15.8</cell><cell>14.4</cell><cell>91.1</cell><cell>0.988</cell><cell>99.9</cell></row>
+            <row><cell halign="left">6</cell><cell>1.046</cell><cell>1.031</cell><cell>98.5</cell><cell>17.2</cell><cell>16.0</cell><cell>93.0</cell><cell>1.048</cell><cell>99.8</cell></row>
+            <row><cell halign="left">7</cell><cell>1.104</cell><cell>1.087</cell><cell>98.4</cell><cell>19.1</cell><cell>17.5</cell><cell>91.6</cell><cell>1.107</cell><cell>99.7</cell></row>
+            <row><cell halign="left">8</cell><cell>1.162</cell><cell>1.142</cell><cell>98.2</cell><cell>20.8</cell><cell>19.1</cell><cell>91.8</cell><cell>1.166</cell><cell>99.6</cell></row>
+            <row><cell halign="left">9</cell><cell>1.218</cell><cell>1.196</cell><cell>98.2</cell><cell>22.6</cell><cell>21.4</cell><cell>94.7</cell><cell>1.224</cell><cell>99.5</cell></row>
+            <row><cell halign="left">10</cell><cell>1.273</cell><cell>1.249</cell><cell>98.1</cell><cell>24.5</cell><cell>23.5</cell><cell>95.9</cell><cell>1.281</cell><cell>99.4</cell></row>
+            <row><cell halign="left">11</cell><cell>1.325</cell><cell>1.301</cell><cell>98.2</cell><cell>27.1</cell><cell>25.6</cell><cell>94.5</cell><cell>1.335</cell><cell>99.2</cell></row>
+            <row><cell halign="left">12</cell><cell>1.375</cell><cell>1.352</cell><cell>98.3</cell><cell>29.8</cell><cell>29.8</cell><cell>100.0</cell><cell>1.388</cell><cell>99.1</cell></row>
+            <row><cell halign="left">13</cell><cell>1.423</cell><cell>1.400</cell><cell>98.4</cell><cell>34.4</cell><cell>32.9</cell><cell>95.6</cell><cell>1.438</cell><cell>98.9</cell></row>
+            <row><cell halign="left">14</cell><cell>1.469</cell><cell>1.446</cell><cell>98.4</cell><cell>38.8</cell><cell>36.7</cell><cell>94.6</cell><cell>1.489</cell><cell>98.7</cell></row>
+            <row><cell halign="left">15</cell><cell>1.513</cell><cell>1.488</cell><cell>98.3</cell><cell>43.6</cell><cell>40.4</cell><cell>92.7</cell><cell>1.538</cell><cell>99.4</cell></row>
+            <row><cell halign="left">16</cell><cell>1.554</cell><cell>1.521</cell><cell>97.8</cell><cell>49.7</cell><cell>43.6</cell><cell>87.7</cell><cell>1.584</cell><cell>98.1</cell></row>
+            <row><cell halign="left">17</cell><cell>1.594</cell><cell>1.546</cell><cell>97.0</cell><cell>52.8</cell><cell>47.3</cell><cell>89.6</cell><cell>1.630</cell><cell>97.9</cell></row>
+            <row><cell halign="left">18</cell><cell>1.630</cell><cell>1.563</cell><cell>95.9</cell><cell>57.8</cell><cell>49.0</cell><cell>84.8</cell><cell>1.670</cell><cell>97.6</cell></row>
+            <row><cell halign="left">19</cell><cell>1.655</cell><cell>1.570</cell><cell>94.9</cell><cell>58.0</cell><cell>51.6</cell><cell>89.0</cell><cell>1.705</cell><cell>97.1</cell></row>
+            <row><cell halign="left">20</cell><cell>1.669</cell><cell>1.574</cell><cell>94.3</cell><cell>60.1</cell><cell>52.3</cell><cell>87.0</cell><cell>1.728</cell><cell>96.6</cell></row>
+            <row><cell halign="left">25</cell><cell>1.682</cell><cell>1.578</cell><cell>93.8</cell><cell>62.9</cell><cell>53.3</cell><cell>84.7</cell><cell>1.731</cell><cell>97.2</cell></row>
+            <row><cell halign="left">30</cell><cell>1.686</cell><cell>1.580</cell><cell>93.7</cell><cell>63.7</cell><cell>54.3</cell><cell>85.3</cell><cell>1.766</cell><cell>95.5</cell></row>
+            <row><cell halign="left">40</cell><cell>1.686</cell><cell>1.580</cell><cell>93.7</cell><cell>63.7</cell><cell>55.2</cell><cell>86.7</cell><cell>1.766</cell><cell>95.5</cell></row>
+            <row><cell halign="left">50</cell><cell>1.686</cell><cell>1.580</cell><cell>93.7</cell><cell>63.5</cell><cell>56.2</cell><cell>88.4</cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell halign="left">60</cell><cell>1.676</cell><cell>1.571</cell><cell>93.7</cell><cell>61.9</cell><cell>54.3</cell><cell>87.7</cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell halign="left">70</cell><cell>1.660</cell><cell>1.556</cell><cell>93.7</cell><cell>59.5</cell><cell>51.5</cell><cell>86.5</cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell halign="left">80</cell><cell>1.636</cell><cell>1.534</cell><cell>93.8</cell><cell>57.8</cell><cell>49.4</cell><cell>85.5</cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell halign="left">90</cell><cell>1.610</cell><cell>1.510</cell><cell>93.8</cell><cell>57.8</cell><cell>49.3</cell><cell>85.3</cell><cell><mdash/></cell><cell><mdash/></cell></row>
         </tabular>
     </table>
     <p>
@@ -729,7 +729,7 @@
                 <cell/>
                 <cell colspan="2" halign="center">Belgian (Quetelet, p. 344)</cell>
                 <cell colspan="4" halign="center">Paris<!-- Original: footnote * --><tn>Ages from 1<ndash/>2, 2<ndash/>3, etc.</tn> (Variot et Chaumet, p. 55)</cell>
-                <cell colspan="3" halign="center">Toronto<!-- Original: footnote † --><tn>The epochs are, in this table, 5·5, 6·5, years, etc.</tn> (Boas, p. 1547)</cell>
+                <cell colspan="3" halign="center">Toronto<!-- Original: footnote † --><tn>The epochs are, in this table, 5.5, 6.5, years, etc.</tn> (Boas, p. 1547)</cell>
                 <cell colspan="4" halign="center">Worcester<!-- Original: footnote ‡ --><tn>Direct observations on actual, or individualised, increase of stature from year to year: between the ages of 5<ndash/>6, 6<ndash/>7, etc.</tn>, Mass. (Boas, p. 1548)</cell>
             </row>
             <row header="yes">
@@ -762,28 +762,28 @@
                 <cell>Ann. increment (Girls)</cell>
                 <cell>Variability of do.</cell>
             </row>
-            <row><cell halign="left">0</cell><cell>50·0</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
-            <row><cell halign="left">1</cell><cell>69·8</cell><cell>19·8</cell><cell>74·2</cell><cell>73·6</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
-            <row><cell halign="left">2</cell><cell>79·1</cell><cell>9·3</cell><cell>82·7</cell><cell>81·8</cell><cell>8·5</cell><cell>8·2</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
-            <row><cell halign="left">3</cell><cell>86·4</cell><cell>7·3</cell><cell>89·1</cell><cell>88·4</cell><cell>6·4</cell><cell>6·6</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
-            <row><cell halign="left">4</cell><cell>92·7</cell><cell>6·3</cell><cell>96·8</cell><cell>95·8</cell><cell>7·7</cell><cell>7·4</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
-            <row><cell halign="left">5</cell><cell>98·7</cell><cell>6·0</cell><cell>103·3</cell><cell>101·9</cell><cell>6·5</cell><cell>6·1</cell><cell>105·90</cell><cell>4·40</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
-            <row><cell halign="left">6</cell><cell>104·6</cell><cell>5·9</cell><cell>109·9</cell><cell>108·9</cell><cell>6·6</cell><cell>7·0</cell><cell>111·58</cell><cell>4·62</cell><cell>5·68</cell><cell>6·55</cell><cell>1·57</cell><cell>5·75</cell><cell>0·88</cell></row>
-            <row><cell halign="left">7</cell><cell>110·4</cell><cell>5·8</cell><cell>114·4</cell><cell>113·8</cell><cell>4·5</cell><cell>4·9</cell><cell>116·83</cell><cell>4·93</cell><cell>5·25</cell><cell>5·70</cell><cell>0·68</cell><cell>5·90</cell><cell>0·98</cell></row>
-            <row><cell halign="left">8</cell><cell>116·2</cell><cell>5·8</cell><cell>119·7</cell><cell>119·5</cell><cell>5·3</cell><cell>5·7</cell><cell>122·04</cell><cell>5·34</cell><cell>5·21</cell><cell>5·37</cell><cell>0·86</cell><cell>5·70</cell><cell>1·10</cell></row>
+            <row><cell halign="left">0</cell><cell>50.0</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell halign="left">1</cell><cell>69.8</cell><cell>19.8</cell><cell>74.2</cell><cell>73.6</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell halign="left">2</cell><cell>79.1</cell><cell>9.3</cell><cell>82.7</cell><cell>81.8</cell><cell>8.5</cell><cell>8.2</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell halign="left">3</cell><cell>86.4</cell><cell>7.3</cell><cell>89.1</cell><cell>88.4</cell><cell>6.4</cell><cell>6.6</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell halign="left">4</cell><cell>92.7</cell><cell>6.3</cell><cell>96.8</cell><cell>95.8</cell><cell>7.7</cell><cell>7.4</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell halign="left">5</cell><cell>98.7</cell><cell>6.0</cell><cell>103.3</cell><cell>101.9</cell><cell>6.5</cell><cell>6.1</cell><cell>105.90</cell><cell>4.40</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell halign="left">6</cell><cell>104.6</cell><cell>5.9</cell><cell>109.9</cell><cell>108.9</cell><cell>6.6</cell><cell>7.0</cell><cell>111.58</cell><cell>4.62</cell><cell>5.68</cell><cell>6.55</cell><cell>1.57</cell><cell>5.75</cell><cell>0.88</cell></row>
+            <row><cell halign="left">7</cell><cell>110.4</cell><cell>5.8</cell><cell>114.4</cell><cell>113.8</cell><cell>4.5</cell><cell>4.9</cell><cell>116.83</cell><cell>4.93</cell><cell>5.25</cell><cell>5.70</cell><cell>0.68</cell><cell>5.90</cell><cell>0.98</cell></row>
+            <row><cell halign="left">8</cell><cell>116.2</cell><cell>5.8</cell><cell>119.7</cell><cell>119.5</cell><cell>5.3</cell><cell>5.7</cell><cell>122.04</cell><cell>5.34</cell><cell>5.21</cell><cell>5.37</cell><cell>0.86</cell><cell>5.70</cell><cell>1.10</cell></row>
             <!-- Paris, Girls' increment, ages 9 and 10: 4·8 and 5·2 as printed (the differences of the heights would give 5·2 and 4·8) -->
-            <row><cell halign="left">9</cell><cell>121·8</cell><cell>5·6</cell><cell>125·0</cell><cell>124·7</cell><cell>5·3</cell><cell>4·8</cell><cell>126·91</cell><cell>5·49</cell><cell>4·87</cell><cell>4·89</cell><cell>0·96</cell><cell>5·50</cell><cell>0·97</cell></row>
-            <row><cell halign="left">10</cell><cell>127·3</cell><cell>5·5</cell><cell>130·3</cell><cell>129·5</cell><cell>5·3</cell><cell>5·2</cell><cell>131·78</cell><cell>5·75</cell><cell>4·87</cell><cell>5·10</cell><cell>1·03</cell><cell>5·97</cell><cell>1·23</cell></row>
-            <row><cell halign="left">11</cell><cell>132·5</cell><cell>5·2</cell><cell>133·6</cell><cell>134·4</cell><cell>3·3</cell><cell>4·9</cell><cell>136·20</cell><cell>6·19</cell><cell>4·42</cell><cell>5·02</cell><cell>0·88</cell><cell>6·17</cell><cell>1·85</cell></row>
-            <row><cell halign="left">12</cell><cell>137·5</cell><cell>5·0</cell><cell>137·6</cell><cell>141·5</cell><cell>4·0</cell><cell>7·1</cell><cell>140·74</cell><cell>6·66</cell><cell>4·54</cell><cell>4·99</cell><cell>1·26</cell><cell>6·98</cell><cell>1·89</cell></row>
-            <row><cell halign="left">13</cell><cell>142·3</cell><cell>4·8</cell><cell>145·1</cell><cell>148·6</cell><cell>7·5</cell><cell>7·1</cell><cell>146·00</cell><cell>7·54</cell><cell>5·26</cell><cell>5·91</cell><cell>1·86</cell><cell>6·71</cell><cell>2·06</cell></row>
-            <row><cell halign="left">14</cell><cell>146·9</cell><cell>4·6</cell><cell>153·8</cell><cell>152·9</cell><cell>8·7</cell><cell>4·3</cell><cell>152·39</cell><cell>8·49</cell><cell>6·39</cell><cell>7·88</cell><cell>2·39</cell><cell>5·44</cell><cell>2·89</cell></row>
-            <row><cell halign="left">15</cell><cell>151·3</cell><cell>4·4</cell><cell>159·6</cell><cell>154·2</cell><cell>5·8</cell><cell>1·3</cell><cell>159·72</cell><cell>8·78</cell><cell>7·33</cell><cell>6·23</cell><cell>2·91</cell><cell>5·34</cell><cell>2·71</cell></row>
-            <row><cell halign="left">16</cell><cell>155·4</cell><cell>4·1</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell>164·90</cell><cell>7·73</cell><cell>5·18</cell><cell>5·64</cell><cell>3·46</cell><cell><mdash/></cell><cell><mdash/></cell></row>
-            <row><cell halign="left">17</cell><cell>159·4</cell><cell>4·0</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell>168·91</cell><cell>7·22</cell><cell>4·01</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
-            <row><cell halign="left">18</cell><cell>163·0</cell><cell>3·6</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell>171·07</cell><cell>6·74</cell><cell>2·16</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
-            <row><cell halign="left">19</cell><cell>165·5</cell><cell>2·5</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
-            <row><cell halign="left">20</cell><cell>167·0</cell><cell>1·5</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell halign="left">9</cell><cell>121.8</cell><cell>5.6</cell><cell>125.0</cell><cell>124.7</cell><cell>5.3</cell><cell>4.8</cell><cell>126.91</cell><cell>5.49</cell><cell>4.87</cell><cell>4.89</cell><cell>0.96</cell><cell>5.50</cell><cell>0.97</cell></row>
+            <row><cell halign="left">10</cell><cell>127.3</cell><cell>5.5</cell><cell>130.3</cell><cell>129.5</cell><cell>5.3</cell><cell>5.2</cell><cell>131.78</cell><cell>5.75</cell><cell>4.87</cell><cell>5.10</cell><cell>1.03</cell><cell>5.97</cell><cell>1.23</cell></row>
+            <row><cell halign="left">11</cell><cell>132.5</cell><cell>5.2</cell><cell>133.6</cell><cell>134.4</cell><cell>3.3</cell><cell>4.9</cell><cell>136.20</cell><cell>6.19</cell><cell>4.42</cell><cell>5.02</cell><cell>0.88</cell><cell>6.17</cell><cell>1.85</cell></row>
+            <row><cell halign="left">12</cell><cell>137.5</cell><cell>5.0</cell><cell>137.6</cell><cell>141.5</cell><cell>4.0</cell><cell>7.1</cell><cell>140.74</cell><cell>6.66</cell><cell>4.54</cell><cell>4.99</cell><cell>1.26</cell><cell>6.98</cell><cell>1.89</cell></row>
+            <row><cell halign="left">13</cell><cell>142.3</cell><cell>4.8</cell><cell>145.1</cell><cell>148.6</cell><cell>7.5</cell><cell>7.1</cell><cell>146.00</cell><cell>7.54</cell><cell>5.26</cell><cell>5.91</cell><cell>1.86</cell><cell>6.71</cell><cell>2.06</cell></row>
+            <row><cell halign="left">14</cell><cell>146.9</cell><cell>4.6</cell><cell>153.8</cell><cell>152.9</cell><cell>8.7</cell><cell>4.3</cell><cell>152.39</cell><cell>8.49</cell><cell>6.39</cell><cell>7.88</cell><cell>2.39</cell><cell>5.44</cell><cell>2.89</cell></row>
+            <row><cell halign="left">15</cell><cell>151.3</cell><cell>4.4</cell><cell>159.6</cell><cell>154.2</cell><cell>5.8</cell><cell>1.3</cell><cell>159.72</cell><cell>8.78</cell><cell>7.33</cell><cell>6.23</cell><cell>2.91</cell><cell>5.34</cell><cell>2.71</cell></row>
+            <row><cell halign="left">16</cell><cell>155.4</cell><cell>4.1</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell>164.90</cell><cell>7.73</cell><cell>5.18</cell><cell>5.64</cell><cell>3.46</cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell halign="left">17</cell><cell>159.4</cell><cell>4.0</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell>168.91</cell><cell>7.22</cell><cell>4.01</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell halign="left">18</cell><cell>163.0</cell><cell>3.6</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell>171.07</cell><cell>6.74</cell><cell>2.16</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell halign="left">19</cell><cell>165.5</cell><cell>2.5</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell halign="left">20</cell><cell>167.0</cell><cell>1.5</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
         </tabular>
     </table>
     <p>
@@ -817,20 +817,20 @@
                 <cell>Male</cell>
                 <cell>Female</cell>
             </row>
-            <row><cell halign="left">0<ndash/>1</cell><cell>5·9</cell><cell>5·6</cell><cell halign="left">12<ndash/>13</cell><cell>4·1</cell><cell>3·5</cell></row>
-            <row><cell halign="left">1<ndash/>2</cell><cell>2·0</cell><cell>2·4</cell><cell halign="left">13<ndash/>14</cell><cell>4·0</cell><cell>3·8</cell></row>
-            <row><cell halign="left">2<ndash/>3</cell><cell>1·5</cell><cell>1·4</cell><cell halign="left">14<ndash/>15</cell><cell>4·1</cell><cell>3·7</cell></row>
-            <row><cell halign="left">3<ndash/>4</cell><cell>1·5</cell><cell>1·5</cell><cell halign="left">15<ndash/>16</cell><cell>4·2</cell><cell>3·5</cell></row>
-            <row><cell halign="left">4<ndash/>5</cell><cell>1·9</cell><cell>1·4</cell><cell halign="left">16<ndash/>17</cell><cell>4·3</cell><cell>3·3</cell></row>
-            <row><cell halign="left">5<ndash/>6</cell><cell>1·9</cell><cell>1·4</cell><cell halign="left">17<ndash/>18</cell><cell>4·2</cell><cell>3·0</cell></row>
-            <row><cell halign="left">6<ndash/>7</cell><cell>1·9</cell><cell>1·1</cell><cell halign="left">18<ndash/>19</cell><cell>3·7</cell><cell>2·3</cell></row>
-            <row><cell halign="left">7<ndash/>8</cell><cell>1·9</cell><cell>1·2</cell><cell halign="left">19<ndash/>20</cell><cell>1·9</cell><cell>1·1</cell></row>
-            <row><cell halign="left">8<ndash/>9</cell><cell>1·9</cell><cell>2·0</cell><cell halign="left">20<ndash/>21</cell><cell>1·7</cell><cell>1·1</cell></row>
-            <row><cell halign="left">9<ndash/>10</cell><cell>1·7</cell><cell>2·1</cell><cell halign="left">21<ndash/>22</cell><cell>1·7</cell><cell>0·5</cell></row>
-            <row><cell halign="left">10<ndash/>11</cell><cell>1·8</cell><cell>2·4</cell><cell halign="left">22<ndash/>23</cell><cell>1·6</cell><cell>0·4</cell></row>
-            <row><cell halign="left">11<ndash/>12</cell><cell>2·0</cell><cell>3·5</cell><cell halign="left">23<ndash/>24</cell><cell>0·9</cell><cell>−0·2</cell></row>
+            <row><cell halign="left">0<ndash/>1</cell><cell>5.9</cell><cell>5.6</cell><cell halign="left">12<ndash/>13</cell><cell>4.1</cell><cell>3.5</cell></row>
+            <row><cell halign="left">1<ndash/>2</cell><cell>2.0</cell><cell>2.4</cell><cell halign="left">13<ndash/>14</cell><cell>4.0</cell><cell>3.8</cell></row>
+            <row><cell halign="left">2<ndash/>3</cell><cell>1.5</cell><cell>1.4</cell><cell halign="left">14<ndash/>15</cell><cell>4.1</cell><cell>3.7</cell></row>
+            <row><cell halign="left">3<ndash/>4</cell><cell>1.5</cell><cell>1.5</cell><cell halign="left">15<ndash/>16</cell><cell>4.2</cell><cell>3.5</cell></row>
+            <row><cell halign="left">4<ndash/>5</cell><cell>1.9</cell><cell>1.4</cell><cell halign="left">16<ndash/>17</cell><cell>4.3</cell><cell>3.3</cell></row>
+            <row><cell halign="left">5<ndash/>6</cell><cell>1.9</cell><cell>1.4</cell><cell halign="left">17<ndash/>18</cell><cell>4.2</cell><cell>3.0</cell></row>
+            <row><cell halign="left">6<ndash/>7</cell><cell>1.9</cell><cell>1.1</cell><cell halign="left">18<ndash/>19</cell><cell>3.7</cell><cell>2.3</cell></row>
+            <row><cell halign="left">7<ndash/>8</cell><cell>1.9</cell><cell>1.2</cell><cell halign="left">19<ndash/>20</cell><cell>1.9</cell><cell>1.1</cell></row>
+            <row><cell halign="left">8<ndash/>9</cell><cell>1.9</cell><cell>2.0</cell><cell halign="left">20<ndash/>21</cell><cell>1.7</cell><cell>1.1</cell></row>
+            <row><cell halign="left">9<ndash/>10</cell><cell>1.7</cell><cell>2.1</cell><cell halign="left">21<ndash/>22</cell><cell>1.7</cell><cell>0.5</cell></row>
+            <row><cell halign="left">10<ndash/>11</cell><cell>1.8</cell><cell>2.4</cell><cell halign="left">22<ndash/>23</cell><cell>1.6</cell><cell>0.4</cell></row>
+            <row><cell halign="left">11<ndash/>12</cell><cell>2.0</cell><cell>3.5</cell><cell halign="left">23<ndash/>24</cell><cell>0.9</cell><cell>−0.2</cell></row>
             <!-- The row 12-13 is printed twice, at the foot of the left half and at the head of the right half. -->
-            <row><cell halign="left">12<ndash/>13</cell><cell>4·1</cell><cell>3·5</cell><cell halign="left">24<ndash/>25</cell><cell>0·8</cell><cell>−0·2</cell></row>
+            <row><cell halign="left">12<ndash/>13</cell><cell>4.1</cell><cell>3.5</cell><cell halign="left">24<ndash/>25</cell><cell>0.8</cell><cell>−0.2</cell></row>
         </tabular>
     </table>
     <p>
@@ -864,7 +864,7 @@
         from Quetelet's data.</caption>
         <image source="ch3-figure-5" width="100%">
             <description>
-                <p>A graph of the annual increment of weight, in kilos per annum (vertical axis, −1 to 6), against age, 0 to 25 years. A solid curve marked ♂ and a dotted curve marked ♀, with the observed points as dots. Both fall steeply from about 6 kilos in the first year to about 1·5 at two or three years. The male curve then runs nearly level near 2 until about 12 years, rises to a broad maximum above 4 between about 14 and 17, and falls to under 1 at 25. The female curve dips a little lower in childhood, rises earlier, to a maximum near 4 at about 13 or 14, and falls below zero after about 23.</p>
+                <p>A graph of the annual increment of weight, in kilos per annum (vertical axis, −1 to 6), against age, 0 to 25 years. A solid curve marked ♂ and a dotted curve marked ♀, with the observed points as dots. Both fall steeply from about 6 kilos in the first year to about 1.5 at two or three years. The male curve then runs nearly level near 2 until about 12 years, rises to a broad maximum above 4 between about 14 and 17, and falls to under 1 at 25. The female curve dips a little lower in childhood, rises earlier, to a maximum near 4 at about 13 or 14, and falls below zero after about 23.</p>
             </description>
         </image>
     </figure>
@@ -900,15 +900,15 @@
         From certain corrected, or <q>typical</q> values, given for American children
         by Boas and Wissler (<em>l.c.</em> p. 42), we obtain the following still clearer comparison
         of the annual increments of <em>stature</em> in boys and girls: the typical stature at
-        the commencement of the period, i.e. at the age of eleven, being 135·1 cm.
-        and 136·9 cm. for the boys and girls respectively, and the annual increments
+        the commencement of the period, i.e. at the age of eleven, being 135.1 cm.
+        and 136.9 cm. for the boys and girls respectively, and the annual increments
         being as follows:
     </p>
         <tabular halign="right">
             <row><cell halign="left">Age</cell><cell>12</cell><cell>13</cell><cell>14</cell><cell>15</cell><cell>16</cell><cell>17</cell><cell>18</cell><cell>19</cell><cell>20</cell></row>
-            <row><cell halign="left">Boys (cm.)</cell><cell>4·1</cell><cell>6·3</cell><cell>8·7</cell><cell>7·9</cell><cell>5·2</cell><cell>3·2</cell><cell>1·9</cell><cell>0·9</cell><cell>0·3</cell></row>
-            <row><cell halign="left">Girls (cm.)</cell><cell>7·5</cell><cell>7·0</cell><cell>4·6</cell><cell>2·1</cell><cell>0·9</cell><cell>0·4</cell><cell>0·1</cell><cell>0·0</cell><cell>0·0</cell></row>
-            <row><cell halign="left">Difference</cell><cell>−3·4</cell><cell>−0·7</cell><cell>4·1</cell><cell>5·8</cell><cell>4·3</cell><cell>2·8</cell><cell>1·8</cell><cell>0·9</cell><cell>0·3</cell></row>
+            <row><cell halign="left">Boys (cm.)</cell><cell>4.1</cell><cell>6.3</cell><cell>8.7</cell><cell>7.9</cell><cell>5.2</cell><cell>3.2</cell><cell>1.9</cell><cell>0.9</cell><cell>0.3</cell></row>
+            <row><cell halign="left">Girls (cm.)</cell><cell>7.5</cell><cell>7.0</cell><cell>4.6</cell><cell>2.1</cell><cell>0.9</cell><cell>0.4</cell><cell>0.1</cell><cell>0.0</cell><cell>0.0</cell></row>
+            <row><cell halign="left">Difference</cell><cell>−3.4</cell><cell>−0.7</cell><cell>4.1</cell><cell>5.8</cell><cell>4.3</cell><cell>2.8</cell><cell>1.8</cell><cell>0.9</cell><cell>0.3</cell></row>
         </tabular>
     <p>
         The result of these differences (which are essentially <em>phase</em>-differences)
@@ -952,7 +952,7 @@
         from Quetelet's data.</caption>
         <image source="ch3-figure-6" width="100%">
             <description>
-                <p>A graph of the percentage ratio of female weight to male (vertical axis, 80 to 100 per cent.) against age, 0 to 90 years. The curve starts near 91 per cent. at birth, rises to a small peak near 94 at about 2 years, dips to about 92, rises to a maximum above 96 at about 12 years, falls steeply to a minimum near 85 at about 25 years, rises slowly to about 88 at 50 to 60 years, and falls very slowly to about 85·5 at 90 years.</p>
+                <p>A graph of the percentage ratio of female weight to male (vertical axis, 80 to 100 per cent.) against age, 0 to 90 years. The curve starts near 91 per cent. at birth, rises to a small peak near 94 at about 2 years, dips to about 92, rises to a maximum above 96 at about 12 years, falls steeply to a minimum near 85 at about 25 years, rises slowly to about 88 at 50 to 60 years, and falls very slowly to about 85.5 at 90 years.</p>
             </description>
         </image>
     </figure>
@@ -996,11 +996,11 @@
     </p>
         <tabular halign="right">
             <row><cell halign="left">Years</cell><cell>0</cell><cell>1</cell><cell>2</cell><cell>3</cell><cell>4</cell></row>
-            <row><cell halign="left">cm.</cell><cell>50·0</cell><cell>69·8</cell><cell>79·1</cell><cell>86·4</cell><cell>92·7</cell></row>
+            <row><cell halign="left">cm.</cell><cell>50.0</cell><cell>69.8</cell><cell>79.1</cell><cell>86.4</cell><cell>92.7</cell></row>
         </tabular>
     <p>
         Minot would state the percentage growth in each of the four annual periods
-        at 39·6, 13·3, 9·6 and 7·3 per cent. respectively.
+        at 39.6, 13.3, 9.6 and 7.3 per cent. respectively.
     </p>
     <p>
         Now when we plot actual length against time, we have a perfectly definite
@@ -1048,9 +1048,9 @@
     </p>
         <tabular halign="right">
             <row><cell halign="left">Age in months</cell><cell>0</cell><cell>1</cell><cell>2</cell><cell>3</cell><cell>4</cell><cell>5</cell><cell>6</cell><cell>7</cell><cell>8</cell><cell>9</cell><cell>10</cell><cell>11</cell><cell>12</cell></row>
-            <row><cell halign="left">Length in cm.</cell><cell>(50)</cell><cell>54</cell><cell>58</cell><cell>60</cell><cell>62</cell><cell>64</cell><cell>65</cell><cell>66</cell><cell>67·5</cell><cell>68</cell><cell>69</cell><cell>70·5</cell><cell>72</cell></row>
+            <row><cell halign="left">Length in cm.</cell><cell>(50)</cell><cell>54</cell><cell>58</cell><cell>60</cell><cell>62</cell><cell>64</cell><cell>65</cell><cell>66</cell><cell>67.5</cell><cell>68</cell><cell>69</cell><cell>70.5</cell><cell>72</cell></row>
             <!-- The differences are printed between the columns of the months. -->
-            <row><cell halign="left">[Differences (in cm.)</cell><cell/><cell>4</cell><cell>4</cell><cell>2</cell><cell>2</cell><cell>2</cell><cell>1</cell><cell>1</cell><cell>1·5</cell><cell>·5</cell><cell>1</cell><cell>1·5</cell><cell>1·5]</cell></row>
+            <row><cell halign="left">[Differences (in cm.)</cell><cell/><cell>4</cell><cell>4</cell><cell>2</cell><cell>2</cell><cell>2</cell><cell>1</cell><cell>1</cell><cell>1.5</cell><cell>.5</cell><cell>1</cell><cell>1.5</cell><cell>1.5]</cell></row>
         </tabular>
     <p>
         If we multiply these <em>monthly</em> differences, or mean monthly
@@ -1094,9 +1094,9 @@
     <tabular halign="right">
         <row><cell halign="left">Months</cell><cell>0</cell><cell>1</cell><cell>2</cell><cell>3</cell><cell>4</cell><cell>5</cell><cell>6</cell><cell>7</cell><cell>8</cell><cell>9</cell><cell>10</cell></row>
         <row><cell halign="left"/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>(Birth)</cell></row>
-        <row><cell halign="left">Length in mm.</cell><cell>0</cell><cell>7·5</cell><cell>40</cell><cell>84</cell><cell>162</cell><cell>275</cell><cell>352</cell><cell>402</cell><cell>443</cell><cell>472</cell><cell>490</cell></row>
+        <row><cell halign="left">Length in mm.</cell><cell>0</cell><cell>7.5</cell><cell>40</cell><cell>84</cell><cell>162</cell><cell>275</cell><cell>352</cell><cell>402</cell><cell>443</cell><cell>472</cell><cell>490</cell></row>
         <row><cell halign="left"/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>500</cell></row>
-        <row><cell halign="left">Increment per</cell><cell><mdash/></cell><cell>7·5</cell><cell>32·5</cell><cell>44</cell><cell>78</cell><cell>113</cell><cell>77</cell><cell>50</cell><cell>41</cell><cell>29</cell><cell>18</cell></row>
+        <row><cell halign="left">Increment per</cell><cell><mdash/></cell><cell>7.5</cell><cell>32.5</cell><cell>44</cell><cell>78</cell><cell>113</cell><cell>77</cell><cell>50</cell><cell>41</cell><cell>29</cell><cell>18</cell></row>
         <row><cell halign="left">month in mm.</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell>28</cell></row>
     </tabular>
     <p>
@@ -1120,7 +1120,7 @@
         intervals of a lunar month:
         <!-- The footnote prints these values as a small table of two rows; a footnote cannot hold a table. -->
         Months 0 1 2 3 4 5 6 7 8 9 10;
-        Wt in gms. ·0 ·04 3 36 120 330 600 1000 1500 2200 3200.</fn>: up to that date growth proceeds with a continually increasing
+        Wt in gms. .0 .04 3 36 120 330 600 1000 1500 2200 3200.</fn>: up to that date growth proceeds with a continually increasing
         velocity: but after that date, though growth is still rapid, its
         velocity tends to fall away. There is a slight break between our
         two separate sets of statistics at the date of birth, while this is
@@ -1138,7 +1138,7 @@
         <caption>Mean monthly increments of length or stature of child (in cms.).</caption>
         <image source="ch3-figure-8" width="100%">
             <description>
-                <p>A graph of the monthly increment of length, in cms. per month (vertical axis, 0 to 12), against age in months (horizontal axis, 0 to 22, counted from conception), with a vertical line at 10 months labelled <q>Date of Birth.</q> A solid broken line joining the observed values rises from about 1 cm. at the first month to a sharp peak of about 11 cms. between the fourth and fifth months, falls to about 2 cms. at birth, jumps to 4 cms. just after birth, and then falls irregularly to between 0·5 and 1·5 cms. A dotted smoothed curve follows the same rise and peak and then falls steadily, passing smoothly through the date of birth, to under 1 cm. at 22 months.</p>
+                <p>A graph of the monthly increment of length, in cms. per month (vertical axis, 0 to 12), against age in months (horizontal axis, 0 to 22, counted from conception), with a vertical line at 10 months labelled <q>Date of Birth.</q> A solid broken line joining the observed values rises from about 1 cm. at the first month to a sharp peak of about 11 cms. between the fourth and fifth months, falls to about 2 cms. at birth, jumps to 4 cms. just after birth, and then falls irregularly to between 0.5 and 1.5 cms. A dotted smoothed curve follows the same rise and peak and then falls steadily, passing smoothly through the date of birth, to under 1 cm. at 22 months.</p>
             </description>
         </image>
     </figure>
@@ -1207,11 +1207,11 @@
     </p>
     <p>
         When Quetelet tells us, for instance, that the mean stature
-        of the ten-year old boy is 1·273 metres, this implies, according to
+        of the ten-year old boy is 1.273 metres, this implies, according to
         the law of error, or law of probabilities, that all the individual
         measurements of ten-year-old boys group themselves <em>in an orderly
         way</em>, that is to say according to a certain definite law, about this
-        mean value of 1·273. When these individual measurements are
+        mean value of 1.273. When these individual measurements are
         grouped and plotted as a curve, so as to show the number of
         individual cases at each individual length, we obtain a characteristic
         curve of error or curve of frequency: and the <q>spread</q> of this
@@ -1233,8 +1233,8 @@
     <p>
         In regard to the growth of man, Pearson has determined this
         coefficient of variability as follows: in male new-born infants,
-        the coefficient in regard to weight is 15·66, and in regard to
-        stature, 6·50; in male adults, for weight 10·83, and for stature, 3·66.
+        the coefficient in regard to weight is 15.66, and in regard to
+        stature, 6.50; in male adults, for weight 10.83, and for stature, 3.66.
         The amount of variability tends, therefore, to decrease with
         growth or age.
     </p>
@@ -1253,17 +1253,17 @@
         <title><em>Coefficient of Variability</em> (<m>\sigma/M \times 100</m>) <em>in Man, at various ages.</em></title>
         <tabular halign="right">
             <row><cell halign="left">Age</cell><cell>5</cell><cell>6</cell><cell>7</cell><cell>8</cell><cell>9</cell></row>
-            <row><cell halign="left">Stature (Bowditch)</cell><cell>4·76</cell><cell>4·60</cell><cell>4·42</cell><cell>4·49</cell><cell>4·40</cell></row>
-            <row><cell halign="left">,, (Boas and Wissler)</cell><cell>4·15</cell><cell>4·14</cell><cell>4·22</cell><cell>4·37</cell><cell>4·33</cell></row>
-            <row bottom="minor"><cell halign="left">Weight (Bowditch)</cell><cell>11·56</cell><cell>10·28</cell><cell>11·08</cell><cell>9·92</cell><cell>11·04</cell></row>
+            <row><cell halign="left">Stature (Bowditch)</cell><cell>4.76</cell><cell>4.60</cell><cell>4.42</cell><cell>4.49</cell><cell>4.40</cell></row>
+            <row><cell halign="left">,, (Boas and Wissler)</cell><cell>4.15</cell><cell>4.14</cell><cell>4.22</cell><cell>4.37</cell><cell>4.33</cell></row>
+            <row bottom="minor"><cell halign="left">Weight (Bowditch)</cell><cell>11.56</cell><cell>10.28</cell><cell>11.08</cell><cell>9.92</cell><cell>11.04</cell></row>
             <row><cell halign="left">Age</cell><cell>10</cell><cell>11</cell><cell>12</cell><cell>13</cell><cell>14</cell></row>
-            <row><cell halign="left">Stature (Bowditch)</cell><cell>4·55</cell><cell>4·70</cell><cell>4·90</cell><cell>5·47</cell><cell>5·79</cell></row>
-            <row><cell halign="left">,, (Boas and Wissler)</cell><cell>4·36</cell><cell>4·54</cell><cell>4·73</cell><cell>5·16</cell><cell>5·57</cell></row>
-            <row bottom="minor"><cell halign="left">Weight (Bowditch)</cell><cell>11·60</cell><cell>11·76</cell><cell>13·72</cell><cell>13·60</cell><cell>16·80</cell></row>
+            <row><cell halign="left">Stature (Bowditch)</cell><cell>4.55</cell><cell>4.70</cell><cell>4.90</cell><cell>5.47</cell><cell>5.79</cell></row>
+            <row><cell halign="left">,, (Boas and Wissler)</cell><cell>4.36</cell><cell>4.54</cell><cell>4.73</cell><cell>5.16</cell><cell>5.57</cell></row>
+            <row bottom="minor"><cell halign="left">Weight (Bowditch)</cell><cell>11.60</cell><cell>11.76</cell><cell>13.72</cell><cell>13.60</cell><cell>16.80</cell></row>
             <row><cell halign="left">Age</cell><cell>15</cell><cell>16</cell><cell>17</cell><cell>18</cell><cell/></row>
-            <row><cell halign="left">Stature (Bowditch)</cell><cell>5·57</cell><cell>4·50</cell><cell>4·55</cell><cell>3·69</cell><cell/></row>
-            <row><cell halign="left">,, (Boas and Wissler)</cell><cell>5·50</cell><cell>4·69</cell><cell>4·27</cell><cell>3·94</cell><cell/></row>
-            <row><cell halign="left">Weight (Bowditch)</cell><cell>15·32</cell><cell>13·28</cell><cell>12·96</cell><cell>10·40</cell><cell/></row>
+            <row><cell halign="left">Stature (Bowditch)</cell><cell>5.57</cell><cell>4.50</cell><cell>4.55</cell><cell>3.69</cell><cell/></row>
+            <row><cell halign="left">,, (Boas and Wissler)</cell><cell>5.50</cell><cell>4.69</cell><cell>4.27</cell><cell>3.94</cell><cell/></row>
+            <row><cell halign="left">Weight (Bowditch)</cell><cell>15.32</cell><cell>13.28</cell><cell>12.96</cell><cell>10.40</cell><cell/></row>
         </tabular>
     </table>
     <p>
@@ -1303,7 +1303,7 @@
         and Wissler's data.</caption>
         <image source="ch3-figure-11" width="67%">
             <description>
-                <p>A graph of the coefficient of variability (vertical axis, 3 to 6) against age, 5 to 20 years, the points joined by straight lines. It falls from about 4·8 at 5 years to about 4·4 at 7 to 9 years, rises steeply to a maximum of about 5·8 at 14 years, and falls steeply to about 4·5 at 16 and 17 years and about 3·7 at 18 years.</p>
+                <p>A graph of the coefficient of variability (vertical axis, 3 to 6) against age, 5 to 20 years, the points joined by straight lines. It falls from about 4.8 at 5 years to about 4.4 at 7 to 9 years, rises steeply to a maximum of about 5.8 at 14 years, and falls steeply to about 4.5 at 16 and 17 years and about 3.7 at 18 years.</p>
             </description>
         </image>
     </figure>
@@ -1312,8 +1312,8 @@
         <title><em>Coefficients of Variability in Annual Increment of Stature.</em></title>
         <tabular halign="right">
             <row><cell halign="left">Age</cell><cell>7</cell><cell>8</cell><cell>9</cell><cell>10</cell><cell>11</cell><cell>12</cell><cell>13</cell><cell>14</cell><cell>15</cell></row>
-            <row><cell halign="left">Boys</cell><cell>17·3</cell><cell>15·8</cell><cell>18·6</cell><cell>19·1</cell><cell>21·0</cell><cell>24·7</cell><cell>29·0</cell><cell>36·2</cell><cell>46·1</cell></row>
-            <row><cell halign="left">Girls</cell><cell>17·1</cell><cell>17·8</cell><cell>19·2</cell><cell>22·7</cell><cell>25·9</cell><cell>29·3</cell><cell>37·0</cell><cell>44·8</cell><cell><mdash/></cell></row>
+            <row><cell halign="left">Boys</cell><cell>17.3</cell><cell>15.8</cell><cell>18.6</cell><cell>19.1</cell><cell>21.0</cell><cell>24.7</cell><cell>29.0</cell><cell>36.2</cell><cell>46.1</cell></row>
+            <row><cell halign="left">Girls</cell><cell>17.1</cell><cell>17.8</cell><cell>19.2</cell><cell>22.7</cell><cell>25.9</cell><cell>29.3</cell><cell>37.0</cell><cell>44.8</cell><cell><mdash/></cell></row>
         </tabular>
     </table>
     <p>
@@ -1349,13 +1349,13 @@
         <title><em>Correlation of Stature and Increment in Boys and Girls.</em> (<em>From Boas and Wissler.</em>)</title>
         <tabular halign="right">
             <row><cell halign="left">Age</cell><cell/><cell>6</cell><cell>7</cell><cell>8</cell><cell>9</cell><cell>10</cell><cell>11</cell><cell>12</cell><cell>13</cell><cell>14</cell><cell>15</cell></row>
-            <row><cell halign="left">Stature</cell><cell>(B)</cell><cell>112·7</cell><cell>115·5</cell><cell>123·2</cell><cell>127·4</cell><cell>133·2</cell><cell>136·8</cell><cell>142·7</cell><cell>147·3</cell><cell>155·9</cell><cell>162·2</cell></row>
-            <row><cell halign="left"/><cell>(G)</cell><cell>111·4</cell><cell>117·7</cell><cell>121·4</cell><cell>127·9</cell><cell>131·8</cell><cell>136·7</cell><cell>144·6</cell><cell>149·7</cell><cell>153·8</cell><cell>157·2</cell></row>
+            <row><cell halign="left">Stature</cell><cell>(B)</cell><cell>112.7</cell><cell>115.5</cell><cell>123.2</cell><cell>127.4</cell><cell>133.2</cell><cell>136.8</cell><cell>142.7</cell><cell>147.3</cell><cell>155.9</cell><cell>162.2</cell></row>
+            <row><cell halign="left"/><cell>(G)</cell><cell>111.4</cell><cell>117.7</cell><cell>121.4</cell><cell>127.9</cell><cell>131.8</cell><cell>136.7</cell><cell>144.6</cell><cell>149.7</cell><cell>153.8</cell><cell>157.2</cell></row>
             <!-- Increment (B), age 7: the point of 5·3 prints as a broken mark like a semicolon. -->
-            <row><cell halign="left">Increment</cell><cell>(B)</cell><cell>5·7</cell><cell>5·3</cell><cell>4·9</cell><cell>5·1</cell><cell>5·0</cell><cell>4·7</cell><cell>5·9</cell><cell>7·5</cell><cell>6·2</cell><cell>5·2</cell></row>
-            <row><cell halign="left"/><cell>(G)</cell><cell>5·9</cell><cell>5·5</cell><cell>5·5</cell><cell>5·9</cell><cell>6·2</cell><cell>7·2</cell><cell>6·5</cell><cell>5·4</cell><cell>3·3</cell><cell>1·7</cell></row>
-            <row><cell halign="left">Correlation</cell><cell>(B)</cell><cell>·25</cell><cell>·11</cell><cell>·08</cell><cell>·25</cell><cell>·18</cell><cell>·18</cell><cell>·48</cell><cell>·29</cell><cell>−·42</cell><cell>−·44</cell></row>
-            <row><cell halign="left"/><cell>(G)</cell><cell>·44</cell><cell>·14</cell><cell>·24</cell><cell>·47</cell><cell>·18</cell><cell>−·18</cell><cell>−·42</cell><cell>−·39</cell><cell>−·63</cell><cell>·11</cell></row>
+            <row><cell halign="left">Increment</cell><cell>(B)</cell><cell>5.7</cell><cell>5.3</cell><cell>4.9</cell><cell>5.1</cell><cell>5.0</cell><cell>4.7</cell><cell>5.9</cell><cell>7.5</cell><cell>6.2</cell><cell>5.2</cell></row>
+            <row><cell halign="left"/><cell>(G)</cell><cell>5.9</cell><cell>5.5</cell><cell>5.5</cell><cell>5.9</cell><cell>6.2</cell><cell>7.2</cell><cell>6.5</cell><cell>5.4</cell><cell>3.3</cell><cell>1.7</cell></row>
+            <row><cell halign="left">Correlation</cell><cell>(B)</cell><cell>.25</cell><cell>.11</cell><cell>.08</cell><cell>.25</cell><cell>.18</cell><cell>.18</cell><cell>.48</cell><cell>.29</cell><cell>−.42</cell><cell>−.44</cell></row>
+            <row><cell halign="left"/><cell>(G)</cell><cell>.44</cell><cell>.14</cell><cell>.24</cell><cell>.47</cell><cell>.18</cell><cell>−.18</cell><cell>−.42</cell><cell>−.39</cell><cell>−.63</cell><cell>.11</cell></row>
         </tabular>
     </table>
     <!-- page 82 (PDF 102) -->
@@ -1429,7 +1429,7 @@
         <caption>Growth in weight of Mouse. (After W. Ostwald.)</caption>
         <image source="ch3-figure-12" width="88%">
             <description>
-                <p>A graph of weight in gms. (vertical axis, 0 to 16) against age in days (horizontal axis, 0 to 50). The curve rises from about 1·5 gms., flattens near 5 gms. at about two weeks, where a vertical line is labelled <q>weaning,</q> rises steeply to nearly 14 gms. at about 37 days, dips a little near 40 days, where a vertical line is labelled <q>puberty,</q> and then rises again to about 15·5 gms. Small arrows mark the points where the rate slackens.</p>
+                <p>A graph of weight in gms. (vertical axis, 0 to 16) against age in days (horizontal axis, 0 to 50). The curve rises from about 1.5 gms., flattens near 5 gms. at about two weeks, where a vertical line is labelled <q>weaning,</q> rises steeply to nearly 14 gms. at about 37 days, dips a little near 40 days, where a vertical line is labelled <q>puberty,</q> and then rises again to about 15.5 gms. Small arrows mark the points where the rate slackens.</p>
             </description>
         </image>
     </figure>
@@ -1509,7 +1509,7 @@
         pulsations recurring at regular intervals of a few seconds of time.
         <xref ref="ch3-figure-17" text="custom">Fig. 17</xref> shews, according to Bose's observations<!-- Original: footnote † --><fn>From Bose, J. C., <pubtitle>Plant Response</pubtitle>, London, 1906, p. 417.</fn>, the growth of
         a crocus, under a very high magnification. The stalk grows by
-        little jerks, each with an amplitude of about ·002 mm., every
+        little jerks, each with an amplitude of about .002 mm., every
         <!-- page 88 (PDF 108) -->
         twenty seconds or so, and after each little increment there is a
         partial recoil.
@@ -1590,32 +1590,32 @@
                 <cell>Body</cell><cell>Brain</cell><cell>Heart</cell><cell>Liver</cell>
                 <cell>Body</cell><cell>Brain</cell><cell>Heart</cell><cell>Liver</cell>
             </row>
-            <row><cell halign="left">0</cell><cell>3·1</cell><cell>1</cell><cell>1</cell><cell>1</cell><cell>1</cell><cell>100</cell><cell>12·29</cell><cell>0·76</cell><cell>4·57</cell></row>
-            <row><cell halign="left">1</cell><cell>9·0</cell><cell>2·90</cell><cell>2·48</cell><cell>1·75</cell><cell>2·35</cell><cell>100</cell><cell>10·50</cell><cell>0·46</cell><cell>3·70</cell></row>
-            <row><cell halign="left">2</cell><cell>11·0</cell><cell>3·55</cell><cell>2·69</cell><cell>2·20</cell><cell>3·02</cell><cell>100</cell><cell>9·32</cell><cell>0·47</cell><cell>3·89</cell></row>
-            <row><cell halign="left">3</cell><cell>12·5</cell><cell>4·03</cell><cell>2·91</cell><cell>2·75</cell><cell>3·42</cell><cell>100</cell><cell>8·86</cell><cell>0·52</cell><cell>3·88</cell></row>
-            <row><cell halign="left">4</cell><cell>14·0</cell><cell>4·52</cell><cell>3·49</cell><cell>3·14</cell><cell>4·15</cell><cell>100</cell><cell>9·50</cell><cell>0·53</cell><cell>4·20</cell></row>
-            <row><cell halign="left">5</cell><cell>15·9</cell><cell>5·13</cell><cell>3·32</cell><cell>3·43</cell><cell>3·80</cell><cell>100</cell><cell>7·94</cell><cell>0·51</cell><cell>3·39</cell></row>
-            <row><cell halign="left">6</cell><cell>17·8</cell><cell>5·74</cell><cell>3·57</cell><cell>3·60</cell><cell>4·34</cell><cell>100</cell><cell>7·63</cell><cell>0·48</cell><cell>3·45</cell></row>
-            <row><cell halign="left">7</cell><cell>19·7</cell><cell>6·35</cell><cell>3·54</cell><cell>3·95</cell><cell>4·86</cell><cell>100</cell><cell>6·84</cell><cell>0·47</cell><cell>3·49</cell></row>
-            <row><cell halign="left">8</cell><cell>21·6</cell><cell>6·97</cell><cell>3·62</cell><cell>4·02</cell><cell>4·59</cell><cell>100</cell><cell>6·38</cell><cell>0·44</cell><cell>3·01</cell></row>
-            <row><cell halign="left">9</cell><cell>23·5</cell><cell>7·58</cell><cell>3·74</cell><cell>4·59</cell><cell>4·95</cell><cell>100</cell><cell>6·06</cell><cell>0·46</cell><cell>2·99</cell></row>
-            <row><cell halign="left">10</cell><cell>25·2</cell><cell>8·13</cell><cell>3·70</cell><cell>5·41</cell><cell>5·90</cell><cell>100</cell><cell>5·59</cell><cell>0·51</cell><cell>3·32</cell></row>
-            <row><cell halign="left">11</cell><cell>27·0</cell><cell>8·71</cell><cell>3·57</cell><cell>5·97</cell><cell>6·14</cell><cell>100</cell><cell>5·04</cell><cell>0·52</cell><cell>3·22</cell></row>
-            <row><cell halign="left">12</cell><cell>29·0</cell><cell>9·35</cell><cell>3·78</cell><cell>(4·13)</cell><cell>6·21</cell><cell>100</cell><cell>4·88</cell><cell>(0·34)</cell><cell>3·03</cell></row>
-            <row><cell halign="left">13</cell><cell>33·1</cell><cell>10·68</cell><cell>3·90</cell><cell>6·95</cell><cell>7·31</cell><cell>100</cell><cell>4·49</cell><cell>0·50</cell><cell>3·13</cell></row>
-            <row><cell halign="left">14</cell><cell>37·1</cell><cell>11·97</cell><cell>3·38</cell><cell>9·16</cell><cell>8·39</cell><cell>100</cell><cell>3·47</cell><cell>0·58</cell><cell>3·20</cell></row>
-            <row><cell halign="left">15</cell><cell>41·2</cell><cell>13·29</cell><cell>3·91</cell><cell>8·45</cell><cell>9·22</cell><cell>100</cell><cell>3·62</cell><cell>0·48</cell><cell>3·17</cell></row>
-            <row><cell halign="left">16</cell><cell>45·9</cell><cell>14·81</cell><cell>3·77</cell><cell>9·76</cell><cell>9·45</cell><cell>100</cell><cell>3·16</cell><cell>0·51</cell><cell>2·95</cell></row>
-            <row><cell halign="left">17</cell><cell>49·7</cell><cell>16·03</cell><cell>3·70</cell><cell>10·63</cell><cell>10·46</cell><cell>100</cell><cell>2·84</cell><cell>0·51</cell><cell>2·98</cell></row>
-            <row><cell halign="left">18</cell><cell>53·9</cell><cell>17·39</cell><cell>3·73</cell><cell>10·33</cell><cell>10·65</cell><cell>100</cell><cell>2·64</cell><cell>0·46</cell><cell>2·80</cell></row>
-            <row><cell halign="left">19</cell><cell>57·6</cell><cell>18·58</cell><cell>3·67</cell><cell>11·42</cell><cell>11·61</cell><cell>100</cell><cell>2·43</cell><cell>0·51</cell><cell>2·86</cell></row>
-            <row><cell halign="left">20</cell><cell>59·5</cell><cell>19·19</cell><cell>3·79</cell><cell>12·94</cell><cell>11·01</cell><cell>100</cell><cell>2·43</cell><cell>0·51</cell><cell>2·62</cell></row>
-            <row><cell halign="left">21</cell><cell>61·2</cell><cell>19·74</cell><cell>3·71</cell><cell>12·59</cell><cell>11·48</cell><cell>100</cell><cell>2·31</cell><cell>0·49</cell><cell>2·66</cell></row>
-            <row><cell halign="left">22</cell><cell>62·9</cell><cell>20·29</cell><cell>3·54</cell><cell>13·24</cell><cell>11·82</cell><cell>100</cell><cell>2·14</cell><cell>0·50</cell><cell>2·66</cell></row>
-            <row><cell halign="left">23</cell><cell>64·5</cell><cell>20·81</cell><cell>3·66</cell><cell>12·42</cell><cell>10·79</cell><cell>100</cell><cell>2·16</cell><cell>0·46</cell><cell>2·37</cell></row>
-            <row><cell halign="left">24</cell><cell><mdash/></cell><cell><mdash/></cell><cell>3·74</cell><cell>13·09</cell><cell>13·04</cell><cell>100</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
-            <row><cell halign="left">25</cell><cell>66·2</cell><cell>21·36</cell><cell>3·76</cell><cell>12·74</cell><cell>12·84</cell><cell>100</cell><cell>2·16</cell><cell>0·46</cell><cell>2·75</cell></row>
+            <row><cell halign="left">0</cell><cell>3.1</cell><cell>1</cell><cell>1</cell><cell>1</cell><cell>1</cell><cell>100</cell><cell>12.29</cell><cell>0.76</cell><cell>4.57</cell></row>
+            <row><cell halign="left">1</cell><cell>9.0</cell><cell>2.90</cell><cell>2.48</cell><cell>1.75</cell><cell>2.35</cell><cell>100</cell><cell>10.50</cell><cell>0.46</cell><cell>3.70</cell></row>
+            <row><cell halign="left">2</cell><cell>11.0</cell><cell>3.55</cell><cell>2.69</cell><cell>2.20</cell><cell>3.02</cell><cell>100</cell><cell>9.32</cell><cell>0.47</cell><cell>3.89</cell></row>
+            <row><cell halign="left">3</cell><cell>12.5</cell><cell>4.03</cell><cell>2.91</cell><cell>2.75</cell><cell>3.42</cell><cell>100</cell><cell>8.86</cell><cell>0.52</cell><cell>3.88</cell></row>
+            <row><cell halign="left">4</cell><cell>14.0</cell><cell>4.52</cell><cell>3.49</cell><cell>3.14</cell><cell>4.15</cell><cell>100</cell><cell>9.50</cell><cell>0.53</cell><cell>4.20</cell></row>
+            <row><cell halign="left">5</cell><cell>15.9</cell><cell>5.13</cell><cell>3.32</cell><cell>3.43</cell><cell>3.80</cell><cell>100</cell><cell>7.94</cell><cell>0.51</cell><cell>3.39</cell></row>
+            <row><cell halign="left">6</cell><cell>17.8</cell><cell>5.74</cell><cell>3.57</cell><cell>3.60</cell><cell>4.34</cell><cell>100</cell><cell>7.63</cell><cell>0.48</cell><cell>3.45</cell></row>
+            <row><cell halign="left">7</cell><cell>19.7</cell><cell>6.35</cell><cell>3.54</cell><cell>3.95</cell><cell>4.86</cell><cell>100</cell><cell>6.84</cell><cell>0.47</cell><cell>3.49</cell></row>
+            <row><cell halign="left">8</cell><cell>21.6</cell><cell>6.97</cell><cell>3.62</cell><cell>4.02</cell><cell>4.59</cell><cell>100</cell><cell>6.38</cell><cell>0.44</cell><cell>3.01</cell></row>
+            <row><cell halign="left">9</cell><cell>23.5</cell><cell>7.58</cell><cell>3.74</cell><cell>4.59</cell><cell>4.95</cell><cell>100</cell><cell>6.06</cell><cell>0.46</cell><cell>2.99</cell></row>
+            <row><cell halign="left">10</cell><cell>25.2</cell><cell>8.13</cell><cell>3.70</cell><cell>5.41</cell><cell>5.90</cell><cell>100</cell><cell>5.59</cell><cell>0.51</cell><cell>3.32</cell></row>
+            <row><cell halign="left">11</cell><cell>27.0</cell><cell>8.71</cell><cell>3.57</cell><cell>5.97</cell><cell>6.14</cell><cell>100</cell><cell>5.04</cell><cell>0.52</cell><cell>3.22</cell></row>
+            <row><cell halign="left">12</cell><cell>29.0</cell><cell>9.35</cell><cell>3.78</cell><cell>(4.13)</cell><cell>6.21</cell><cell>100</cell><cell>4.88</cell><cell>(0.34)</cell><cell>3.03</cell></row>
+            <row><cell halign="left">13</cell><cell>33.1</cell><cell>10.68</cell><cell>3.90</cell><cell>6.95</cell><cell>7.31</cell><cell>100</cell><cell>4.49</cell><cell>0.50</cell><cell>3.13</cell></row>
+            <row><cell halign="left">14</cell><cell>37.1</cell><cell>11.97</cell><cell>3.38</cell><cell>9.16</cell><cell>8.39</cell><cell>100</cell><cell>3.47</cell><cell>0.58</cell><cell>3.20</cell></row>
+            <row><cell halign="left">15</cell><cell>41.2</cell><cell>13.29</cell><cell>3.91</cell><cell>8.45</cell><cell>9.22</cell><cell>100</cell><cell>3.62</cell><cell>0.48</cell><cell>3.17</cell></row>
+            <row><cell halign="left">16</cell><cell>45.9</cell><cell>14.81</cell><cell>3.77</cell><cell>9.76</cell><cell>9.45</cell><cell>100</cell><cell>3.16</cell><cell>0.51</cell><cell>2.95</cell></row>
+            <row><cell halign="left">17</cell><cell>49.7</cell><cell>16.03</cell><cell>3.70</cell><cell>10.63</cell><cell>10.46</cell><cell>100</cell><cell>2.84</cell><cell>0.51</cell><cell>2.98</cell></row>
+            <row><cell halign="left">18</cell><cell>53.9</cell><cell>17.39</cell><cell>3.73</cell><cell>10.33</cell><cell>10.65</cell><cell>100</cell><cell>2.64</cell><cell>0.46</cell><cell>2.80</cell></row>
+            <row><cell halign="left">19</cell><cell>57.6</cell><cell>18.58</cell><cell>3.67</cell><cell>11.42</cell><cell>11.61</cell><cell>100</cell><cell>2.43</cell><cell>0.51</cell><cell>2.86</cell></row>
+            <row><cell halign="left">20</cell><cell>59.5</cell><cell>19.19</cell><cell>3.79</cell><cell>12.94</cell><cell>11.01</cell><cell>100</cell><cell>2.43</cell><cell>0.51</cell><cell>2.62</cell></row>
+            <row><cell halign="left">21</cell><cell>61.2</cell><cell>19.74</cell><cell>3.71</cell><cell>12.59</cell><cell>11.48</cell><cell>100</cell><cell>2.31</cell><cell>0.49</cell><cell>2.66</cell></row>
+            <row><cell halign="left">22</cell><cell>62.9</cell><cell>20.29</cell><cell>3.54</cell><cell>13.24</cell><cell>11.82</cell><cell>100</cell><cell>2.14</cell><cell>0.50</cell><cell>2.66</cell></row>
+            <row><cell halign="left">23</cell><cell>64.5</cell><cell>20.81</cell><cell>3.66</cell><cell>12.42</cell><cell>10.79</cell><cell>100</cell><cell>2.16</cell><cell>0.46</cell><cell>2.37</cell></row>
+            <row><cell halign="left">24</cell><cell><mdash/></cell><cell><mdash/></cell><cell>3.74</cell><cell>13.09</cell><cell>13.04</cell><cell>100</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell halign="left">25</cell><cell>66.2</cell><cell>21.36</cell><cell>3.76</cell><cell>12.74</cell><cell>12.84</cell><cell>100</cell><cell>2.16</cell><cell>0.46</cell><cell>2.75</cell></row>
         </tabular>
     </table>
     <p>
@@ -1642,7 +1642,7 @@
         whole Body.</caption>
         <image source="ch3-figure-18" width="94%">
             <description>
-                <p>A graph of multiples of weight at birth (vertical axis, 0 to 22) against age, 0 to 25 years, with the yearly values as dots. The curve labelled Body rises steadily, more steeply after about 12 years, to about 21 at 25 years. The dotted curve labelled Heart rises irregularly, with a sharp dip at 12 years, to about 13 at 20 years and stays near 13. The curve labelled Brain rises quickly to between 3 and 4 by about 4 years and then stays nearly level, near 3·7, to 25 years.</p>
+                <p>A graph of multiples of weight at birth (vertical axis, 0 to 22) against age, 0 to 25 years, with the yearly values as dots. The curve labelled Body rises steadily, more steeply after about 12 years, to about 21 at 25 years. The dotted curve labelled Heart rises irregularly, with a sharp dip at 12 years, to about 13 at 20 years and stays near 13. The curve labelled Brain rises quickly to between 3 and 4 by about 4 years and then stays nearly level, near 3.7, to 25 years.</p>
             </description>
         </image>
     </figure>
@@ -1662,8 +1662,8 @@
         The second part of the table shews the steadily decreasing
         weights of the organs in question as compared with the body;
         the brain falling from over 12 per cent. at birth to little over
-        2 per cent. at five and twenty; the heart from ·75 to ·46 per
-        cent.; and the liver from 4·57 to 2·75 per cent. of the whole
+        2 per cent. at five and twenty; the heart from .75 to .46 per
+        cent.; and the liver from 4.57 to 2.75 per cent. of the whole
         bodily weight.
     </p>
     <p>
@@ -1686,7 +1686,7 @@
         representation, approximately, by a logarithmic curve<!-- Original: footnote † --><fn><pubtitle>Amer. J. of Anatomy</pubtitle>, viii, pp. 319<ndash/>353, 1908. Donaldson (<pubtitle>Journ. Comp.
         Neur. and Psychol.</pubtitle> xviii, pp. 345<ndash/>392, 1908) also gives a logarithmic formula for
         brain-weight (<m>y</m>) as compared with body-weight (<m>x</m>), which in the case of the white
-        rat is <m>y = {\cdot}554 + {\cdot}569 \log (x - 8{\cdot}7)</m><!-- the plus sign is partly broken in the scan -->, and the agreement is very close. But the
+        rat is <m>y = .554 + .569 \log (x - 8.7)</m><!-- the plus sign is partly broken in the scan -->, and the agreement is very close. But the
         formula is admittedly empirical,<!-- the l and the comma of "empirical," did not print: the page shows "empirica" --> and as Raymond Pearl says (<pubtitle>Amer. Nat.</pubtitle> 1909,
         p. 303), <q>no ulterior biological significance is to be attached to it.</q></fn>.
     </p>
@@ -1703,7 +1703,7 @@
         males) the following simple equations suffice to give the required
         ratios:
         <md>
-            <mrow>W = 1487{\cdot}8 - 1{\cdot}94\,A = 915{\cdot}06 + 2{\cdot}86\,S.</mrow>
+            <mrow>W = 1487.8 - 1.94\,A = 915.06 + 2.86\,S.</mrow>
         </md>
         <!-- page 92 (PDF 112) -->
         These equations are applicable to ages between fifteen and eighty;
@@ -1726,9 +1726,9 @@
         <row header="yes"><cell/><cell halign="center">Weight of</cell><cell halign="center">Weight of</cell><cell/></row>
         <row header="yes"><cell/><cell halign="center">entire animal</cell><cell halign="center">brain</cell><cell/></row>
         <row header="yes"><cell/><cell halign="center">gms.</cell><cell halign="center">gms.</cell><cell halign="center">Ratio</cell></row>
-        <row><cell halign="left">Marmoset</cell><cell>335</cell><cell>12·5</cell><cell halign="left">1 : 26</cell></row>
+        <row><cell halign="left">Marmoset</cell><cell>335</cell><cell>12.5</cell><cell halign="left">1 : 26</cell></row>
         <row><cell halign="left">Spider monkey</cell><cell>1845</cell><cell>126</cell><cell halign="left">1 : 15</cell></row>
-        <row><cell halign="left">Felis minuta</cell><cell>1234</cell><cell>23·6</cell><cell halign="left">1 : 56</cell></row>
+        <row><cell halign="left">Felis minuta</cell><cell>1234</cell><cell>23.6</cell><cell halign="left">1 : 56</cell></row>
         <row><cell halign="left">F. domestica</cell><cell>3300</cell><cell>31</cell><cell halign="left">1 : 107</cell></row>
         <row><cell halign="left">Leopard</cell><cell>27,700</cell><cell>164</cell><cell halign="left">1 : 168</cell></row>
         <row><cell halign="left">Lion</cell><cell>119,500</cell><cell>219</cell><cell halign="left">1 : 546</cell></row>
@@ -1744,9 +1744,9 @@
         that of the brain; thus, in the above table of the weights of brain and body
         in four species of cat, if we call <m>W</m> the weight of the body (in grammes), and
         <m>w</m> the weight of the brain, then if in all four cases we express the ratio by
-        <m>W = w^n</m>, we find that <m>n</m> is almost constant, and differs little from 2·24 in all
-        four species: the values being respectively, in the order of the table 2·36,
-        2·24, 2·18, and 2·17. But this evidently amounts to no more than an
+        <m>W = w^n</m>, we find that <m>n</m> is almost constant, and differs little from 2.24 in all
+        four species: the values being respectively, in the order of the table 2.36,
+        2.24, 2.18, and 2.17. But this evidently amounts to no more than an
         empirical rule; for we can easily see that it depends on the particular scale
         which we have used, and that if the weights had been taken, for instance,
         in kilogrammes or in milligrammes, the agreement or coincidence would not
@@ -1783,16 +1783,16 @@
                 <cell halign="center">m.</cell><cell halign="center">m.</cell><cell/>
                 <cell halign="center">m.</cell><cell halign="center">m.</cell><cell/>
             </row>
-            <row><cell halign="left">Birth</cell><cell>0·500</cell><cell>0·111</cell><cell>4·50</cell><cell>0·494</cell><cell>0·111</cell><cell>4·45</cell></row>
-            <row><cell halign="left">1 year</cell><cell>0·698</cell><cell>0·154</cell><cell>4·53</cell><cell>0·690</cell><cell>0·154</cell><cell>4·48</cell></row>
-            <row><cell halign="left">2 years</cell><cell>0·791</cell><cell>0·173</cell><cell>4·57</cell><cell>0·781</cell><cell>0·172</cell><cell>4·54</cell></row>
-            <row><cell halign="left">3 ,,</cell><cell>0·864</cell><cell>0·182</cell><cell>4·74</cell><cell>0·854</cell><cell>0·180</cell><cell>4·74</cell></row>
-            <row><cell halign="left">5 ,,</cell><cell>0·987</cell><cell>0·192</cell><cell>5·14</cell><cell>0·974</cell><cell>0·188</cell><cell>5·18</cell></row>
-            <row><cell halign="left">10 ,,</cell><cell>1·273</cell><cell>0·205</cell><cell>6·21</cell><cell>1·249</cell><cell>0·201</cell><cell>6·21</cell></row>
-            <row><cell halign="left">15 ,,</cell><cell>1·513</cell><cell>0·215</cell><cell>7·04</cell><cell>1·488</cell><cell>0·213</cell><cell>6·99</cell></row>
-            <row><cell halign="left">20 ,,</cell><cell>1·669</cell><cell>0·227</cell><cell>7·35</cell><cell>1·574</cell><cell>0·220</cell><cell>7·15</cell></row>
-            <row><cell halign="left">30 ,,</cell><cell>1·686</cell><cell>0·228</cell><cell>7·39</cell><cell>1·580</cell><cell>0·221</cell><cell>7·15</cell></row>
-            <row><cell halign="left">40 ,,</cell><cell>1·686</cell><cell>0·228</cell><cell>7·39</cell><cell>1·580</cell><cell>0·221</cell><cell>7·15</cell></row>
+            <row><cell halign="left">Birth</cell><cell>0.500</cell><cell>0.111</cell><cell>4.50</cell><cell>0.494</cell><cell>0.111</cell><cell>4.45</cell></row>
+            <row><cell halign="left">1 year</cell><cell>0.698</cell><cell>0.154</cell><cell>4.53</cell><cell>0.690</cell><cell>0.154</cell><cell>4.48</cell></row>
+            <row><cell halign="left">2 years</cell><cell>0.791</cell><cell>0.173</cell><cell>4.57</cell><cell>0.781</cell><cell>0.172</cell><cell>4.54</cell></row>
+            <row><cell halign="left">3 ,,</cell><cell>0.864</cell><cell>0.182</cell><cell>4.74</cell><cell>0.854</cell><cell>0.180</cell><cell>4.74</cell></row>
+            <row><cell halign="left">5 ,,</cell><cell>0.987</cell><cell>0.192</cell><cell>5.14</cell><cell>0.974</cell><cell>0.188</cell><cell>5.18</cell></row>
+            <row><cell halign="left">10 ,,</cell><cell>1.273</cell><cell>0.205</cell><cell>6.21</cell><cell>1.249</cell><cell>0.201</cell><cell>6.21</cell></row>
+            <row><cell halign="left">15 ,,</cell><cell>1.513</cell><cell>0.215</cell><cell>7.04</cell><cell>1.488</cell><cell>0.213</cell><cell>6.99</cell></row>
+            <row><cell halign="left">20 ,,</cell><cell>1.669</cell><cell>0.227</cell><cell>7.35</cell><cell>1.574</cell><cell>0.220</cell><cell>7.15</cell></row>
+            <row><cell halign="left">30 ,,</cell><cell>1.686</cell><cell>0.228</cell><cell>7.39</cell><cell>1.580</cell><cell>0.221</cell><cell>7.15</cell></row>
+            <row><cell halign="left">40 ,,</cell><cell>1.686</cell><cell>0.228</cell><cell>7.39</cell><cell>1.580</cell><cell>0.221</cell><cell>7.15</cell></row>
         </tabular>
     </table>
     <p>
@@ -1830,7 +1830,7 @@
         (From Quetelet's data.)</caption>
         <image source="ch3-figure-19" width="100%">
             <description>
-                <p>A graph of stature as a percentage of span (vertical axis, 96 to 101 p.c.) against age, 0 to 20 years. A horizontal line at 100 is labelled <q>span.</q> A curve labelled <q>stature,</q> drawn through yearly points, starts just under 101 at birth, crosses 100 at about 4 years, and falls ever more steeply to about 96·6 at 20 years.</p>
+                <p>A graph of stature as a percentage of span (vertical axis, 96 to 101 p.c.) against age, 0 to 20 years. A horizontal line at 100 is labelled <q>span.</q> A curve labelled <q>stature,</q> drawn through yearly points, starts just under 101 at birth, crosses 100 at about 4 years, and falls ever more steeply to about 96.6 at 20 years.</p>
             </description>
         </image>
     </figure>
@@ -1853,10 +1853,10 @@
             <row header="yes"><cell>Days</cell><cell>Total</cell><cell/><cell/><cell>1st</cell><cell>Ventral</cell><cell>2nd</cell><cell/><cell>Breadth</cell></row>
             <row header="yes" bottom="minor"><cell>old</cell><cell>length</cell><cell>Eye</cell><cell>Head</cell><cell>dorsal</cell><cell>fin</cell><cell>dorsal</cell><cell>Tail-fin</cell><cell>of tail</cell></row>
             <row><cell>49</cell><cell>100</cell><cell>100</cell><cell>100</cell><cell>100</cell><cell>100</cell><cell>100</cell><cell>100</cell><cell>100</cell></row>
-            <row><cell>63</cell><cell>129·9</cell><cell>129·4</cell><cell>148·3</cell><cell>148·6</cell><cell>148·5</cell><cell>108·4</cell><cell>173·8</cell><cell>155·9</cell></row>
-            <row><cell>77</cell><cell>154·9</cell><cell>147·3</cell><cell>189·2</cell><cell>(203·6)</cell><cell>(193·6)</cell><cell>139·2</cell><cell>257·9</cell><cell>220·4</cell></row>
-            <row><cell>92</cell><cell>173·4</cell><cell>179·4</cell><cell>220·0</cell><cell>(193·2)</cell><cell>(182·1)</cell><cell>154·5</cell><cell>307·6</cell><cell>272·2</cell></row>
-            <row><cell>106</cell><cell>194·6</cell><cell>192·5</cell><cell>242·5</cell><cell>173·2</cell><cell>165·3</cell><cell>173·4</cell><cell>337·3</cell><cell>287·7</cell></row>
+            <row><cell>63</cell><cell>129.9</cell><cell>129.4</cell><cell>148.3</cell><cell>148.6</cell><cell>148.5</cell><cell>108.4</cell><cell>173.8</cell><cell>155.9</cell></row>
+            <row><cell>77</cell><cell>154.9</cell><cell>147.3</cell><cell>189.2</cell><cell>(203.6)</cell><cell>(193.6)</cell><cell>139.2</cell><cell>257.9</cell><cell>220.4</cell></row>
+            <row><cell>92</cell><cell>173.4</cell><cell>179.4</cell><cell>220.0</cell><cell>(193.2)</cell><cell>(182.1)</cell><cell>154.5</cell><cell>307.6</cell><cell>272.2</cell></row>
+            <row><cell>106</cell><cell>194.6</cell><cell>192.5</cell><cell>242.5</cell><cell>173.2</cell><cell>165.3</cell><cell>173.4</cell><cell>337.3</cell><cell>287.7</cell></row>
         </tabular>
     </table>
     <p>
@@ -1886,11 +1886,11 @@
     <tabular halign="right">
         <row header="yes"><cell halign="left">Zone</cell><cell>Increment</cell><cell halign="left">Zone</cell><cell>Increment</cell></row>
         <row header="yes"><cell/><cell>mm.</cell><cell/><cell>mm.</cell></row>
-        <row><cell halign="left">Apex</cell><cell>1·5</cell><cell halign="left">6th</cell><cell>1·3</cell></row>
-        <row><cell halign="left">2nd</cell><cell>5·8</cell><cell halign="left">7th</cell><cell>0·5</cell></row>
-        <row><cell halign="left">3rd</cell><cell>8·2</cell><cell halign="left">8th</cell><cell>0·3</cell></row>
-        <row><cell halign="left">4th</cell><cell>3·5</cell><cell halign="left">9th</cell><cell>0·2</cell></row>
-        <row><cell halign="left">5th</cell><cell>1·6</cell><cell halign="left">10th</cell><cell>0·1</cell></row>
+        <row><cell halign="left">Apex</cell><cell>1.5</cell><cell halign="left">6th</cell><cell>1.3</cell></row>
+        <row><cell halign="left">2nd</cell><cell>5.8</cell><cell halign="left">7th</cell><cell>0.5</cell></row>
+        <row><cell halign="left">3rd</cell><cell>8.2</cell><cell halign="left">8th</cell><cell>0.3</cell></row>
+        <row><cell halign="left">4th</cell><cell>3.5</cell><cell halign="left">9th</cell><cell>0.2</cell></row>
+        <row><cell halign="left">5th</cell><cell>1.6</cell><cell halign="left">10th</cell><cell>0.1</cell></row>
     </tabular>
     <!-- page 96 (PDF 116) -->
     <p>
@@ -1920,7 +1920,7 @@
         <caption>Rate of growth in successive zones near the tip of the bean-root.</caption>
         <image source="ch3-figure-20" width="71%">
             <description>
-                <p>A graph of the increment in mm. (vertical axis, 0 to 9) against the zones 1 to 10 from the tip of the root, the points joined by straight lines. The line rises from 0 to 1·5 at the first zone, steeply to 5·8 at the second and a peak of 8·2 at the third, falls steeply to 3·5 at the fourth and 1·6 at the fifth, and then slowly, through 1·3, 0·5, 0·3 and 0·2, to 0·1 at the tenth.</p>
+                <p>A graph of the increment in mm. (vertical axis, 0 to 9) against the zones 1 to 10 from the tip of the root, the points joined by straight lines. The line rises from 0 to 1.5 at the first zone, steeply to 5.8 at the second and a peak of 8.2 at the third, falls steeply to 3.5 at the fourth and 1.6 at the fifth, and then slowly, through 1.3, 0.5, 0.3 and 0.2, to 0.1 at the tenth.</p>
             </description>
         </image>
     </figure>
@@ -1957,8 +1957,8 @@
         <title><em>Number of leaves per whorl on the tertiary branches of Ceratophyllum.</em></title>
         <tabular halign="right">
             <row><cell halign="left">Position of whorl</cell><cell>1</cell><cell>2</cell><cell>3</cell><cell>4</cell><cell>5</cell><cell>6</cell></row>
-            <row><cell halign="left">Mean number of leaves</cell><cell>6·55</cell><cell>8·07</cell><cell>9·00</cell><cell>9·20</cell><cell>9·75</cell><cell>10·00</cell></row>
-            <row><cell halign="left">Increment</cell><cell><mdash/></cell><cell>1·52</cell><cell>·93</cell><cell>·20</cell><cell>(·55)</cell><cell>(·25)</cell></row>
+            <row><cell halign="left">Mean number of leaves</cell><cell>6.55</cell><cell>8.07</cell><cell>9.00</cell><cell>9.20</cell><cell>9.75</cell><cell>10.00</cell></row>
+            <row><cell halign="left">Increment</cell><cell><mdash/></cell><cell>1.52</cell><cell>.93</cell><cell>.20</cell><cell>(.55)</cell><cell>(.25)</cell></row>
         </tabular>
     </table>
     <p>
@@ -1994,29 +1994,29 @@
         vol.</em> i, <em>p.</em> 107, 1908.)</title>
         <tabular halign="right">
             <row header="yes" bottom="minor"><cell>Size in cm.</cell><cell>Weight in gm.</cell><cell><m>W/L^3 \times 10{,}000</m></cell><cell><m>W/L^3</m> (smoothed)</cell></row>
-            <row><cell>23</cell><cell>113</cell><cell>92·8</cell><cell><mdash/></cell></row>
-            <row><cell>24</cell><cell>128</cell><cell>92·6</cell><cell>94·3</cell></row>
-            <row><cell>25</cell><cell>152</cell><cell>97·3</cell><cell>96·1</cell></row>
-            <row><cell>26</cell><cell>173</cell><cell>98·4</cell><cell>97·9</cell></row>
-            <row><cell>27</cell><cell>193</cell><cell>98·1</cell><cell>99·0</cell></row>
-            <row><cell>28</cell><cell>221</cell><cell>100·6</cell><cell>100·4</cell></row>
-            <row><cell>29</cell><cell>250</cell><cell>102·5</cell><cell>101·2</cell></row>
-            <row><cell>30</cell><cell>271</cell><cell>100·4</cell><cell>101·2</cell></row>
-            <row><cell>31</cell><cell>300</cell><cell>100·7</cell><cell>100·4</cell></row>
-            <row><cell>32</cell><cell>328</cell><cell>100·1</cell><cell>99·8</cell></row>
-            <row><cell>33</cell><cell>354</cell><cell>98·5</cell><cell>98·8</cell></row>
-            <row><cell>34</cell><cell>384</cell><cell>97·7</cell><cell>98·0</cell></row>
-            <row><cell>35</cell><cell>419</cell><cell>97·7</cell><cell>97·6</cell></row>
-            <row><cell>36</cell><cell>454</cell><cell>97·3</cell><cell>96·7</cell></row>
-            <row><cell>37</cell><cell>492</cell><cell>95·2</cell><cell>96·3</cell></row>
-            <row><cell>38</cell><cell>529</cell><cell>96·4</cell><cell>95·6</cell></row>
-            <row><cell>39</cell><cell>564</cell><cell>95·1</cell><cell>95·0</cell></row>
-            <row><cell>40</cell><cell>614</cell><cell>95·9</cell><cell>95·0</cell></row>
-            <row><cell>41</cell><cell>647</cell><cell>93·9</cell><cell>93·8</cell></row>
-            <row><cell>42</cell><cell>679</cell><cell>91·6</cell><cell>92·5</cell></row>
-            <row><cell>43</cell><cell>732</cell><cell>92·1</cell><cell>92·5</cell></row>
-            <row><cell>44</cell><cell>800</cell><cell>93·9</cell><cell>94·0</cell></row>
-            <row><cell>45</cell><cell>875</cell><cell>96·0</cell><cell><mdash/></cell></row>
+            <row><cell>23</cell><cell>113</cell><cell>92.8</cell><cell><mdash/></cell></row>
+            <row><cell>24</cell><cell>128</cell><cell>92.6</cell><cell>94.3</cell></row>
+            <row><cell>25</cell><cell>152</cell><cell>97.3</cell><cell>96.1</cell></row>
+            <row><cell>26</cell><cell>173</cell><cell>98.4</cell><cell>97.9</cell></row>
+            <row><cell>27</cell><cell>193</cell><cell>98.1</cell><cell>99.0</cell></row>
+            <row><cell>28</cell><cell>221</cell><cell>100.6</cell><cell>100.4</cell></row>
+            <row><cell>29</cell><cell>250</cell><cell>102.5</cell><cell>101.2</cell></row>
+            <row><cell>30</cell><cell>271</cell><cell>100.4</cell><cell>101.2</cell></row>
+            <row><cell>31</cell><cell>300</cell><cell>100.7</cell><cell>100.4</cell></row>
+            <row><cell>32</cell><cell>328</cell><cell>100.1</cell><cell>99.8</cell></row>
+            <row><cell>33</cell><cell>354</cell><cell>98.5</cell><cell>98.8</cell></row>
+            <row><cell>34</cell><cell>384</cell><cell>97.7</cell><cell>98.0</cell></row>
+            <row><cell>35</cell><cell>419</cell><cell>97.7</cell><cell>97.6</cell></row>
+            <row><cell>36</cell><cell>454</cell><cell>97.3</cell><cell>96.7</cell></row>
+            <row><cell>37</cell><cell>492</cell><cell>95.2</cell><cell>96.3</cell></row>
+            <row><cell>38</cell><cell>529</cell><cell>96.4</cell><cell>95.6</cell></row>
+            <row><cell>39</cell><cell>564</cell><cell>95.1</cell><cell>95.0</cell></row>
+            <row><cell>40</cell><cell>614</cell><cell>95.9</cell><cell>95.0</cell></row>
+            <row><cell>41</cell><cell>647</cell><cell>93.9</cell><cell>93.8</cell></row>
+            <row><cell>42</cell><cell>679</cell><cell>91.6</cell><cell>92.5</cell></row>
+            <row><cell>43</cell><cell>732</cell><cell>92.1</cell><cell>92.5</cell></row>
+            <row><cell>44</cell><cell>800</cell><cell>93.9</cell><cell>94.0</cell></row>
+            <row><cell>45</cell><cell>875</cell><cell>96.0</cell><cell><mdash/></cell></row>
         </tabular>
     </table>
     <!-- page 99 (PDF 119) -->
@@ -2058,7 +2058,7 @@
         <caption>Changes in the weight-length ratio of Plaice, with increasing size.</caption>
         <image source="ch3-figure-21" width="78%">
             <description>
-                <p>A graph of <m>W/L^3</m> (vertical axis, 90 to 102) against length in cms. (horizontal axis, 23 to 43). A smooth curve through the observed points rises steeply from about 94 at 24 cm. to a maximum of about 101·3 near 29 to 30 cm., and then falls almost in a straight line to about 92·6 at 43 cm.</p>
+                <p>A graph of <m>W/L^3</m> (vertical axis, 90 to 102) against length in cms. (horizontal axis, 23 to 43). A smooth curve through the observed points rises steeply from about 94 at 24 cm. to a maximum of about 101.3 near 29 to 30 cm., and then falls almost in a straight line to about 92.6 at 43 cm.</p>
             </description>
         </image>
     </figure>
@@ -2080,7 +2080,7 @@
         <caption>Periodic annual change in the weight-length ratio of Plaice.</caption>
         <image source="ch3-figure-22" width="87%">
             <description>
-                <p>A graph of <m>W/L^3</m> (vertical axis, ·95 to 1·2 and above) against the months of the year, January to the following January. A broken line through the monthly values and a smooth curve beside it both fall from about 1·16 in January to a minimum of about 0·96 in April, rise slowly through the summer and steeply in the autumn to a maximum of about 1·22 in November and December, and fall again in January. A vertical line in late November is labelled <q>Spawning begins.</q></p>
+                <p>A graph of <m>W/L^3</m> (vertical axis, .95 to 1.2 and above) against the months of the year, January to the following January. A broken line through the monthly values and a smooth curve beside it both fall from about 1.16 in January to a minimum of about 0.96 in April, rise slowly through the summer and steeply in the autumn to a maximum of about 1.22 in November and December, and fall again in January. A vertical line in late November is labelled <q>Spawning begins.</q></p>
             </description>
         </image>
     </figure>
@@ -2093,19 +2093,19 @@
         <tabular halign="right">
             <row header="yes"><cell/><cell halign="center">Average weight</cell><cell/><cell/></row>
             <row header="yes" bottom="minor"><cell/><cell halign="center">in grammes</cell><cell><m>W/L^3 \times 100</m></cell><cell><m>W/L^3</m> (smoothed)</cell></row>
-            <row><cell halign="left">Jan.</cell><cell>2039</cell><cell>1·226</cell><cell>1·157</cell></row>
-            <row><cell halign="left">Feb.</cell><cell>1735</cell><cell>1·043</cell><cell>1·080</cell></row>
+            <row><cell halign="left">Jan.</cell><cell>2039</cell><cell>1.226</cell><cell>1.157</cell></row>
+            <row><cell halign="left">Feb.</cell><cell>1735</cell><cell>1.043</cell><cell>1.080</cell></row>
             <!-- March: the last figure of 0·971 is marked by a speck in the scan; 1616/55³ × 100 gives 0·971. -->
-            <row><cell halign="left">March</cell><cell>1616</cell><cell>0·971</cell><cell>0·989</cell></row>
-            <row><cell halign="left">April</cell><cell>1585</cell><cell>0·953</cell><cell>0·967</cell></row>
-            <row><cell halign="left">May</cell><cell>1624</cell><cell>0·976</cell><cell>0·985</cell></row>
-            <row><cell halign="left">June</cell><cell>1707</cell><cell>1·026</cell><cell>1·005</cell></row>
-            <row><cell halign="left">July</cell><cell>1686</cell><cell>1·013</cell><cell>1·037</cell></row>
-            <row><cell halign="left">August</cell><cell>1783</cell><cell>1·072</cell><cell>1·042</cell></row>
-            <row><cell halign="left">Sept.</cell><cell>1733</cell><cell>1·042</cell><cell>1·111</cell></row>
-            <row><cell halign="left">Oct.</cell><cell>2029</cell><cell>1·220</cell><cell>1·160</cell></row>
-            <row><cell halign="left">Nov.</cell><cell>2026</cell><cell>1·218</cell><cell>1·213</cell></row>
-            <row><cell halign="left">Dec.</cell><cell>1998</cell><cell>1·201</cell><cell>1·215</cell></row>
+            <row><cell halign="left">March</cell><cell>1616</cell><cell>0.971</cell><cell>0.989</cell></row>
+            <row><cell halign="left">April</cell><cell>1585</cell><cell>0.953</cell><cell>0.967</cell></row>
+            <row><cell halign="left">May</cell><cell>1624</cell><cell>0.976</cell><cell>0.985</cell></row>
+            <row><cell halign="left">June</cell><cell>1707</cell><cell>1.026</cell><cell>1.005</cell></row>
+            <row><cell halign="left">July</cell><cell>1686</cell><cell>1.013</cell><cell>1.037</cell></row>
+            <row><cell halign="left">August</cell><cell>1783</cell><cell>1.072</cell><cell>1.042</cell></row>
+            <row><cell halign="left">Sept.</cell><cell>1733</cell><cell>1.042</cell><cell>1.111</cell></row>
+            <row><cell halign="left">Oct.</cell><cell>2029</cell><cell>1.220</cell><cell>1.160</cell></row>
+            <row><cell halign="left">Nov.</cell><cell>2026</cell><cell>1.218</cell><cell>1.213</cell></row>
+            <row><cell halign="left">Dec.</cell><cell>1998</cell><cell>1.201</cell><cell>1.215</cell></row>
         </tabular>
     </table>
     <p>
@@ -2163,41 +2163,41 @@
             (5), iv, p. 477, 1892.</tn>.)</cell></row>
             <row header="yes"><cell halign="center">Age in</cell><cell halign="center"><m>W</m>, wt.</cell><cell halign="center"><m>L</m>, length</cell><cell/><cell/><cell halign="center"><m>k = W/L^3</m></cell><cell halign="center"><m>k' = W/H^3</m></cell></row>
             <row header="yes" bottom="minor"><cell halign="center">months</cell><cell halign="center">in kg.</cell><cell halign="center">of back</cell><cell halign="center"><m>H</m>, height</cell><cell halign="center"><m>L/H</m></cell><cell halign="center"><m>\times 10</m></cell><cell halign="center"><m>\times 10</m></cell></row>
-            <row><cell halign="center">0</cell><cell>37</cell><cell>·78</cell><cell>·70</cell><cell>1·114</cell><cell>·779</cell><cell>1·079</cell></row>
-            <row><cell halign="center">1</cell><cell>55·3</cell><cell>·94</cell><cell>·77</cell><cell>1·221</cell><cell>·665</cell><cell>1·210</cell></row>
-            <row><cell halign="center">2</cell><cell>86·3</cell><cell>1·09</cell><cell>·85</cell><cell>1·282</cell><cell>·666</cell><cell>1·406</cell></row>
-            <row><cell halign="center">3</cell><cell>121·3</cell><cell>1·207</cell><cell>·94</cell><cell>1·284</cell><cell>·690</cell><cell>1·460</cell></row>
-            <row><cell halign="center">4</cell><cell>150·3</cell><cell>1·314</cell><cell>·95</cell><cell>1·383</cell><cell>·662</cell><cell>1·754</cell></row>
-            <row><cell halign="center">5</cell><cell>179·3</cell><cell>1·404</cell><cell>1·040</cell><cell>1·350</cell><cell>·649</cell><cell>1·600</cell></row>
-            <row><cell halign="center">6</cell><cell>210·3</cell><cell>1·484</cell><cell>1·087</cell><cell>1·365</cell><cell>·644</cell><cell>1·638</cell></row>
-            <row><cell halign="center">7</cell><cell>247·3</cell><cell>1·524</cell><cell>1·122</cell><cell>1·358</cell><cell>·699</cell><cell>1·751</cell></row>
-            <row><cell halign="center">8</cell><cell>267·3</cell><cell>1·581</cell><cell>1·147</cell><cell>1·378</cell><cell>·677</cell><cell>1·791</cell></row>
-            <row><cell halign="center">9</cell><cell>282·8</cell><cell>1·621</cell><cell>1·162</cell><cell>1·395</cell><cell>·664</cell><cell>1·802</cell></row>
-            <row><cell halign="center">10</cell><cell>303·7</cell><cell>1·651</cell><cell>1·192</cell><cell>1·385</cell><cell>·675</cell><cell>1·793</cell></row>
-            <row><cell halign="center">11</cell><cell>327·7</cell><cell>1·694</cell><cell>1·215</cell><cell>1·394</cell><cell>·674</cell><cell>1·794</cell></row>
-            <row><cell halign="center">12</cell><cell>350·7</cell><cell>1·740</cell><cell>1·238</cell><cell>1·405</cell><cell>·666</cell><cell>1·849</cell></row>
-            <row><cell halign="center">13</cell><cell>374·7</cell><cell>1·765</cell><cell>1·254</cell><cell>1·407</cell><cell>·682</cell><cell>1·900</cell></row>
-            <row><cell halign="center">14</cell><cell>391·3</cell><cell>1·785</cell><cell>1·264</cell><cell>1·412</cell><cell>·688</cell><cell>1·938</cell></row>
-            <row><cell halign="center">15</cell><cell>405·9</cell><cell>1·804</cell><cell>1·270</cell><cell>1·420</cell><cell>·692</cell><cell>1·982</cell></row>
-            <row><cell halign="center">16</cell><cell>417·9</cell><cell>1·814</cell><cell>1·280</cell><cell>1·417</cell><cell>·700</cell><cell>2·092</cell></row>
-            <row><cell halign="center">17</cell><cell>423·9</cell><cell>1·832</cell><cell>1·290</cell><cell>1·420</cell><cell>·689</cell><cell>1·974</cell></row>
-            <row><cell halign="center">18</cell><cell>423·9</cell><cell>1·859</cell><cell>1·297</cell><cell>1·433</cell><cell>·660</cell><cell>1·943</cell></row>
-            <row><cell halign="center">19</cell><cell>427·9</cell><cell>1·875</cell><cell>1·307</cell><cell>1·435</cell><cell>·649</cell><cell>1·916</cell></row>
-            <row><cell halign="center">20</cell><cell>437·9</cell><cell>1·884</cell><cell>1·311</cell><cell>1·437</cell><cell>·655</cell><cell>1·944</cell></row>
-            <row><cell halign="center">21</cell><cell>447·9</cell><cell>1·893</cell><cell>1·321</cell><cell>1·433</cell><cell>·661</cell><cell>1·943</cell></row>
-            <row><cell halign="center">22</cell><cell>464·4</cell><cell>1·901</cell><cell>1·333</cell><cell>1·426</cell><cell>·676</cell><cell>1·960</cell></row>
-            <row><cell halign="center">23</cell><cell>480·9</cell><cell>1·909</cell><cell>1·345</cell><cell>1·419</cell><cell>·691</cell><cell>1·977</cell></row>
-            <row><cell halign="center">24</cell><cell>500·9</cell><cell>1·914</cell><cell>1·352</cell><cell>1·416</cell><cell>·714</cell><cell>2·027</cell></row>
-            <row><cell halign="center">25</cell><cell>520·9</cell><cell>1·919</cell><cell>1·359</cell><cell>1·412</cell><cell>·737</cell><cell>2·075</cell></row>
-            <row><cell halign="center">26</cell><cell>534·1</cell><cell>1·924</cell><cell>1·361</cell><cell>1·414</cell><cell>·750</cell><cell>2·119</cell></row>
-            <row><cell halign="center">27</cell><cell>547·3</cell><cell>1·929</cell><cell>1·363</cell><cell>1·415</cell><cell>·762</cell><cell>2·162</cell></row>
-            <row><cell halign="center">28</cell><cell>554·5</cell><cell>1·929</cell><cell>1·363</cell><cell>1·415</cell><cell>·772</cell><cell>2·190</cell></row>
-            <row><cell halign="center">29</cell><cell>561·7</cell><cell>1·929</cell><cell>1·363</cell><cell>1·415</cell><cell>·782</cell><cell>2·218</cell></row>
-            <row><cell halign="center">30</cell><cell>586·2</cell><cell>1·949</cell><cell>1·383</cell><cell>1·409</cell><cell>·792</cell><cell>2·216</cell></row>
-            <row><cell halign="center">31</cell><cell>610·7</cell><cell>1·969</cell><cell>1·403</cell><cell>1·403</cell><cell>·800</cell><cell>2·211</cell></row>
-            <row><cell halign="center">32</cell><cell>625·7</cell><cell>1·983</cell><cell>1·420</cell><cell>1·396</cell><cell>·803</cell><cell>2·186</cell></row>
-            <row><cell halign="center">33</cell><cell>640·7</cell><cell>1·997</cell><cell>1·437</cell><cell>1·390</cell><cell>·805</cell><cell>2·159</cell></row>
-            <row><cell halign="center">34</cell><cell>655·7</cell><cell>2·011</cell><cell>1·454</cell><cell>1·383</cell><cell>·806</cell><cell>2·133</cell></row>
+            <row><cell halign="center">0</cell><cell>37</cell><cell>.78</cell><cell>.70</cell><cell>1.114</cell><cell>.779</cell><cell>1.079</cell></row>
+            <row><cell halign="center">1</cell><cell>55.3</cell><cell>.94</cell><cell>.77</cell><cell>1.221</cell><cell>.665</cell><cell>1.210</cell></row>
+            <row><cell halign="center">2</cell><cell>86.3</cell><cell>1.09</cell><cell>.85</cell><cell>1.282</cell><cell>.666</cell><cell>1.406</cell></row>
+            <row><cell halign="center">3</cell><cell>121.3</cell><cell>1.207</cell><cell>.94</cell><cell>1.284</cell><cell>.690</cell><cell>1.460</cell></row>
+            <row><cell halign="center">4</cell><cell>150.3</cell><cell>1.314</cell><cell>.95</cell><cell>1.383</cell><cell>.662</cell><cell>1.754</cell></row>
+            <row><cell halign="center">5</cell><cell>179.3</cell><cell>1.404</cell><cell>1.040</cell><cell>1.350</cell><cell>.649</cell><cell>1.600</cell></row>
+            <row><cell halign="center">6</cell><cell>210.3</cell><cell>1.484</cell><cell>1.087</cell><cell>1.365</cell><cell>.644</cell><cell>1.638</cell></row>
+            <row><cell halign="center">7</cell><cell>247.3</cell><cell>1.524</cell><cell>1.122</cell><cell>1.358</cell><cell>.699</cell><cell>1.751</cell></row>
+            <row><cell halign="center">8</cell><cell>267.3</cell><cell>1.581</cell><cell>1.147</cell><cell>1.378</cell><cell>.677</cell><cell>1.791</cell></row>
+            <row><cell halign="center">9</cell><cell>282.8</cell><cell>1.621</cell><cell>1.162</cell><cell>1.395</cell><cell>.664</cell><cell>1.802</cell></row>
+            <row><cell halign="center">10</cell><cell>303.7</cell><cell>1.651</cell><cell>1.192</cell><cell>1.385</cell><cell>.675</cell><cell>1.793</cell></row>
+            <row><cell halign="center">11</cell><cell>327.7</cell><cell>1.694</cell><cell>1.215</cell><cell>1.394</cell><cell>.674</cell><cell>1.794</cell></row>
+            <row><cell halign="center">12</cell><cell>350.7</cell><cell>1.740</cell><cell>1.238</cell><cell>1.405</cell><cell>.666</cell><cell>1.849</cell></row>
+            <row><cell halign="center">13</cell><cell>374.7</cell><cell>1.765</cell><cell>1.254</cell><cell>1.407</cell><cell>.682</cell><cell>1.900</cell></row>
+            <row><cell halign="center">14</cell><cell>391.3</cell><cell>1.785</cell><cell>1.264</cell><cell>1.412</cell><cell>.688</cell><cell>1.938</cell></row>
+            <row><cell halign="center">15</cell><cell>405.9</cell><cell>1.804</cell><cell>1.270</cell><cell>1.420</cell><cell>.692</cell><cell>1.982</cell></row>
+            <row><cell halign="center">16</cell><cell>417.9</cell><cell>1.814</cell><cell>1.280</cell><cell>1.417</cell><cell>.700</cell><cell>2.092</cell></row>
+            <row><cell halign="center">17</cell><cell>423.9</cell><cell>1.832</cell><cell>1.290</cell><cell>1.420</cell><cell>.689</cell><cell>1.974</cell></row>
+            <row><cell halign="center">18</cell><cell>423.9</cell><cell>1.859</cell><cell>1.297</cell><cell>1.433</cell><cell>.660</cell><cell>1.943</cell></row>
+            <row><cell halign="center">19</cell><cell>427.9</cell><cell>1.875</cell><cell>1.307</cell><cell>1.435</cell><cell>.649</cell><cell>1.916</cell></row>
+            <row><cell halign="center">20</cell><cell>437.9</cell><cell>1.884</cell><cell>1.311</cell><cell>1.437</cell><cell>.655</cell><cell>1.944</cell></row>
+            <row><cell halign="center">21</cell><cell>447.9</cell><cell>1.893</cell><cell>1.321</cell><cell>1.433</cell><cell>.661</cell><cell>1.943</cell></row>
+            <row><cell halign="center">22</cell><cell>464.4</cell><cell>1.901</cell><cell>1.333</cell><cell>1.426</cell><cell>.676</cell><cell>1.960</cell></row>
+            <row><cell halign="center">23</cell><cell>480.9</cell><cell>1.909</cell><cell>1.345</cell><cell>1.419</cell><cell>.691</cell><cell>1.977</cell></row>
+            <row><cell halign="center">24</cell><cell>500.9</cell><cell>1.914</cell><cell>1.352</cell><cell>1.416</cell><cell>.714</cell><cell>2.027</cell></row>
+            <row><cell halign="center">25</cell><cell>520.9</cell><cell>1.919</cell><cell>1.359</cell><cell>1.412</cell><cell>.737</cell><cell>2.075</cell></row>
+            <row><cell halign="center">26</cell><cell>534.1</cell><cell>1.924</cell><cell>1.361</cell><cell>1.414</cell><cell>.750</cell><cell>2.119</cell></row>
+            <row><cell halign="center">27</cell><cell>547.3</cell><cell>1.929</cell><cell>1.363</cell><cell>1.415</cell><cell>.762</cell><cell>2.162</cell></row>
+            <row><cell halign="center">28</cell><cell>554.5</cell><cell>1.929</cell><cell>1.363</cell><cell>1.415</cell><cell>.772</cell><cell>2.190</cell></row>
+            <row><cell halign="center">29</cell><cell>561.7</cell><cell>1.929</cell><cell>1.363</cell><cell>1.415</cell><cell>.782</cell><cell>2.218</cell></row>
+            <row><cell halign="center">30</cell><cell>586.2</cell><cell>1.949</cell><cell>1.383</cell><cell>1.409</cell><cell>.792</cell><cell>2.216</cell></row>
+            <row><cell halign="center">31</cell><cell>610.7</cell><cell>1.969</cell><cell>1.403</cell><cell>1.403</cell><cell>.800</cell><cell>2.211</cell></row>
+            <row><cell halign="center">32</cell><cell>625.7</cell><cell>1.983</cell><cell>1.420</cell><cell>1.396</cell><cell>.803</cell><cell>2.186</cell></row>
+            <row><cell halign="center">33</cell><cell>640.7</cell><cell>1.997</cell><cell>1.437</cell><cell>1.390</cell><cell>.805</cell><cell>2.159</cell></row>
+            <row><cell halign="center">34</cell><cell>655.7</cell><cell>2.011</cell><cell>1.454</cell><cell>1.383</cell><cell>.806</cell><cell>2.133</cell></row>
         </tabular>
     </table>
     <!-- The original leaves extra space before the next paragraph. -->
@@ -2270,7 +2270,7 @@
         (After Bateson, <pubtitle>P. Z. S.</pubtitle> 1892, p. 588.)</caption>
         <image source="ch3-figure-23" width="78%">
             <description>
-                <p>A frequency polygon of the number of individuals (vertical axis, 0 to 150) against the length of the tail-forceps in mm. (horizontal axis, 0 to 10). It has two peaks: a tall narrow one of about 125 individuals at about 3·5 mm., and a lower one of about 88 at about 6·5 mm., separated by a trough of about 10 near 4·5 mm.</p>
+                <p>A frequency polygon of the number of individuals (vertical axis, 0 to 150) against the length of the tail-forceps in mm. (horizontal axis, 0 to 10). It has two peaks: a tall narrow one of about 125 individuals at about 3.5 mm., and a lower one of about 88 at about 6.5 mm., separated by a trough of about 10 near 4.5 mm.</p>
             </description>
         </image>
     </figure>
@@ -2343,14 +2343,14 @@
         <row><cell colspan="5" halign="center"><em>Full-fed Rats.</em></cell></row>
         <row header="yes"><cell halign="center">Age in</cell><cell halign="center">Length of</cell><cell halign="center">Length of</cell><cell halign="center">Total</cell><cell/></row>
         <row header="yes" bottom="minor"><cell halign="center">weeks</cell><cell halign="center">body (mm.)</cell><cell halign="center">tail (m.)</cell><cell halign="center">length</cell><cell halign="center">% of tail</cell></row>
-        <row><cell halign="center">0</cell><cell>48·7</cell><cell>16·9</cell><cell>65·6</cell><cell>25·8</cell></row>
-        <row><cell halign="center">1</cell><cell>64·5</cell><cell>29·4</cell><cell>93·9</cell><cell>31·3</cell></row>
-        <row><cell halign="center">3</cell><cell>90·4</cell><cell>59·1</cell><cell>149·5</cell><cell>39·5</cell></row>
-        <row><cell halign="center">6</cell><cell>128·0</cell><cell>110·0</cell><cell>238·0</cell><cell>46·2</cell></row>
-        <row><cell halign="center">10</cell><cell>173·0</cell><cell>150·0</cell><cell>323·0</cell><cell>46·4</cell></row>
+        <row><cell halign="center">0</cell><cell>48.7</cell><cell>16.9</cell><cell>65.6</cell><cell>25.8</cell></row>
+        <row><cell halign="center">1</cell><cell>64.5</cell><cell>29.4</cell><cell>93.9</cell><cell>31.3</cell></row>
+        <row><cell halign="center">3</cell><cell>90.4</cell><cell>59.1</cell><cell>149.5</cell><cell>39.5</cell></row>
+        <row><cell halign="center">6</cell><cell>128.0</cell><cell>110.0</cell><cell>238.0</cell><cell>46.2</cell></row>
+        <row><cell halign="center">10</cell><cell>173.0</cell><cell>150.0</cell><cell>323.0</cell><cell>46.4</cell></row>
         <row><cell colspan="5" halign="center"><em>Underfed Rats.</em></cell></row>
-        <row><cell halign="center">6</cell><cell>98·0</cell><cell>72·3</cell><cell>170·3</cell><cell>42·5</cell></row>
-        <row><cell halign="center">10</cell><cell>99·6</cell><cell>83·9</cell><cell>183·5</cell><cell>45·7</cell></row>
+        <row><cell halign="center">6</cell><cell>98.0</cell><cell>72.3</cell><cell>170.3</cell><cell>42.5</cell></row>
+        <row><cell halign="center">10</cell><cell>99.6</cell><cell>83.9</cell><cell>183.5</cell><cell>45.7</cell></row>
     </tabular>
     <p>
         Again as physiologists have long been aware, there is a marked
@@ -2515,13 +2515,13 @@
     <tabular halign="center">
         <row header="yes"><cell>Temperature</cell><cell>Growth in 48 hours</cell></row>
         <row header="yes"><cell><degree/>C.</cell><cell>mm.</cell></row>
-        <row><cell>18·0</cell><cell>1·1</cell></row>
-        <row><cell>23·5</cell><cell>10·8</cell></row>
-        <row><cell>26·6</cell><cell>29·6</cell></row>
-        <row><cell>28·5</cell><cell>26·5</cell></row>
-        <row><cell>30·2</cell><cell>64·6</cell></row>
-        <row><cell>33·5</cell><cell>69·5</cell></row>
-        <row><cell>36·5</cell><cell>20·7</cell></row>
+        <row><cell>18.0</cell><cell>1.1</cell></row>
+        <row><cell>23.5</cell><cell>10.8</cell></row>
+        <row><cell>26.6</cell><cell>29.6</cell></row>
+        <row><cell>28.5</cell><cell>26.5</cell></row>
+        <row><cell>30.2</cell><cell>64.6</cell></row>
+        <row><cell>33.5</cell><cell>69.5</cell></row>
+        <row><cell>36.5</cell><cell>20.7</cell></row>
     </tabular>
     <p>
         Let us write our formula in the form
@@ -2531,21 +2531,21 @@
     </p>
     <p>
         Then choosing two values out of the above experimental series
-        (say the second and the second-last), we have <m>t = 23{\cdot}5</m>, <m>n = 10</m>,
-        and <m>V</m>, <m>V' = 10{\cdot}8</m> and <m>69{\cdot}5</m> respectively.
+        (say the second and the second-last), we have <m>t = 23.5</m>, <m>n = 10</m>,
+        and <m>V</m>, <m>V' = 10.8</m> and <m>69.5</m> respectively.
     </p>
     <p>
         Accordingly
         <md>
-            <mrow>\frac{69{\cdot}5}{10{\cdot}8} = 6{\cdot}4 = x^{10}.</mrow>
+            <mrow>\frac{69.5}{10.8} = 6.4 = x^{10}.</mrow>
         </md>
         Therefore
         <md>
-            <mrow>\frac{\log 6{\cdot}4}{10}, \text{ or } {\cdot}0806 = \log x.</mrow>
+            <mrow>\frac{\log 6.4}{10}, \text{ or } .0806 = \log x.</mrow>
         </md>
         And,
         <md>
-            <mrow>x = 1{\cdot}204 \quad \text{(for an interval of } 1^\circ\,\text{C.)}.</mrow>
+            <mrow>x = 1.204 \quad \text{(for an interval of } 1^\circ\,\text{C.)}.</mrow>
         </md>
     </p>
     <p>
@@ -2560,7 +2560,7 @@
     <p>
         For an experiment on <em>Lupinus albus</em>, quoted by Asa Gray<!-- Original: footnote * --><fn><pubtitle>Botany</pubtitle>, p. 387.</fn>,
         I have worked out the corresponding coefficient, but a little more
-        carefully. Its value I find to be 1·16, or very nearly identical
+        carefully. Its value I find to be 1.16, or very nearly identical
         with that we have just found for the maize; and the correspondence
         between the calculated curve and the actual observations is now
         a close one.
@@ -2571,7 +2571,7 @@
         values (after Köppen), and calculated curve.</caption>
         <image source="ch3-figure-26" width="84%">
             <description>
-                <p>A graph of the increment in 48 hours, in mm. (vertical axis, 0 to 70), against temperature (horizontal axis, 18<degree/> to 34<degree/> C.). A broken line joins the observed values: it rises slowly to about 11 mm. at 23·5<degree/>, to about 30 at 26·6<degree/>, dips to about 27 at 28·5<degree/>, jumps to about 65 at 30·2<degree/> and reaches about 70 at 33·5<degree/>. A dotted calculated curve rises smoothly and ever more steeply through the same range, keeping close to the observed values at the lower temperatures and reaching about 70 mm. near 34<degree/>.</p>
+                <p>A graph of the increment in 48 hours, in mm. (vertical axis, 0 to 70), against temperature (horizontal axis, 18<degree/> to 34<degree/> C.). A broken line joins the observed values: it rises slowly to about 11 mm. at 23.5<degree/>, to about 30 at 26.6<degree/>, dips to about 27 at 28.5<degree/>, jumps to about 65 at 30.2<degree/> and reaches about 70 at 33.5<degree/>. A dotted calculated curve rises smoothly and ever more steeply through the same range, keeping close to the observed values at the lower temperatures and reaching about 70 mm. near 34<degree/>.</p>
             </description>
         </image>
     </figure>
@@ -2583,10 +2583,10 @@
         of Growth in <em>Pisum sativum</em>, <pubtitle>Ann. of Botany</pubtitle>, xxx, pp. 25<ndash/>46, 1916. (Cf. especially
         Table III, p. 45.)</fn>.
         In <xref ref="ch3-figure-27" text="custom">Fig. 27</xref> are shewn the mean rates of growth (based on about a hundred
-        experiments) at some thirty-four different temperatures between 0·8<degree/> and
-        29·3<degree/>, each experiment lasting rather less than twenty-four hours. Working
+        experiments) at some thirty-four different temperatures between 0.8<degree/> and
+        29.3<degree/>, each experiment lasting rather less than twenty-four hours. Working
         out the mean temperature coefficient for a great many combinations of these
-        values, I obtain a value of 1·092 per C.<degree/>, or 2·41 for an interval of 10<degree/>, and
+        values, I obtain a value of 1.092 per C.<degree/>, or 2.41 for an interval of 10<degree/>, and
         a mean value for the whole series showing a rate of growth of just about
         1 mm. per hour at a temperature of 20<degree/>. My curve in <xref ref="ch3-figure-27" text="custom">Fig. 27</xref> is drawn from
         these determinations; and it will be seen that, while it is by no means exact
@@ -2605,7 +2605,7 @@
         Pea. (From Miss I. Leitch's data.)</caption>
         <image source="ch3-figure-27" width="96%">
             <description>
-                <p>A graph on a square grid of the growth of pea rootlets against temperature (horizontal axis, 0<degree/> to 32<degree/>). The left axis gives growth in scale-divisions per half-hour (0 to 20); the right axis gives growth per hour, in mm. (0 to 2·0). The observed values, as dots, scatter about a smooth curve that rises slowly from about 2 scale-divisions near 0<degree/> and ever more steeply to about 20 near 28<degree/>, passing about 1 mm. per hour at 20<degree/>.</p>
+                <p>A graph on a square grid of the growth of pea rootlets against temperature (horizontal axis, 0<degree/> to 32<degree/>). The left axis gives growth in scale-divisions per half-hour (0 to 20); the right axis gives growth per hour, in mm. (0 to 2.0). The observed values, as dots, scatter about a smooth curve that rises slowly from about 2 scale-divisions near 0<degree/> and ever more steeply to about 20 near 28<degree/>, passing about 1 mm. per hour at 20<degree/>.</p>
             </description>
         </image>
     </figure>
@@ -2629,9 +2629,9 @@
         Massart<!-- Original: footnote † --><fn><pubtitle>Rec. de l'Inst. Bot. de Bruxelles</pubtitle>, vi, 1906.</fn> have studied the rate of division in a certain flagellate,
         <em>Chilomonas paramoecium</em>, and found the process to take 29 minutes
         at 15<degree/> C., 12 at 25<degree/>, and only 5 minutes at 35<degree/> C. These velocities
-        are in the ratio of 1 : 2·4 : 5·76, which ratio corresponds precisely
-        to a temperature coefficient of 2·4 for each rise of 10<degree/>, or about
-        1·092 for each degree centigrade.
+        are in the ratio of 1 : 2.4 : 5.76, which ratio corresponds precisely
+        to a temperature coefficient of 2.4 for each rise of 10<degree/>, or about
+        1.092 for each degree centigrade.
     </p>
     <p>
         By means of this principle we may throw light on the apparently
@@ -2651,17 +2651,17 @@
     </p>
     <tabular halign="right">
         <row header="yes"><cell/><cell/><cell>At 20<degree/></cell><cell halign="left">At 10<degree/></cell></row>
-        <row><cell halign="left">Stage</cell><cell halign="left">III</cell><cell>2·0</cell><cell halign="left">6·5 days</cell></row>
-        <row><cell halign="left">,,</cell><cell halign="left">IV</cell><cell>2·7</cell><cell halign="left">8·1 ,,</cell></row>
-        <row><cell halign="left">,,</cell><cell halign="left">V</cell><cell>3·0</cell><cell halign="left">10·7 ,,</cell></row>
-        <row><cell halign="left">,,</cell><cell halign="left">VI</cell><cell>4·0</cell><cell halign="left">13·5 ,,</cell></row>
-        <row bottom="minor"><cell halign="left">,,</cell><cell halign="left">VII</cell><cell>5·0</cell><cell halign="left">16·8 ,,</cell></row>
-        <row><cell halign="left">Total</cell><cell/><cell>16·7</cell><cell halign="left">55·6 ,,</cell></row>
+        <row><cell halign="left">Stage</cell><cell halign="left">III</cell><cell>2.0</cell><cell halign="left">6.5 days</cell></row>
+        <row><cell halign="left">,,</cell><cell halign="left">IV</cell><cell>2.7</cell><cell halign="left">8.1 ,,</cell></row>
+        <row><cell halign="left">,,</cell><cell halign="left">V</cell><cell>3.0</cell><cell halign="left">10.7 ,,</cell></row>
+        <row><cell halign="left">,,</cell><cell halign="left">VI</cell><cell>4.0</cell><cell halign="left">13.5 ,,</cell></row>
+        <row bottom="minor"><cell halign="left">,,</cell><cell halign="left">VII</cell><cell>5.0</cell><cell halign="left">16.8 ,,</cell></row>
+        <row><cell halign="left">Total</cell><cell/><cell>16.7</cell><cell halign="left">55.6 ,,</cell></row>
     </tabular>
     <p>
         That is to say, the time taken to produce a given result at
         <!-- page 115 (PDF 135) -->
-        10<degree/> was (on the average) somewhere about 55·6/16·7, or 3·33,
+        10<degree/> was (on the average) somewhere about 55.6/16.7, or 3.33,
         times as long as was required at 20<degree/>.
     </p>
     <!-- Original: Fig. 28 -->
@@ -2680,26 +2680,26 @@
     <p>
         We may then put our equation again in the simple form,
         <md>
-            <mrow>x^{10} = 3{\cdot}33.</mrow>
+            <mrow>x^{10} = 3.33.</mrow>
         </md>
         <!-- page 116 (PDF 136) -->
         Or,
         <md>
-            <mrow>10 \log x = \log 3{\cdot}33 = {\cdot}52244.</mrow>
+            <mrow>10 \log x = \log 3.33 = .52244.</mrow>
         </md>
         Therefore
         <md>
-            <mrow>\log x = {\cdot}05224,</mrow>
+            <mrow>\log x = .05224,</mrow>
         </md>
         and
         <md>
-            <mrow>x = 1{\cdot}128.</mrow>
+            <mrow>x = 1.128.</mrow>
         </md>
     </p>
     <p>
         That is to say, between the intervals of 10<degree/> and 20<degree/> C., if it
         take <m>m</m> days, at a certain given temperature, for a certain stage
-        of development to be attained, it will take <m>m \times 1{\cdot}128^n</m> days,
+        of development to be attained, it will take <m>m \times 1.128^n</m> days,
         when the temperature is <m>n</m> degrees less, for the same stage to
         be arrived at.
     </p>
@@ -2725,16 +2725,16 @@
         Karl Peter<!-- Original: footnote * --><fn>Der Grad der Beschleunigung tierischer Entwickelung durch erhöhte
         Temperatur, <pubtitle>A. f. Entw. Mech.</pubtitle> xx, p. 130, 1905. More recently, Bialaszewicz
         has determined the coefficient for the rate of segmentation in Rana as being
-        2·4 per 10<degree/> C.</fn>, experimenting chiefly on echinoderm eggs, and
+        2.4 per 10<degree/> C.</fn>, experimenting chiefly on echinoderm eggs, and
         also making use of Hertwig's experiments on young tadpoles,
         gives the normal temperature coefficients for intervals of 10<degree/> C.
         (commonly written <m>Q_{10}</m>) as follows.
     </p>
     <!-- The leader dots are left out. -->
     <tabular halign="left">
-        <row><cell>Sphaerechinus</cell><cell halign="right">2·15,</cell></row>
-        <row><cell>Echinus</cell><cell halign="right">2·13,</cell></row>
-        <row><cell>Rana</cell><cell halign="right">2·86.</cell></row>
+        <row><cell>Sphaerechinus</cell><cell halign="right">2.15,</cell></row>
+        <row><cell>Echinus</cell><cell halign="right">2.13,</cell></row>
+        <row><cell>Rana</cell><cell halign="right">2.86.</cell></row>
     </tabular>
     <p>
         These values are not only concordant, but are evidently of the
@@ -2745,12 +2745,12 @@
     </p>
     <!-- The page writes Q with the 10 raised here, though the text above writes it as a subscript. -->
     <tabular halign="left">
-        <row><cell>Sphaerechinus;</cell><cell>Segmentation</cell><cell halign="right"><m>Q^{10} =</m></cell><cell halign="right">2·29,</cell></row>
-        <row><cell/><cell>Later stages</cell><cell halign="right">,,</cell><cell halign="right">2·03.</cell></row>
-        <row><cell>Echinus;</cell><cell>Segmentation</cell><cell halign="right">,,</cell><cell halign="right">2·30,</cell></row>
-        <row><cell/><cell>Later stages</cell><cell halign="right">,,</cell><cell halign="right">2·08.</cell></row>
-        <row><cell>Rana;</cell><cell>Segmentation</cell><cell halign="right">,,</cell><cell halign="right">2·23,</cell></row>
-        <row><cell/><cell>Later stages</cell><cell halign="right">,,</cell><cell halign="right">3·34.</cell></row>
+        <row><cell>Sphaerechinus;</cell><cell>Segmentation</cell><cell halign="right"><m>Q^{10} =</m></cell><cell halign="right">2.29,</cell></row>
+        <row><cell/><cell>Later stages</cell><cell halign="right">,,</cell><cell halign="right">2.03.</cell></row>
+        <row><cell>Echinus;</cell><cell>Segmentation</cell><cell halign="right">,,</cell><cell halign="right">2.30,</cell></row>
+        <row><cell/><cell>Later stages</cell><cell halign="right">,,</cell><cell halign="right">2.08.</cell></row>
+        <row><cell>Rana;</cell><cell>Segmentation</cell><cell halign="right">,,</cell><cell halign="right">2.23,</cell></row>
+        <row><cell/><cell>Later stages</cell><cell halign="right">,,</cell><cell halign="right">3.34.</cell></row>
     </tabular>
     <p>
         Furthermore, the temperature coefficient varies with the
@@ -2792,15 +2792,15 @@
             <row header="yes"><cell/><cell/><cell/><cell/><cell/><cell colspan="3" halign="center">Increment in cm.</cell></row>
             <row header="yes"><cell halign="center">Number</cell><cell/><cell colspan="3" halign="center">Height in cent.</cell><cell halign="center">Winter</cell><cell halign="center">Summer</cell><cell/></row>
             <row header="yes" bottom="minor"><cell halign="center">observed</cell><cell halign="center">Age</cell><cell>October</cell><cell>April</cell><cell>October</cell><cell halign="center">½-year</cell><cell halign="center">½-year</cell><cell>Year</cell></row>
-            <row><cell>12</cell><cell halign="center">11<ndash/>12</cell><cell>139·4</cell><cell>141·0</cell><cell>143·3</cell><cell>1·6</cell><cell>2·3</cell><cell>3·9</cell></row>
-            <row><cell>80</cell><cell halign="center">12<ndash/>13</cell><cell>143·0</cell><cell>144·5</cell><cell>147·4</cell><cell>1·5</cell><cell>2·9</cell><cell>4·4</cell></row>
-            <row><cell>146</cell><cell halign="center">13<ndash/>14</cell><cell>147·5</cell><cell>149·5</cell><cell>152·5</cell><cell>2·0</cell><cell>3·0</cell><cell>5·0</cell></row>
-            <row><cell>162</cell><cell halign="center">14<ndash/>15</cell><cell>152·2</cell><cell>155·0</cell><cell>158·5</cell><cell>2·5</cell><cell>3·5</cell><cell>6·0</cell></row>
-            <row><cell>162</cell><cell halign="center">15<ndash/>16</cell><cell>158·5</cell><cell>160·8</cell><cell>163·8</cell><cell>2·3</cell><cell>3·0</cell><cell>5·3</cell></row>
-            <row><cell>150</cell><cell halign="center">16<ndash/>17</cell><cell>163·5</cell><cell>165·4</cell><cell>167·7</cell><cell>1·9</cell><cell>2·3</cell><cell>4·2</cell></row>
-            <row><cell>82</cell><cell halign="center">17<ndash/>18</cell><cell>167·7</cell><cell>168·9</cell><cell>170·4</cell><cell>1·2</cell><cell>1·5</cell><cell>2·7</cell></row>
-            <row><cell>22</cell><cell halign="center">18<ndash/>19</cell><cell>169·8</cell><cell>170·6</cell><cell>171·5</cell><cell>0·8</cell><cell>0·9</cell><cell>1·7</cell></row>
-            <row><cell>6</cell><cell halign="center">19<ndash/>20</cell><cell>170·7</cell><cell>171·1</cell><cell>171·5</cell><cell>0·4</cell><cell>0·4</cell><cell>0·8</cell></row>
+            <row><cell>12</cell><cell halign="center">11<ndash/>12</cell><cell>139.4</cell><cell>141.0</cell><cell>143.3</cell><cell>1.6</cell><cell>2.3</cell><cell>3.9</cell></row>
+            <row><cell>80</cell><cell halign="center">12<ndash/>13</cell><cell>143.0</cell><cell>144.5</cell><cell>147.4</cell><cell>1.5</cell><cell>2.9</cell><cell>4.4</cell></row>
+            <row><cell>146</cell><cell halign="center">13<ndash/>14</cell><cell>147.5</cell><cell>149.5</cell><cell>152.5</cell><cell>2.0</cell><cell>3.0</cell><cell>5.0</cell></row>
+            <row><cell>162</cell><cell halign="center">14<ndash/>15</cell><cell>152.2</cell><cell>155.0</cell><cell>158.5</cell><cell>2.5</cell><cell>3.5</cell><cell>6.0</cell></row>
+            <row><cell>162</cell><cell halign="center">15<ndash/>16</cell><cell>158.5</cell><cell>160.8</cell><cell>163.8</cell><cell>2.3</cell><cell>3.0</cell><cell>5.3</cell></row>
+            <row><cell>150</cell><cell halign="center">16<ndash/>17</cell><cell>163.5</cell><cell>165.4</cell><cell>167.7</cell><cell>1.9</cell><cell>2.3</cell><cell>4.2</cell></row>
+            <row><cell>82</cell><cell halign="center">17<ndash/>18</cell><cell>167.7</cell><cell>168.9</cell><cell>170.4</cell><cell>1.2</cell><cell>1.5</cell><cell>2.7</cell></row>
+            <row><cell>22</cell><cell halign="center">18<ndash/>19</cell><cell>169.8</cell><cell>170.6</cell><cell>171.5</cell><cell>0.8</cell><cell>0.9</cell><cell>1.7</cell></row>
+            <row><cell>6</cell><cell halign="center">19<ndash/>20</cell><cell>170.7</cell><cell>171.1</cell><cell>171.5</cell><cell>0.4</cell><cell>0.4</cell><cell>0.8</cell></row>
         </tabular>
     </table>
     <p>
@@ -2833,7 +2833,7 @@
         (From Daffner's data.)</caption>
         <image source="ch3-figure-30" width="100%">
             <description>
-                <p>A graph of the half-yearly increment in cm. (vertical axis, 0 to 4) against age, 11 to 20 years. Two smooth curves join the summer and the winter increments: the upper, summer, curve rises from about 2·3 cm. at 11 to 12 years to about 3·5 at 14 to 15 years and falls to under 0·5 at 19 to 20; the lower, winter, curve runs below it, from about 1·5 to a maximum of about 2·5 near 14 to 15 years and down to about 0·4. A dotted wavy line swings alternately between the two curves, showing the seasonal rise and fall of the rate of growth.</p>
+                <p>A graph of the half-yearly increment in cm. (vertical axis, 0 to 4) against age, 11 to 20 years. Two smooth curves join the summer and the winter increments: the upper, summer, curve rises from about 2.3 cm. at 11 to 12 years to about 3.5 at 14 to 15 years and falls to under 0.5 at 19 to 20; the lower, winter, curve runs below it, from about 1.5 to a maximum of about 2.5 near 14 to 15 years and down to about 0.4. A dotted wavy line swings alternately between the two curves, showing the seasonal rise and fall of the rate of growth.</p>
             </description>
         </image>
     </figure>
@@ -2844,8 +2844,8 @@
         as percentages of total annual increase.</em></title>
         <tabular halign="right">
             <row header="yes" bottom="minor"><cell/><cell>Jan.</cell><cell>Feb.</cell><cell>Mar.</cell><cell>Apr.</cell><cell>May</cell><cell>June</cell><cell>July</cell><cell>Aug.</cell><cell>Sept.</cell><cell>Oct.</cell><cell>Nov.</cell><cell>Dec.</cell></row>
-            <row><cell halign="left">Evergreens</cell><cell>9·1</cell><cell>8·8</cell><cell>8·6</cell><cell>8·9</cell><cell>7·7</cell><cell>5·4</cell><cell>4·3</cell><cell>6·0</cell><cell>9·1</cell><cell>11·1</cell><cell>10·8</cell><cell>10·2</cell></row>
-            <row><cell halign="left">Deciduous trees</cell><cell>20·3</cell><cell>14·6</cell><cell>9·0</cell><cell>2·3</cell><cell>0·8</cell><cell>0·3</cell><cell>0·7</cell><cell>1·3</cell><cell>3·5</cell><cell>9·9</cell><cell>16·7</cell><cell>21·0</cell></row>
+            <row><cell halign="left">Evergreens</cell><cell>9.1</cell><cell>8.8</cell><cell>8.6</cell><cell>8.9</cell><cell>7.7</cell><cell>5.4</cell><cell>4.3</cell><cell>6.0</cell><cell>9.1</cell><cell>11.1</cell><cell>10.8</cell><cell>10.2</cell></row>
+            <row><cell halign="left">Deciduous trees</cell><cell>20.3</cell><cell>14.6</cell><cell>9.0</cell><cell>2.3</cell><cell>0.8</cell><cell>0.3</cell><cell>0.7</cell><cell>1.3</cell><cell>3.5</cell><cell>9.9</cell><cell>16.7</cell><cell>21.0</cell></row>
         </tabular>
     </table>
     <p>
@@ -2943,7 +2943,7 @@
         from <abbr>A.D.</abbr> 1390<ndash/>1490 to <abbr>A.D.</abbr> 1810<ndash/>1910.</caption>
         <image source="ch3-figure-32" width="76%">
             <description>
-                <p>A graph, printed sideways on the page, of the smoothed rate of growth (from 4·7 to 5·6) against the years 1440 to 1860, with grid lines every 0·1 and at 1500, 1600, 1700 and 1800. The jagged line falls from about 5·45 in 1440 to a minimum of about 4·97 near 1480, rises to a maximum of about 5·57 near 1575, falls steeply to about 4·95 near 1620, climbs irregularly to a maximum of about 5·38 near 1720, falls to its lowest point, about 4·73, near 1775, and rises again to about 5·2 to 5·25 after 1820. The waves recur at intervals of about 150 years.</p>
+                <p>A graph, printed sideways on the page, of the smoothed rate of growth (from 4.7 to 5.6) against the years 1440 to 1860, with grid lines every 0.1 and at 1500, 1600, 1700 and 1800. The jagged line falls from about 5.45 in 1440 to a minimum of about 4.97 near 1480, rises to a maximum of about 5.57 near 1575, falls steeply to about 4.95 near 1620, climbs irregularly to a maximum of about 5.38 near 1720, falls to its lowest point, about 4.73, near 1775, and rises again to about 5.2 to 5.25 after 1820. The waves recur at intervals of about 150 years.</p>
             </description>
         </image>
     </figure>
@@ -3053,9 +3053,9 @@
         this turgescence is only possible so long as the salt water in which
         the cells lie does not overstep a certain limit of concentration. The
         limit, in the case of Tubularia, is passed when the salt amounts
-        to about 5·4 per cent. Sea-water contains some 3·0 to 3·5 p.c.
+        to about 5.4 per cent. Sea-water contains some 3.0 to 3.5 p.c.
         of salts; but it is when the salinity falls much below this normal,
-        to about 2·2 p.c., that Tubularia exhibits its maximal turgescence,
+        to about 2.2 p.c., that Tubularia exhibits its maximal turgescence,
         and maximal growth. A further dilution is said to act as a poison
         to the animal. Loeb has also shewn<!-- Original: footnote † --><fn><pubtitle>Pflüger's Archiv</pubtitle>, lv, 1893.</fn> that in certain eggs (e.g.
         those of the little fish <em>Fundulus</em>) an increasing concentration of
@@ -3090,14 +3090,14 @@
     <!-- The leader dots are left out. -->
     <tabular halign="right">
         <row><cell halign="left">Age in weeks</cell><cell>6</cell><cell>17</cell><cell>22</cell><cell>24</cell><cell>26</cell><cell>30</cell><cell>35</cell><cell>39</cell></row>
-        <row><cell halign="left">Percentage of water</cell><cell>97·5</cell><cell>91·8</cell><cell>92·0</cell><cell>89·9</cell><cell>86·4</cell><cell>83·7</cell><cell>82·9</cell><cell>74·2</cell></row>
+        <row><cell halign="left">Percentage of water</cell><cell>97.5</cell><cell>91.8</cell><cell>92.0</cell><cell>89.9</cell><cell>86.4</cell><cell>83.7</cell><cell>82.9</cell><cell>74.2</cell></row>
     </tabular>
     <p>
         And the following illustrate Davenport's results for the frog:
     </p>
     <tabular halign="right">
         <row><cell halign="left">Age in weeks</cell><cell>1</cell><cell>2</cell><cell>5</cell><cell>7</cell><cell>9</cell><cell>14</cell><cell>41</cell><cell>84</cell></row>
-        <row><cell halign="left">Percentage of water</cell><cell>56·3</cell><cell>58·5</cell><cell>76·7</cell><cell>89·3</cell><cell>93·1</cell><cell>95·0</cell><cell>90·2</cell><cell>87·5</cell></row>
+        <row><cell halign="left">Percentage of water</cell><cell>56.3</cell><cell>58.5</cell><cell>76.7</cell><cell>89.3</cell><cell>93.1</cell><cell>95.0</cell><cell>90.2</cell><cell>87.5</cell></row>
     </tabular>
     <p>
         To such phenomena of osmotic balance as the above, or in other
@@ -3136,7 +3136,7 @@
         impregnated with salt, as is the medium in which it lives. The
         fluids of the body, the <em>milieu interne</em> (as Claude Bernard called
         them<!-- Original: footnote † --><fn>Cf. <pubtitle>Introd. à l'étude de la médecine expérimentale</pubtitle><!-- the a of "expérimentale" is broken in the scan -->, 1885, p. 110.</fn>), are no more salt than are those of any ordinary crustacean
-        or other animal, but contain only some 0·8 per cent. of
+        or other animal, but contain only some 0.8 per cent. of
         NaCl<!-- Original: footnote ‡ --><fn>Cf. Abonyi, <pubtitle>Z. f. w. Z.</pubtitle> cxiv, p. 134, 1915. But Frédéricq has shewn that
         the amount of NaCl in the blood of Crustacea (<em>Carcinus moenas</em>) varies, and
         all but corresponds<!-- the middle of "corresponds" is broken in the scan -->, with the density of the water in which the creature
@@ -3612,18 +3612,18 @@
         increment<!-- Original: footnote ‡ --><fn><pubtitle>Journ. Experim. Zool.</pubtitle> vii, p. 397, 1909.</fn>.
     </p>
     <p>
-        From a number of tadpoles, whose average length was 34·2 mm.,
-        their tails being on an average 21·2 mm. long, about half the tail
+        From a number of tadpoles, whose average length was 34.2 mm.,
+        their tails being on an average 21.2 mm. long, about half the tail
         <!-- page 139 (PDF 159) -->
-        (11·5 mm.) was cut off, and the amounts regenerated in successive
+        (11.5 mm.) was cut off, and the amounts regenerated in successive
         periods are shewn as follows:
     </p>
     <!-- The leader dots are left out. -->
     <tabular halign="right">
         <row><cell halign="left">Days after operation</cell><cell>3</cell><cell>7</cell><cell>10</cell><cell>14</cell><cell>18</cell><cell>24</cell><cell>30</cell></row>
-        <row><cell halign="left">(1) Amount regenerated in mm.</cell><cell>1·4</cell><cell>3·4</cell><cell>4·3</cell><cell>5·2</cell><cell>5·5</cell><cell>6·2</cell><cell>6·5</cell></row>
-        <row><cell halign="left">(2) Increment during each period</cell><cell>1·4</cell><cell>2·0</cell><cell>0·9</cell><cell>0·9</cell><cell>0·3</cell><cell>0·7</cell><cell>0·3</cell></row>
-        <row><cell halign="left">(3) (?) Rate per day during each period</cell><cell>0·46</cell><cell>0·50</cell><cell>0·30</cell><cell>0·25</cell><cell>0·07</cell><cell>0·12</cell><cell>0·05</cell></row>
+        <row><cell halign="left">(1) Amount regenerated in mm.</cell><cell>1.4</cell><cell>3.4</cell><cell>4.3</cell><cell>5.2</cell><cell>5.5</cell><cell>6.2</cell><cell>6.5</cell></row>
+        <row><cell halign="left">(2) Increment during each period</cell><cell>1.4</cell><cell>2.0</cell><cell>0.9</cell><cell>0.9</cell><cell>0.3</cell><cell>0.7</cell><cell>0.3</cell></row>
+        <row><cell halign="left">(3) (?) Rate per day during each period</cell><cell>0.46</cell><cell>0.50</cell><cell>0.30</cell><cell>0.25</cell><cell>0.07</cell><cell>0.12</cell><cell>0.05</cell></row>
     </tabular>
     <p>
         The first line of numbers in this table, if plotted as a curve
@@ -3679,7 +3679,7 @@
         M. L. Durbin's data.)</caption>
         <image source="ch3-figure-35" width="88%">
             <description>
-                <p>A graph of the length regenerated, in cm. of growth (vertical axis, 0 to 7), against days after the operation (horizontal axis, 0 to 30). A smooth curve through the daily values rises steeply from about 1·4 at 3 days and then ever more slowly to about 6·5 at 30 days. A dotted extension runs down from the first point towards the base-line near 2 days.</p>
+                <p>A graph of the length regenerated, in cm. of growth (vertical axis, 0 to 7), against days after the operation (horizontal axis, 0 to 30). A smooth curve through the daily values rises steeply from about 1.4 at 3 days and then ever more slowly to about 6.5 at 30 days. A dotted extension runs down from the first point towards the base-line near 2 days.</p>
             </description>
         </image>
     </figure>
@@ -3688,7 +3688,7 @@
         <caption>Mean daily increments, corresponding to <xref ref="ch3-figure-35" text="custom">Fig. 35</xref>.</caption>
         <image source="ch3-figure-36" width="80%">
             <description>
-                <p>A graph of the daily increment, in cm. per day (vertical axis, 0 to ·7), against days (horizontal axis, 0 to 30). A smooth curve through the daily values falls from about ·6 at 3 days, steeply at first and then more and more slowly, to about ·03 at 30 days. A dotted line rises steeply from near zero at the left to meet the curve at its highest point.</p>
+                <p>A graph of the daily increment, in cm. per day (vertical axis, 0 to .7), against days (horizontal axis, 0 to 30). A smooth curve through the daily values falls from about .6 at 3 days, steeply at first and then more and more slowly, to about .03 at 30 days. A dotted line rises steeply from near zero at the left to meet the curve at its highest point.</p>
             </description>
         </image>
     </figure>
@@ -3711,61 +3711,61 @@
             <row><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell></row>
             <row><cell halign="center">2</cell><cell><mdash/></cell><cell/><cell/></row>
             <row><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell></row>
-            <row><cell halign="center">3</cell><cell>1·40</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·60</cell><cell>1·78</cell></row>
-            <row><cell halign="center">4</cell><cell>2·00</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·52</cell><cell>1·72</cell></row>
-            <row><cell halign="center">5</cell><cell>2·52</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·45</cell><cell>1·65</cell></row>
-            <row><cell halign="center">6</cell><cell>2·97</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·43</cell><cell>1·63</cell></row>
-            <row><cell halign="center">7</cell><cell>3·40</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·32</cell><cell>1·51</cell></row>
-            <row><cell halign="center">8</cell><cell>3·72</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·30</cell><cell>1·48</cell></row>
-            <row><cell halign="center">9</cell><cell>4·02</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·28</cell><cell>1·45</cell></row>
-            <row><cell halign="center">10</cell><cell>4·30</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·22</cell><cell>1·34</cell></row>
-            <row><cell halign="center">11</cell><cell>4·52</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·21</cell><cell>1·32</cell></row>
-            <row><cell halign="center">12</cell><cell>4·73</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·19</cell><cell>1·28</cell></row>
-            <row><cell halign="center">13</cell><cell>4·92</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·18</cell><cell>1·26</cell></row>
-            <row><cell halign="center">14</cell><cell>5·10</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·17</cell><cell>1·23</cell></row>
-            <row><cell halign="center">15</cell><cell>5·27</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·13</cell><cell>1·11</cell></row>
-            <row><cell halign="center">16</cell><cell>5·40</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·14</cell><cell>1·15</cell></row>
-            <row><cell halign="center">17</cell><cell>5·54</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·13</cell><cell>1·11</cell></row>
-            <row><cell halign="center">18</cell><cell>5·67</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·11</cell><cell>1·04</cell></row>
-            <row><cell halign="center">19</cell><cell>5·78</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·10</cell><cell>1·00</cell></row>
-            <row><cell halign="center">20</cell><cell>5·88</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·10</cell><cell>1·00</cell></row>
-            <row><cell halign="center">21</cell><cell>5·98</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·09</cell><cell>·95</cell></row>
-            <row><cell halign="center">22</cell><cell>6·07</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·07</cell><cell>·85</cell></row>
-            <row><cell halign="center">23</cell><cell>6·14</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·07</cell><cell>·84</cell></row>
-            <row><cell halign="center">24</cell><cell>6·21</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·08</cell><cell>·90</cell></row>
-            <row><cell halign="center">25</cell><cell>6·29</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·06</cell><cell>·78</cell></row>
-            <row><cell halign="center">26</cell><cell>6·35</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·06</cell><cell>·78</cell></row>
-            <row><cell halign="center">27</cell><cell>6·41</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·05</cell><cell>·70</cell></row>
-            <row><cell halign="center">28</cell><cell>6·46</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·04</cell><cell>·60</cell></row>
-            <row><cell halign="center">29</cell><cell>6·50</cell><cell/><cell/></row>
-            <row><cell/><cell/><cell>·03</cell><cell>·48</cell></row>
-            <row><cell halign="center">30</cell><cell>6·53</cell><cell/><cell/></row>
+            <row><cell halign="center">3</cell><cell>1.40</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.60</cell><cell>1.78</cell></row>
+            <row><cell halign="center">4</cell><cell>2.00</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.52</cell><cell>1.72</cell></row>
+            <row><cell halign="center">5</cell><cell>2.52</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.45</cell><cell>1.65</cell></row>
+            <row><cell halign="center">6</cell><cell>2.97</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.43</cell><cell>1.63</cell></row>
+            <row><cell halign="center">7</cell><cell>3.40</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.32</cell><cell>1.51</cell></row>
+            <row><cell halign="center">8</cell><cell>3.72</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.30</cell><cell>1.48</cell></row>
+            <row><cell halign="center">9</cell><cell>4.02</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.28</cell><cell>1.45</cell></row>
+            <row><cell halign="center">10</cell><cell>4.30</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.22</cell><cell>1.34</cell></row>
+            <row><cell halign="center">11</cell><cell>4.52</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.21</cell><cell>1.32</cell></row>
+            <row><cell halign="center">12</cell><cell>4.73</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.19</cell><cell>1.28</cell></row>
+            <row><cell halign="center">13</cell><cell>4.92</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.18</cell><cell>1.26</cell></row>
+            <row><cell halign="center">14</cell><cell>5.10</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.17</cell><cell>1.23</cell></row>
+            <row><cell halign="center">15</cell><cell>5.27</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.13</cell><cell>1.11</cell></row>
+            <row><cell halign="center">16</cell><cell>5.40</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.14</cell><cell>1.15</cell></row>
+            <row><cell halign="center">17</cell><cell>5.54</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.13</cell><cell>1.11</cell></row>
+            <row><cell halign="center">18</cell><cell>5.67</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.11</cell><cell>1.04</cell></row>
+            <row><cell halign="center">19</cell><cell>5.78</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.10</cell><cell>1.00</cell></row>
+            <row><cell halign="center">20</cell><cell>5.88</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.10</cell><cell>1.00</cell></row>
+            <row><cell halign="center">21</cell><cell>5.98</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.09</cell><cell>.95</cell></row>
+            <row><cell halign="center">22</cell><cell>6.07</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.07</cell><cell>.85</cell></row>
+            <row><cell halign="center">23</cell><cell>6.14</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.07</cell><cell>.84</cell></row>
+            <row><cell halign="center">24</cell><cell>6.21</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.08</cell><cell>.90</cell></row>
+            <row><cell halign="center">25</cell><cell>6.29</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.06</cell><cell>.78</cell></row>
+            <row><cell halign="center">26</cell><cell>6.35</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.06</cell><cell>.78</cell></row>
+            <row><cell halign="center">27</cell><cell>6.41</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.05</cell><cell>.70</cell></row>
+            <row><cell halign="center">28</cell><cell>6.46</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.04</cell><cell>.60</cell></row>
+            <row><cell halign="center">29</cell><cell>6.50</cell><cell/><cell/></row>
+            <row><cell/><cell/><cell>.03</cell><cell>.48</cell></row>
+            <row><cell halign="center">30</cell><cell>6.53</cell><cell/><cell/></row>
         </tabular>
     </table>
     <p>
@@ -3785,7 +3785,7 @@
         <caption>Logarithms of values shewn in <xref ref="ch3-figure-36" text="custom">Fig. 36</xref>.</caption>
         <image source="ch3-figure-37" width="82%">
             <description>
-                <p>A graph of the logarithms (vertical axis, marked logs, ·4 to 1·8) against days (horizontal axis, 2 to 30). The points, as dots, fall from about 1·78 at 3 days to about ·5 at 30 days, scattering a little about a broken straight line drawn through them.</p>
+                <p>A graph of the logarithms (vertical axis, marked logs, .4 to 1.8) against days (horizontal axis, 2 to 30). The points, as dots, fall from about 1.78 at 3 days to about .5 at 30 days, scattering a little about a broken straight line drawn through them.</p>
             </description>
         </image>
     </figure>
@@ -3799,7 +3799,7 @@
         into a straight line; and if this curve be plotted on the
         <!-- page 143 (PDF 163) -->
         proper scale we shall find that the angle which it makes with the
-        base is about 25<degree/>, of which the tangent is ·46, or in round numbers <m>\frac{1}{2}</m>.
+        base is about 25<degree/>, of which the tangent is .46, or in round numbers <m>\frac{1}{2}</m>.
     </p>
     <p>
         Had the angle been 45<degree/> (<m>\tan 45^\circ = 1</m>), the curve would have
@@ -3819,7 +3819,7 @@
         <caption>Rate of regenerative growth in larger tadpoles.</caption>
         <image source="ch3-figure-38" width="79%">
             <description>
-                <p>A graph of the length regenerated, in cm. (vertical axis, 0 to 7), against days (horizontal axis, 0 to 18). A smooth curve through the daily values rises slowly from about ·2 at 1 day, steeply between about 4 and 9 days, and then more slowly to about 7 at 17 days: an S-shaped curve with its point of inflection near the seventh day.</p>
+                <p>A graph of the length regenerated, in cm. (vertical axis, 0 to 7), against days (horizontal axis, 0 to 18). A smooth curve through the daily values rises slowly from about .2 at 1 day, steeply between about 4 and 9 days, and then more slowly to about 7 at 17 days: an S-shaped curve with its point of inflection near the seventh day.</p>
             </description>
         </image>
     </figure>
@@ -3840,11 +3840,11 @@
         inflection of the curve, though not shewn in the above-quoted
         experiment, has been often observed: as for instance, in another
         similar experiment by the author of the former, the tadpoles being
-        in this case of larger size (average 49·1 mm.)<!-- Original: footnote * --><fn><pubtitle>Op. cit.</pubtitle> p. 406, Exp. iv.</fn>.
+        in this case of larger size (average 49.1 mm.)<!-- Original: footnote * --><fn><pubtitle>Op. cit.</pubtitle> p. 406, Exp. iv.</fn>.
     </p>
     <tabular halign="right">
         <row><cell halign="left">Days</cell><cell>3</cell><cell>5</cell><cell>7</cell><cell>10</cell><cell>12</cell><cell>14</cell><cell>17</cell><cell>24</cell><cell>28</cell><cell>31</cell></row>
-        <row><cell halign="left">Increment</cell><cell>0·86</cell><cell>2·15</cell><cell>3·66</cell><cell>5·20</cell><cell>5·95</cell><cell>6·38</cell><cell>7·10</cell><cell>7·60</cell><cell>8·20</cell><cell>8·40</cell></row>
+        <row><cell halign="left">Increment</cell><cell>0.86</cell><cell>2.15</cell><cell>3.66</cell><cell>5.20</cell><cell>5.95</cell><cell>6.38</cell><cell>7.10</cell><cell>7.60</cell><cell>8.20</cell><cell>8.40</cell></row>
     </tabular>
     <p>
         Or, by graphic interpolation,
@@ -3852,15 +3852,15 @@
     <tabular halign="right">
         <row header="yes"><cell/><cell halign="center">Total</cell><cell halign="center">Daily</cell><cell/><cell/><cell halign="center">Total</cell><cell halign="center">Daily</cell></row>
         <row header="yes"><cell halign="center">Days</cell><cell halign="center">increment</cell><cell halign="center">do.</cell><cell/><cell halign="center">Days</cell><cell halign="center">increment</cell><cell halign="center">do.</cell></row>
-        <row><cell halign="center">1</cell><cell>·23</cell><cell>·23</cell><cell/><cell halign="center">10</cell><cell>5·29</cell><cell>·39</cell></row>
-        <row><cell halign="center">2</cell><cell>·53</cell><cell>·30</cell><cell/><cell halign="center">11</cell><cell>5·62</cell><cell>·33</cell></row>
-        <row><cell halign="center">3</cell><cell>·86</cell><cell>·33</cell><cell/><cell halign="center">12</cell><cell>5·90</cell><cell>·28</cell></row>
-        <row><cell halign="center">4</cell><cell>1·30</cell><cell>·44</cell><cell/><cell halign="center">13</cell><cell>6·13</cell><cell>·23</cell></row>
-        <row><cell halign="center">5</cell><cell>2·00</cell><cell>·70</cell><cell/><cell halign="center">14</cell><cell>6·38</cell><cell>·25</cell></row>
-        <row><cell halign="center">6</cell><cell>2·78</cell><cell>·78</cell><cell/><cell halign="center">15</cell><cell>6·61</cell><cell>·23</cell></row>
-        <row><cell halign="center">7</cell><cell>3·58</cell><cell>·80</cell><cell/><cell halign="center">16</cell><cell>6·81</cell><cell>·20</cell></row>
-        <row><cell halign="center">8</cell><cell>4·30</cell><cell>·72</cell><cell/><cell halign="center">17</cell><cell>7·00</cell><cell halign="left">·19 etc.</cell></row>
-        <row><cell halign="center">9</cell><cell>4·90</cell><cell>·60</cell><cell/><cell/><cell/><cell/></row>
+        <row><cell halign="center">1</cell><cell>.23</cell><cell>.23</cell><cell/><cell halign="center">10</cell><cell>5.29</cell><cell>.39</cell></row>
+        <row><cell halign="center">2</cell><cell>.53</cell><cell>.30</cell><cell/><cell halign="center">11</cell><cell>5.62</cell><cell>.33</cell></row>
+        <row><cell halign="center">3</cell><cell>.86</cell><cell>.33</cell><cell/><cell halign="center">12</cell><cell>5.90</cell><cell>.28</cell></row>
+        <row><cell halign="center">4</cell><cell>1.30</cell><cell>.44</cell><cell/><cell halign="center">13</cell><cell>6.13</cell><cell>.23</cell></row>
+        <row><cell halign="center">5</cell><cell>2.00</cell><cell>.70</cell><cell/><cell halign="center">14</cell><cell>6.38</cell><cell>.25</cell></row>
+        <row><cell halign="center">6</cell><cell>2.78</cell><cell>.78</cell><cell/><cell halign="center">15</cell><cell>6.61</cell><cell>.23</cell></row>
+        <row><cell halign="center">7</cell><cell>3.58</cell><cell>.80</cell><cell/><cell halign="center">16</cell><cell>6.81</cell><cell>.20</cell></row>
+        <row><cell halign="center">8</cell><cell>4.30</cell><cell>.72</cell><cell/><cell halign="center">17</cell><cell>7.00</cell><cell halign="left">.19 etc.</cell></row>
+        <row><cell halign="center">9</cell><cell>4.90</cell><cell>.60</cell><cell/><cell/><cell/><cell/></row>
     </tabular>
     <p>
         The acceleration curve is drawn in <xref ref="ch3-figure-39" text="custom">Fig. 39</xref>.
@@ -3900,7 +3900,7 @@
         <caption>Daily increment, or amount regenerated, corresponding to <xref ref="ch3-figure-38" text="custom">Fig. 38</xref>.</caption>
         <image source="ch3-figure-39" width="80%">
             <description>
-                <p>A graph of the daily increment, in cm. per day (vertical axis, ·1 to ·9), against days (horizontal axis, 0 to 18). A smooth curve through the daily values rises from about ·23 at 1 day to a maximum of about ·8 at 6 to 7 days, falls steeply to about ·35 at 11 days, and then more slowly to about ·2 at 17 days.</p>
+                <p>A graph of the daily increment, in cm. per day (vertical axis, .1 to .9), against days (horizontal axis, 0 to 18). A smooth curve through the daily values rises from about .23 at 1 day to a maximum of about .8 at 6 to 7 days, falls steeply to about .35 at 11 days, and then more slowly to about .2 at 17 days.</p>
             </description>
         </image>
     </figure>
@@ -4019,10 +4019,10 @@
             <row header="yes"><cell/><cell halign="center">Body</cell><cell halign="center">Tail</cell><cell halign="center">Amount</cell><cell halign="center">Per cent.</cell><cell colspan="7" halign="center">% amount regenerated in days</cell></row>
             <row header="yes"><cell/><cell halign="center">length</cell><cell halign="center">length</cell><cell halign="center">removed</cell><cell halign="center">of tail</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/></row>
             <row header="yes" bottom="minor"><cell halign="center">Series<tn>Each series gives the mean of 20 experiments.</tn></cell><cell halign="center">mm.</cell><cell halign="center">mm.</cell><cell halign="center">mm.</cell><cell halign="center">removed</cell><cell>3</cell><cell>6</cell><cell>9</cell><cell>12</cell><cell>15</cell><cell>18</cell><cell>32</cell></row>
-            <row><cell halign="center"><em>O</em></cell><cell>39·575</cell><cell>25·895</cell><cell>3·2</cell><cell>12·36</cell><cell>13</cell><cell>31</cell><cell>44</cell><cell>44</cell><cell>44</cell><cell>44</cell><cell>44</cell></row>
-            <row><cell halign="center"><em>P</em></cell><cell>40·21</cell><cell>26·13</cell><cell>5·28</cell><cell>20·20</cell><cell>10</cell><cell>29</cell><cell>40</cell><cell>44</cell><cell>44</cell><cell>44</cell><cell>44</cell></row>
-            <row><cell halign="center"><em>R</em></cell><cell>39·86</cell><cell>25·70</cell><cell>10·4</cell><cell>40·50</cell><cell>6</cell><cell>20</cell><cell>31</cell><cell>40</cell><cell>48</cell><cell>48</cell><cell>48</cell></row>
-            <row><cell halign="center"><em>S</em></cell><cell>40·34</cell><cell>26·11</cell><cell>14·8</cell><cell>56·7</cell><cell>0</cell><cell>16</cell><cell>33</cell><cell>39</cell><cell>45</cell><cell>48</cell><cell>48</cell></row>
+            <row><cell halign="center"><em>O</em></cell><cell>39.575</cell><cell>25.895</cell><cell>3.2</cell><cell>12.36</cell><cell>13</cell><cell>31</cell><cell>44</cell><cell>44</cell><cell>44</cell><cell>44</cell><cell>44</cell></row>
+            <row><cell halign="center"><em>P</em></cell><cell>40.21</cell><cell>26.13</cell><cell>5.28</cell><cell>20.20</cell><cell>10</cell><cell>29</cell><cell>40</cell><cell>44</cell><cell>44</cell><cell>44</cell><cell>44</cell></row>
+            <row><cell halign="center"><em>R</em></cell><cell>39.86</cell><cell>25.70</cell><cell>10.4</cell><cell>40.50</cell><cell>6</cell><cell>20</cell><cell>31</cell><cell>40</cell><cell>48</cell><cell>48</cell><cell>48</cell></row>
+            <row><cell halign="center"><em>S</em></cell><cell>40.34</cell><cell>26.11</cell><cell>14.8</cell><cell>56.7</cell><cell>0</cell><cell>16</cell><cell>33</cell><cell>39</cell><cell>45</cell><cell>48</cell><cell>48</cell></row>
         </tabular>
     </table>
     <!-- Original: Fig. 40 -->
