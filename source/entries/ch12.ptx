@@ -279,7 +279,7 @@
         in a couple of species of this genus.
     </p>
 
-    <!-- Table, PDF 613: breadths of whorls in two species of Fusulina.  Decimals with raised points as printed. -->
+    <!-- Table, PDF 613: breadths of whorls in two species of Fusulina.  -->
     <tabular halign="center">
         <row>
             <cell/>
@@ -299,44 +299,44 @@
         </row>
         <row>
             <cell>I</cell>
-            <cell>·132</cell>
+            <cell>.132</cell>
             <cell><mdash/></cell>
-            <cell>·079</cell>
+            <cell>.079</cell>
             <cell><mdash/></cell>
         </row>
         <row>
             <cell>II</cell>
-            <cell>·195</cell>
-            <cell>·198</cell>
-            <cell>·120</cell>
-            <cell>·119</cell>
+            <cell>.195</cell>
+            <cell>.198</cell>
+            <cell>.120</cell>
+            <cell>.119</cell>
         </row>
         <row>
             <cell>III</cell>
-            <cell>·300</cell>
-            <cell>·297</cell>
-            <cell>·180</cell>
-            <cell>·179</cell>
+            <cell>.300</cell>
+            <cell>.297</cell>
+            <cell>.180</cell>
+            <cell>.179</cell>
         </row>
         <row>
             <cell>IV</cell>
-            <cell>·449</cell>
-            <cell>·445</cell>
-            <cell>·264</cell>
-            <cell>·267</cell>
+            <cell>.449</cell>
+            <cell>.445</cell>
+            <cell>.264</cell>
+            <cell>.267</cell>
         </row>
         <row>
             <cell>V</cell>
             <cell><mdash/></cell>
             <cell><mdash/></cell>
-            <cell>·396</cell>
-            <cell>·401</cell>
+            <cell>.396</cell>
+            <cell>.401</cell>
         </row>
     </tabular>
 
     <p>
         In both cases the successive whorls are very nearly in the
-        ratio of <m>1:1{\cdot}5</m>; and on this ratio the calculated values are
+        ratio of <m>1:1.5</m>; and on this ratio the calculated values are
         based.
     </p>
 
@@ -352,45 +352,45 @@
         <col/><col/><col/><col/><col/><col/><col/><col/>
         <row>
             <cell>Breadth in mm.</cell>
-            <cell>·096</cell>
-            <cell>·117</cell>
-            <cell>·144</cell>
-            <cell>·176</cell>
-            <cell>·216</cell>
-            <cell>·264</cell>
-            <cell>·323</cell>
-            <cell>·395</cell>
+            <cell>.096</cell>
+            <cell>.117</cell>
+            <cell>.144</cell>
+            <cell>.176</cell>
+            <cell>.216</cell>
+            <cell>.264</cell>
+            <cell>.323</cell>
+            <cell>.395</cell>
         </row>
         <row>
             <cell>Log. of mm.</cell>
-            <cell>·982</cell>
-            <cell>·068</cell>
-            <cell>·158</cell>
-            <cell>·246</cell>
-            <cell>·334</cell>
-            <cell>·422</cell>
-            <cell>·509</cell>
-            <cell>·597</cell>
+            <cell>.982</cell>
+            <cell>.068</cell>
+            <cell>.158</cell>
+            <cell>.246</cell>
+            <cell>.334</cell>
+            <cell>.422</cell>
+            <cell>.509</cell>
+            <cell>.597</cell>
         </row>
         <row>
             <cell>Diff. of logs.</cell>
             <cell><mdash/></cell>
-            <cell>·086</cell>
-            <cell>·090</cell>
-            <cell>·088</cell>
-            <cell>·088</cell>
-            <cell>·088</cell>
-            <cell>·087</cell>
-            <cell>·088</cell>
+            <cell>.086</cell>
+            <cell>.090</cell>
+            <cell>.088</cell>
+            <cell>.088</cell>
+            <cell>.088</cell>
+            <cell>.087</cell>
+            <cell>.088</cell>
         </row>
     </tabular>
 
     <p>
-        The mean logarithmic difference is here ·088, <m>= \log 1{\cdot}225</m>; or
+        The mean logarithmic difference is here .088, <m>= \log 1.225</m>; or
         the mean difference of alternate logs (corresponding to a vector
         angle of <m>2\pi</m>, i.e. to consecutive measurements along the <em>same</em>
-        radius) is ·176, <m>= \log 1{\cdot}5</m>, the same value as before. And this
-        ratio of 1·5 between the breadths of successive whorls corresponds
+        radius) is .176, <m>= \log 1.5</m>, the same value as before. And this
+        ratio of 1.5 between the breadths of successive whorls corresponds
         (as we see by our table on p. 534<!-- XREF: ch11, page 534 (PDF 554), the table of constant angles against the ratio of breadths of successive whorls -->) to a constant angle of about
         <!-- page 594 (PDF 614) -->
         86<degree/>, or just such a spiral as we commonly meet with in the
@@ -494,7 +494,7 @@
 
     <p>
         Here the mean ratio of breadth of consecutive chambers may
-        be taken as 1·323 (that is to say, the eighth root of 319/34); and
+        be taken as 1.323 (that is to say, the eighth root of 319/34); and
         the calculated values, as given above, are based on this determination.
     </p>
 
@@ -502,10 +502,10 @@
         Again, Rhumbler has measured the linear dimensions of a
         number of rotaline forms, for instance <em>Pulvinulina menardi</em>
         (<xref ref="ch11-fig-259" text="custom">Fig. 259</xref>): in which common species he finds the mean linear
-        ratio of consecutive chambers to be about 1·187. <!-- The final 7 of "1·187" stands a little above the line, a displaced type. -->In both cases,
+        ratio of consecutive chambers to be about 1.187. <!-- The final 7 of "1·187" stands a little above the line, a displaced type. -->In both cases,
         and especially in the latter, the ratio is not strictly constant from
         chamber to chamber, but is subject to a small secondary fluctuation<fn xml:id="ch12-fn-11">Hans Przibram asserts that the linear ratio of successive chambers tends in
-        many Foraminifera to approximate to 1·26, which <m>= \sqrt[3]{2}</m>; in other words, that
+        many Foraminifera to approximate to 1.26, which <m>= \sqrt[3]{2}</m>; in other words, that
         the volumes of successive chambers tend to double. This Przibram would bring
         into relation with another law, viz. that insects and other arthropods tend to
         moult, or to metamorphose, just when they double their weights, or increase their

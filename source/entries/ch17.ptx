@@ -202,7 +202,7 @@
         </image>
     </figure>
 
-    <!-- Original: unnumbered table, p. 734 (PDF 754).  Decimal points are raised in the original (see conventions, not settled). -->
+    <!-- Original: unnumbered table, p. 734 (PDF 754).  Decimal points are raised in the original. -->
     <table xml:id="ch17-table-begonia-angles">
         <title/>
         <tabular halign="center">
@@ -225,7 +225,7 @@
             <row>
                 <cell>Observed values</cell>
                 <cell><m>12^\circ</m></cell>
-                <cell><m>28{\cdot}5^\circ</m></cell>
+                <cell><m>28.5^\circ</m></cell>
                 <cell><m>88^\circ</m></cell>
                 <cell><mdash/></cell>
                 <cell><mdash/></cell>
@@ -236,8 +236,8 @@
                 <cell><mdash/></cell>
                 <cell><mdash/></cell>
                 <cell><mdash/></cell>
-                <cell><m>21{\cdot}5^\circ</m></cell>
-                <cell><m>51{\cdot}1^\circ</m></cell>
+                <cell><m>21.5^\circ</m></cell>
+                <cell><m>51.1^\circ</m></cell>
                 <cell><mdash/></cell>
             </row>
             <row>

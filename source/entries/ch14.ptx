@@ -686,7 +686,7 @@
         such that no precise vertical superposition ever occurs. And
         lastly, the fact that the successional numbers, expressed as
         fractions, 1/2, 2/3, 3/5, represent a convergent series, whose final
-        term is equal to 0·61803..., the <em>sectio aurea</em> or <q>golden mean</q> of
+        term is equal to 0.61803..., the <em>sectio aurea</em> or <q>golden mean</q> of
         unity, is seen to be a mathematical coincidence, devoid of
         biological significance; it is but a particular case of Lagrange's
         theorem that the roots of every numerical equation of the second
@@ -727,7 +727,7 @@
         two successive ones divide the circumference. Now 5/8 and all
         successive fractions differ inappreciably from <m>K</m>.</q> To this view
         there are many simple objections. In the first place, even 5/8,
-        or ·625, is but a moderately close approximation to the <q>golden
+        or .625, is but a moderately close approximation to the <q>golden
         mean</q>: in the second place the arrangements by which a better
         approximation is got, such as 8/13, 13/21, and the very close
         approximations such as 34/55, 55/89, 89/144, etc., are comparatively

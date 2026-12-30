@@ -20,7 +20,8 @@ decisions:
     where: "p. 462, Acanthometridae myonemes, '(·006–·012 mm.)'"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: fixed
+    settled: "Settled by the maintainer (2026-12-30): decimals are written with an ordinary point on the line, 8.41, in the whole book."
     note: "The full-size photograph (zoom ch9-p482-decimal-close4) shows both points in '(·006–·012 mm.)' clearly at mid-height of the figures, unlike the baseline full stop after 'mm' in the same line and those in the footnotes' 'p. 190, 1912.' and '1902.' (zoom ch9-p482-fullstop-fn). So the page prints raised decimal points, and the transcription's literal '·' matches it. What is printed is now settled; the open question is not a reading but a book-wide rule: conventions.md leaves open whether to keep the raised point or normalise it to '.', and asks for every occurrence to be flagged. A person must make that decision. This is the only occurrence in the entry."
   - pdf_page: 448
     where: 'p. 428, footnote'
